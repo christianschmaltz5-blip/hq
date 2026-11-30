@@ -40,6 +40,7 @@ function hvTextures(T){
   const stone = hvT(T, c); k = { sMap, sBump, tile, wood, stone }; HV2.tex.set(T, k); return k;
 }
 
+function hvGlow(v){ if(HV2.mats && HV2.mats.glass) HV2.mats.glass.emissiveIntensity = v; }   // warm interior glow (0 by day, up to ~1 at dusk)
 function houseMaterials(T){
   if(HV2.mats && HV2.mats.T === T) return HV2.mats;
   const t = hvTextures(T), env = HV2.env, S = (o, box, ei) => { const m = new T.MeshStandardMaterial(o); if(box) m.userData.box = box; if(env){ m.envMap = env; m.envMapIntensity = ei == null ? .35 : ei; } return m; };
@@ -48,7 +49,7 @@ function houseMaterials(T){
     stucco: S({ ...st, color: '#f7efdf' }, 2.4), trim: S({ ...st, color: '#fffaf0' }, 2.4), plinth: S({ ...st, color: '#d9c7a4' }, 2.4),
     roof: S({ map: t.tile, bumpMap: t.tile, bumpScale: 2.2, roughness: .8, side: T.DoubleSide }), clay: S({ color: '#b25a3a', roughness: .75 }),
     wood: S({ map: t.wood, color: '#b27a44', roughness: .6 }, 1), beam: S({ map: t.wood, color: '#5b3b27', roughness: .7 }, 1),
-    glass: S({ color: '#1f3852', roughness: .05, metalness: .25 }, 0, 2.2), iron: S({ color: '#202327', roughness: .5, metalness: .7 }, 0, .6),
+    glass: S({ color: '#1f3852', roughness: .05, metalness: .25, emissive: '#ffb866', emissiveIntensity: 0 }, 0, 2.2), bronze: S({ color: '#2a221d', roughness: .42, metalness: .8 }, 0, .9), pool: S({ color: '#2aa6c4', roughness: .06, metalness: .1, emissive: '#0b4f68', emissiveIntensity: .35 }, 0, 1.5), iron: S({ color: '#202327', roughness: .5, metalness: .7 }, 0, .6),
     stone: S({ map: t.stone, bumpMap: t.stone, bumpScale: 1.5, color: '#ffffff', roughness: .92 }, 2), paver: S({ map: t.stone, bumpMap: t.stone, bumpScale: 1.5, color: '#efe6d6', roughness: .95 }, 2),
     leaf: S({ color: '#69875a', roughness: .8 }), lamp: new T.MeshStandardMaterial({ color: '#ffe2a0', emissive: '#ffb347', emissiveIntensity: 1.8 }) };
   return HV2.mats = m;
@@ -91,17 +92,19 @@ function hvOpening(T, B, o){   // window / door / garage door assembled inside i
     B.box('wood', w - .1, h - .08, .06, x, y + .04, -.2); for(let i = 1; i < 4; i++) B.box('beam', w - .1, .035, .08, x, y + .04 + (h - .08) * i / 4, -.17); B.box('beam', .05, h - .08, .08, x, y + .04, -.17); B.box('beam', w + .5, .22, .22, x, y + h, -.03);
     for(let i = 0; i < 2; i++) B.box('iron', .1, .02, .02, x + (i ? .3 : -.3), y + h * .55, -.14); return;
   }
-  const ring2 = new T.Shape(P(w, h)); ring2.holes.push(new T.Path(P(w - 2 * f, h - 2 * f, x, y + f))); B.shape('wood', ring2, .06, 0, 0, -.2);
+  const ring2 = new T.Shape(P(w, h)); ring2.holes.push(new T.Path(P(w - 2 * f, h - 2 * f, x, y + f))); B.shape(o.door ? 'wood' : 'bronze', ring2, .06, 0, 0, -.28);
   if(o.door){
-    B.shape('wood', new T.Shape(P(w - 2 * f, h - 2 * f, x, y + f)), .05, 0, 0, -.2);
-    if(o.lites){ const g = new T.Shape(hvPts(T, x, y + h * .36, w - .5, h * .6, arch, 8)); B.shape('glass', g, .01, 0, 0, -.13); B.box('wood', .07, h - 2 * f, .09, x, y + f, -.15); for(let i = 0; i < 3; i++) B.box('wood', w - .45, .045, .08, x, y + h * (.4 + i * .17), -.15);
-      for(let sx = -1; sx <= 1; sx += 2) B.box('wood', (w - .5) / 2 - .12, h * .26, .035, x + sx * (w - .5) / 4, y + .14, -.15); }
-    else { B.box('beam', .06, h - .4, .09, x, y + f, -.15); for(let i = 0; i < 4; i++) for(let sx = -1; sx <= 1; sx += 2) B.box('iron', .06, .06, .03, x + sx * (w * .22), y + .5 + i * .45, -.13); B.box('iron', .5, .05, .03, x - w * .25, y + h * .45, -.13); B.box('iron', .5, .05, .03, x + w * .25, y + h * .45, -.13); }
+    B.shape('wood', new T.Shape(P(w - 2 * f, h - 2 * f, x, y + f)), .05, 0, 0, -.28);
+    if(o.lites){ const g = new T.Shape(hvPts(T, x, y + h * .36, w - .5, h * .6, arch, 8)); B.shape('glass', g, .01, 0, 0, -.21); B.box('wood', .07, h - 2 * f, .09, x, y + f, -.23); for(let i = 0; i < 3; i++) B.box('wood', w - .45, .045, .08, x, y + h * (.4 + i * .17), -.23);
+      for(let sx = -1; sx <= 1; sx += 2) B.box('wood', (w - .5) / 2 - .12, h * .26, .035, x + sx * (w - .5) / 4, y + .14, -.23); }
+    else { B.box('beam', .06, h - .4, .09, x, y + f, -.23); for(let i = 0; i < 4; i++) for(let sx = -1; sx <= 1; sx += 2) B.box('iron', .06, .06, .03, x + sx * (w * .22), y + .5 + i * .45, -.21); B.box('iron', .5, .05, .03, x - w * .25, y + h * .45, -.21); B.box('iron', .5, .05, .03, x + w * .25, y + h * .45, -.21); }
     return;
   }
-  B.shape('glass', new T.Shape(P(w - 2 * f + .02, h - 2 * f + .02, x, y + f - .01)), .01, 0, 0, -.17);
-  B.box('wood', .04, h - 2 * f, .08, x, y + f, -.17); B.box('wood', w - 2 * f, .04, .08, x, y + h * .52, -.17); if(arch && h > 1.8) B.box('wood', w - 2 * f, .035, .08, x, y + h * .3, -.17);
+  B.shape('glass', new T.Shape(P(w - 2 * f + .02, h - 2 * f + .02, x, y + f - .01)), .01, 0, 0, -.25);
+  const iw = w - 2 * f, nv = iw > 1.6 ? 2 : 1; for(let i = 1; i <= nv; i++) B.box('bronze', .035, h - 2 * f, .07, x - iw / 2 + iw * i / (nv + 1), y + f, -.25);
+  [.3, .52, .74].forEach((q, k) => { if(k === 2 && !(h > 2)) return; B.box('bronze', iw, .035, .07, x, y + h * q, -.25); }); B.box('bronze', .05, .05, .07, x, y + f, -.25);
   B.box('stone', w + .3, .08, .26, x, y - .07, .13);
+  if(o.shut){ const sw = .48, n = Math.floor((h - .4) / .17); [-1, 1].forEach(sg => { const X = x + sg * (w / 2 + (s || .13) + sw / 2 + .04); B.box('beam', sw, h - .2, .05, X, y + .1, .03); B.box('wood', .05, h - .2, .06, X - sw / 2 + .03, y + .1, .04); B.box('wood', .05, h - .2, .06, X + sw / 2 - .03, y + .1, .04); for(let k = 0; k < n; k++) B.box('wood', sw - .12, .025, .035, X, y + .22 + k * .17, .06); }); }
   if(o.grille){ const gh = Math.min(h * .72, h - w / 2 + .2); B.box('iron', w - .1, .03, .035, x, y + .12, -.04); B.box('iron', w - .1, .03, .035, x, y + gh * .55, -.04); B.box('iron', w - .1, .03, .035, x, y + gh, -.04); for(let i = 0; i <= 6; i++) B.box('iron', .022, gh - .1, .022, x - (w - .2) / 2 + i * (w - .2) / 6, y + .12, -.04); }
 }
 function hvWall(T, B, key, W, H, holes, t){   // wall slab with real openings, front face z = 0, extends back t
@@ -118,8 +121,9 @@ function hvBlock(T, B, x0, x1, z0, z1, y0, y1, F, key){   // solid stucco core +
   if(F.l){ B.push(x0, y0, (b0 + b1) / 2, -Math.PI / 2); hvWall(T, B, key, b1 - b0, H, F.l, t); B.pop(); }
   if(F.r){ B.push(x1, y0, (b0 + b1) / 2, Math.PI / 2); hvWall(T, B, key, b1 - b0, H, F.r, t); B.pop(); }
 }
-function hvPlinth(B, x0, x1, z0, z1, noFront){ const h = .45, o = .05; B.box('plinth', x1 - x0 + 2 * o, h, .3, (x0 + x1) / 2, 0, z0 - o + .05); if(!noFront) B.box('plinth', x1 - x0 + 2 * o, h, .3, (x0 + x1) / 2, 0, z1 + o - .05); B.box('plinth', .3, h, z1 - z0, x0 - o + .05, 0, (z0 + z1) / 2); B.box('plinth', .3, h, z1 - z0, x1 + o - .05, 0, (z0 + z1) / 2); }
-function hvCornice(B, x0, x1, z0, z1, y){   // stepped plaster cornice ring, top face at y
+function hvPlinth(B, x0, x1, z0, z1, noFront){ const h = .58, o = .06; B.box('stone', x1 - x0 + 2 * o, h, .3, (x0 + x1) / 2, 0, z0 - o + .05); if(!noFront) B.box('stone', x1 - x0 + 2 * o, h, .3, (x0 + x1) / 2, 0, z1 + o - .05); B.box('stone', .3, h, z1 - z0, x0 - o + .05, 0, (z0 + z1) / 2); B.box('stone', .3, h, z1 - z0, x1 + o - .05, 0, (z0 + z1) / 2); B.box('trim', x1 - x0 + 2 * o + .04, .05, .34, (x0 + x1) / 2, h, z0 - o + .05); if(!noFront) B.box('trim', x1 - x0 + 2 * o + .04, .05, .34, (x0 + x1) / 2, h, z1 + o - .05); }
+function hvCornice(B, x0, x1, z0, z1, y){   // stepped plaster cornice ring, top face at y; exposed beam ends + corbels under the front and rear eaves
+  for(let xx = x0 + .9; xx < x1 - .5; xx += 1.3) [[z1, 1], [z0, -1]].forEach(([zz, sg]) => { B.box('beam', .15, .17, .3, xx, y - .72, zz + sg * .1); B.box('trim', .2, .1, .3, xx, y - .82, zz + sg * .06); });
   [[.12, .22, .16], [.24, .1, .06]].forEach(([o, h, dy]) => { const W = x1 - x0, D = z1 - z0, cx = (x0 + x1) / 2, cz = (z0 + z1) / 2, yy = y - h - dy;
     B.box('trim', W + 2 * o, h, .2 + o, cx, yy, z1 + o / 2 - .05); B.box('trim', W + 2 * o, h, .2 + o, cx, yy, z0 - o / 2 + .05); B.box('trim', .2 + o, h, D, x0 - o / 2 + .05, yy, cz); B.box('trim', .2 + o, h, D, x1 + o / 2 - .05, yy, cz); });
 }
@@ -162,13 +166,13 @@ const hvSteps = (B, x, z, w, top) => { for(let i = 0; i < 3; i++){ const hh = to
 
 // ---- Style A: cream stucco 2-story, wavy parapet over a curved barrel-tile roof, arched windows, balcony, curved stair, lantern ----
 function hvA(T, B, hd){
-  const { st, w, d } = hd, FH = 3.2, H = st * FH, gw = Math.min(w * .35, 65.03 / d), mw = w - gw, mx = -gw / 2, gx = w / 2 - gw / 2, fz = d / 2, gdw = Math.min(3.4, gw - .8);
+  const { st, w, d } = hd, FH = 3.2, H = st * FH, gw = Math.min(w * .35, 65.03 / d), mw = w - gw, mx = -gw / 2, gx = w / 2 - gw / 2, fz = d / 2, gdw = Math.min(3.4, gw - .8), gz = fz - 1.6, GHt = FH - .45, dg = d - 1.6, zc = -.8;   // garage wing set back 1.6 m and lower than the main floor
   const n = 2 * Math.floor((mw - 3) / 6.5) + 1, mid = (n - 1) / 2, cols = Array.from({ length: n }, (_, i) => (i - mid) * (n > 1 ? (mw - 3.6) / (n - 1) : 0)), fr = [], bk = [], lf = [], rt = [];
   cols.forEach((lx, i) => { if(i === mid){ fr.push({ x: lx, y: .5, w: 2, h: 2.35, door: 1, lites: 1, sur: .16 }); if(st > 1) fr.push({ x: lx, y: FH + .05, w: 1.9, h: 2.8, door: 1, lites: 1, sur: .2 }); bk.push({ x: lx, y: .5, w: 2.2, h: 2.6, door: 1, lites: 1, sur: .15 }); if(st > 1) bk.push({ x: lx, y: FH + .5, w: 1.3, h: 2.3 }); }
-    else { fr.push({ x: lx, y: .62, w: 1.3, h: 2.3 }); bk.push({ x: lx, y: .62, w: 1.3, h: 2.3 }); if(st > 1){ fr.push({ x: lx, y: FH + .6, w: 1.3, h: 2.2 }); bk.push({ x: lx, y: FH + .6, w: 1.3, h: 2.2 }); } } });
+    else { fr.push({ x: lx, y: .62, w: 1.3, h: 2.3, shut: 1 }); bk.push({ x: lx, y: .62, w: 1.3, h: 2.3 }); if(st > 1){ fr.push({ x: lx, y: FH + .6, w: 1.3, h: 2.2, shut: 1 }); bk.push({ x: lx, y: FH + .6, w: 1.3, h: 2.2 }); } } });
   [-1, 1].forEach(s => { lf.push({ x: s * d * .22, y: .62, w: 1.3, h: 2.3 }); if(st > 1) lf.push({ x: s * d * .22, y: FH + .6, w: 1.3, h: 2.2 }); }); if(st > 1) rt.push({ x: 0, y: FH + .6, w: 1.3, h: 2.2 });
-  hvBlock(T, B, -w / 2, w / 2 - gw, -fz, fz, 0, H, { f: fr, b: bk, l: lf, r: st > 1 ? rt : null }); hvBlock(T, B, w / 2 - gw, w / 2, -fz, fz, 0, FH, { f: [{ x: 0, y: .04, w: gdw, h: 2.3, flat: 1, garage: 1, sur: .1 }], b: [{ x: 0, y: 1.2, w: 1, h: 1.2, flat: 1 }], r: [{ x: 0, y: 1.2, w: 1, h: 1.2, flat: 1 }] });
-  hvPlinth(B, -w / 2, w / 2 - gw, -fz, fz); hvPlinth(B, w / 2 - gw, w / 2, -fz, fz, true);
+  hvBlock(T, B, -w / 2, w / 2 - gw, -fz, fz, 0, H, { f: fr, b: bk, l: lf, r: st > 1 ? rt : null }); hvBlock(T, B, w / 2 - gw, w / 2, -fz, gz, 0, GHt, { f: [{ x: 0, y: .04, w: gdw, h: 2.3, flat: 1, garage: 1, sur: .1 }], b: [{ x: 0, y: 1.2, w: 1, h: 1.2, flat: 1 }], r: [{ x: 0, y: 1.2, w: 1, h: 1.2, flat: 1 }] });
+  hvPlinth(B, -w / 2, w / 2 - gw, -fz, fz); hvPlinth(B, w / 2 - gw, w / 2, -fz, gz, true);
   hvCornice(B, -w / 2, w / 2 - gw, -fz, fz, H); if(st > 1) B.box('trim', mw + .16, .16, d + .16, mx, FH - .1, 0);
   // barrel-tile vault between wavy stucco parapets
   const sag = 1, ch = mw + .5, Rv = (ch * ch / 4 + sag * sag) / (2 * sag), th = 2 * Math.asin(ch / 2 / Rv), vg = new T.CylinderGeometry(Rv, Rv, d + .6, 28, 1, true, -th / 2, th), uv = vg.attributes.uv;
@@ -176,8 +180,8 @@ function hvA(T, B, hd){
   B.add('roof', vg, mx, H + sag - Rv, 0, 0, -Math.PI / 2);
   [fz - .3, -fz].forEach(zz => { const s = new T.Shape(); s.moveTo(-ch / 2, 0); for(let i = 0; i <= 40; i++){ const x = -ch / 2 + ch * i / 40, u = x / (ch / 2); s.lineTo(x, sag * (1 - u * u) + .45 + .22 * Math.cos(x * 2.2)); } s.lineTo(ch / 2, 0); B.shape('stucco', s, .3, mx, H, zz); });
   [-1, 1].forEach(sg => { B.box('stucco', .3, .5, d, mx + sg * (mw / 2 - .15), H, 0); B.box('trim', .38, .05, d + .04, mx + sg * (mw / 2 - .15), H + .5, 0); });
-  B.box('stucco', gw + .1, .2, d + .1, gx, FH, 0); [[gw + .1, .4, .2, 0, fz], [gw + .1, .4, .2, 0, -fz], [.2, .4, d, gw / 2, 0], [.2, .4, d, -gw / 2, 0]].forEach(([bw, bh, bd, dx, z]) => { B.box('stucco', bw, bh, bd, gx + dx, FH + .2, z); B.box('trim', bw + .06, .05, bd + .06, gx + dx, FH + .6, z); });
-  hvCornice(B, w / 2 - gw, w / 2, -fz, fz, FH);
+  B.box('stucco', gw + .1, .2, dg + .1, gx, GHt, zc); [[gw + .1, .4, .2, 0, gz], [gw + .1, .4, .2, 0, -fz], [.2, .4, dg, gw / 2, zc], [.2, .4, dg, -gw / 2, zc]].forEach(([bw, bh, bd, dx, z]) => { B.box('stucco', bw, bh, bd, gx + dx, GHt + .2, z); B.box('trim', bw + .06, .05, bd + .06, gx + dx, GHt + .6, z); });
+  hvCornice(B, w / 2 - gw, w / 2, -fz, gz, GHt);
   hvSteps(B, mx, fz, 2.9, .5);
   if(st > 1){   // balcony on corbels, iron rail, curved stair wrapping the corner
     B.box('stucco', mw, .22, 1.3, mx, FH - .22, fz + .65); B.box('trim', mw + .1, .06, 1.4, mx, FH, fz + .65); for(let i = 0; i < Math.ceil(mw / 2.4); i++) B.box('stucco', .24, .4, .9, mx - mw / 2 + .6 + i * (mw - 1.2) / Math.max(1, Math.ceil(mw / 2.4) - 1), FH - .62, fz + .45);
@@ -185,23 +189,26 @@ function hvA(T, B, hd){
     const N = 18, r = 1.4, sw = Math.PI * .9, C = [mx - mw / 2 - r, fz + .65];
     for(let i = 0; i < N; i++){ const an = i / N * sw, hh = FH * (1 - i / N), X = C[0] + r * Math.cos(an), Z = C[1] - r * Math.sin(an); B.box('stucco', 1.1, Math.max(.05, hh - .06), r * sw / N * 1.25, X, 0, Z, an); B.box('wood', 1.14, .06, r * sw / N * 1.3, X, hh - .06, Z, an); }
   }
-  hvLantern(T, B, mx + 1.9, 1.95 + .6, fz + .04); hvLantern(T, B, mx - 1.9, 1.95 + .6, fz + .04);
+  if(st > 1) [-1, 1].forEach(sg => { B.box('stucco', .4, FH - .24, 1.3, mx + sg * 1.78, 0, fz + .65); B.box('stone', .46, .5, 1.36, mx + sg * 1.78, 0, fz + .65); B.box('trim', .46, .06, 1.36, mx + sg * 1.78, .5, fz + .65); });   // recessed entry alcove under the balcony
+  hvLantern(T, B, mx + 1.4, 1.95 + .6, fz + .04); hvLantern(T, B, mx - 1.4, 1.95 + .6, fz + .04);
   hvPot(T, B, mx - 2.2, fz + .9, 0); hvPot(T, B, mx + 2.2, fz + .9, 0); hvPot(T, B, mx - mw / 2 + .8, fz + .5, 0);
-  B.box('paver', gdw + .4, .05, 9, gx, 0, fz + 4.5);
+  B.box('paver', gdw + .4, .05, 10.6, gx, 0, gz + 5.3);
+  if(st === 1){ const px = s => mx + s * 1.9; [-1, 1].forEach(s => { B.box('stone', .62, .3, .62, px(s), 0, fz + 1.5); B.box('stucco', .5, 2.7, .5, px(s), .3, fz + 1.5); B.box('trim', .66, .14, .66, px(s), 3.0, fz + 1.5); });   // entry portal: columns, beam, tile lean-to
+    B.box('beam', 4.5, .24, .28, mx, 3.0, fz + 1.5); for(let x = -2; x <= 2.01; x += .6) B.box('beam', .1, .12, 1.7, mx + x, 3.22, fz + .7); hvShed(T, B, mx - 2.4, mx + 2.4, fz + .02, 3.6, fz + 1.95, 3.3); B.box('paver', 4.4, .06, 1.6, mx, 0, fz + .8); }
   return H + 3;
 }
 
 // ---- Style B: villa, hip tile roofs at two levels, chimney, arched French doors, roof terrace with iron rail, timber pergola porch ----
 function hvB(T, B, hd){
-  const { st, w, d } = hd, FH = 3.2, gw = Math.min(w * .35, 65.03 / d), mw = w - gw, mx = -gw / 2, gx = w / 2 - gw / 2, fz = d / 2, gdw = Math.min(3.4, gw - .8);
+  const { st, w, d } = hd, FH = 3.2, gw = Math.min(w * .35, 65.03 / d), mw = w - gw, mx = -gw / 2, gx = w / 2 - gw / 2, fz = d / 2, gdw = Math.min(3.4, gw - .8), gz = fz - 1.6, dg = d - 1.6;   // garage wing set back 1.6 m
   const n = 2 * Math.floor((mw - 3) / 6.5) + 1, mid = (n - 1) / 2, cols = Array.from({ length: n }, (_, i) => (i - mid) * (n > 1 ? (mw - 3.6) / (n - 1) : 0)), fr = [], bk = [], lf = [], up = [], ub = [], ul = [];
   const ud = d * .55, tz = fz - d * .45, pw = 4.6, pd = 2.8;
   cols.forEach((lx, i) => { if(i === mid){ fr.push({ x: lx, y: .5, w: 2, h: 2.35, door: 1, lites: 1, sur: .16 }); bk.push({ x: lx, y: .5, w: 2.2, h: 2.4, door: 1, lites: 1, sur: .15 }); up.push({ x: lx, y: .14, w: 2, h: 2.7, door: 1, lites: 1, sur: .16 }); }
-    else { const big = i % 2 === 0; fr.push({ x: lx, y: .5, w: big ? 1.9 : 1.3, h: big ? 2.5 : 2.3, door: big, lites: big, sur: .13 }); bk.push({ x: lx, y: .62, w: 1.3, h: 2.3 }); up.push({ x: lx, y: .6, w: 1.3, h: 2.2 }); } ub.push({ x: lx, y: .6, w: 1.3, h: 2.2 }); });
+    else { const big = i % 2 === 0; fr.push({ x: lx, y: .5, w: big ? 1.9 : 1.3, h: big ? 2.5 : 2.3, door: big, lites: big, sur: .13, shut: !big }); bk.push({ x: lx, y: .62, w: 1.3, h: 2.3 }); up.push({ x: lx, y: .6, w: 1.3, h: 2.2, shut: 1 }); } ub.push({ x: lx, y: .6, w: 1.3, h: 2.2 }); });
   [-1, 1].forEach(s => { lf.push({ x: s * d * .22, y: .62, w: 1.3, h: 2.3 }); ul.push({ x: s * ud * .22, y: .6, w: 1.2, h: 2.2 }); });
   hvBlock(T, B, -w / 2, w / 2 - gw, -fz, fz, 0, FH, { f: fr, b: bk, l: lf, r: null });
-  hvBlock(T, B, w / 2 - gw, w / 2, -fz, fz, 0, FH - .6, { f: [{ x: 0, y: .04, w: gdw, h: 2.2, flat: 1, garage: 1, sur: .1 }], b: [{ x: 0, y: 1.2, w: 1, h: 1.2, flat: 1 }], r: [{ x: 0, y: 1.2, w: 1, h: 1.2, flat: 1 }] });
-  hvPlinth(B, -w / 2, w / 2 - gw, -fz, fz); hvPlinth(B, w / 2 - gw, w / 2, -fz, fz, true); hvCornice(B, -w / 2, w / 2 - gw, -fz, fz, FH); hvCornice(B, w / 2 - gw, w / 2, -fz, fz, FH - .6);
+  hvBlock(T, B, w / 2 - gw, w / 2, -fz, gz, 0, FH - .6, { f: [{ x: 0, y: .04, w: gdw, h: 2.2, flat: 1, garage: 1, sur: .1 }], b: [{ x: 0, y: 1.2, w: 1, h: 1.2, flat: 1 }], r: [{ x: 0, y: 1.2, w: 1, h: 1.2, flat: 1 }] });
+  hvPlinth(B, -w / 2, w / 2 - gw, -fz, fz); hvPlinth(B, w / 2 - gw, w / 2, -fz, gz, true); hvCornice(B, -w / 2, w / 2 - gw, -fz, fz, FH); hvCornice(B, w / 2 - gw, w / 2, -fz, gz, FH - .6);
     let top;
   if(st > 1){
     hvBlock(T, B, -w / 2, w / 2 - gw, -fz, -fz + ud, FH, 2 * FH, { f: up, b: ub, l: ul, r: ul }); hvCornice(B, -w / 2, w / 2 - gw, -fz, -fz + ud, 2 * FH); B.box('trim', mw + .16, .16, ud + .16, mx, FH + .02, -fz + ud / 2);
@@ -210,32 +217,32 @@ function hvB(T, B, hd){
     hvHip(T, B, mw, ud, 1.3, mx, 2 * FH, -fz + ud / 2, .55); hvChimney(T, B, mx - mw / 2 + 1.8, 2 * FH, -fz + ud / 2, 2.4); top = 2 * FH + 4;
     [-1, 1].forEach(sg => hvLantern(T, B, mx + sg * 2.4, FH + 1.9, tz + .04));
   } else { hvHip(T, B, mw, d, 1.5, mx, FH, 0, .55); hvChimney(T, B, mx - mw / 2 + 1.8, FH + .3, 0, 2.2); top = FH + 4; hvLantern(T, B, mx + 2.4, 1.9, fz + .04); hvLantern(T, B, mx - 2.4, 1.9, fz + .04); }
-  hvHip(T, B, gw, d, .8, gx, FH - .6, 0, .55);
+  hvHip(T, B, gw, dg, .8, gx, FH - .6, -.8, .55);
   // raised porch under a timber pergola with a lean-to tile roof
   B.box('stone', pw + .4, .5, pd, mx, 0, fz + pd / 2); hvSteps(B, mx, fz + pd, 2.8, .5);
   [-1, 1].forEach(sx => [.25, pd - .2].forEach(pz => { const px = mx + sx * (pw / 2 - .15); B.box('beam', .22, 2.2, .22, px, .5, fz + pz); B.box('beam', .36, .14, .36, px, 2.55, fz + pz); B.box('stone', .34, .12, .34, px, .5, fz + pz); }));
   B.box('beam', pw, .22, .22, mx, 2.45, fz + pd - .2); for(let x = -pw / 2 + .2; x <= pw / 2; x += .6) B.box('beam', .12, .13, pd + .2, mx + x, 2.62, fz + pd / 2 + .05);
   hvShed(T, B, mx - pw / 2 - .2, mx + pw / 2 + .2, fz, 2.95, fz + pd + .25, 2.72);
-  B.box('paver', w + 2, .06, 6, 0, 0, fz + 3); B.box('paver', gdw + .4, .06, 13, gx, 0, fz + 6.5);
+  B.box('paver', w + 2, .06, 6, 0, 0, fz + 3); B.box('paver', gdw + .4, .06, 14.6, gx, 0, gz + 7.3);
   hvPot(T, B, mx - 3.2, fz + .9, 0); hvPot(T, B, mx + 3.2, fz + .9, 0);
   return top;
 }
 
 // ---- Style C: single-story Spanish ranch, U-plan around a front courtyard, deep arched loggia with vigas, 3-car garage wing, tall chimney ----
 function hvC(T, B, hd){
-  const { w, d } = hd, fz = d / 2, EY = 3.2, lw = Math.max(4.4, Math.min(7, w * .22)), cgw = Math.min(w * .4, 9.4), cd = Math.max(3.9, Math.min(5.3, d * .3)), ld = 2.5, x0 = -w / 2 + lw, x1 = w / 2 - cgw, cw = x1 - x0, cx = (x0 + x1) / 2, HM = 3.9, zm = fz - cd, zl = zm + ld;
+  const { w, d } = hd, fz = d / 2, gz = fz - 1.6, dg = d - 1.6, EY = 3.2, lw = Math.max(4.4, Math.min(7, w * .22)), cgw = Math.min(w * .4, 9.4), cd = Math.max(3.9, Math.min(5.3, d * .3)), ld = 2.5, x0 = -w / 2 + lw, x1 = w / 2 - cgw, cw = x1 - x0, cx = (x0 + x1) / 2, HM = 3.9, zm = fz - cd, zl = zm + ld;
   // left bedroom wing (arched grilled windows): front, court side, rear, outer side
   const arch = (x, y, w2, h) => ({ x, y, w: w2, h, grille: 1 }), cl = fz - cd / 2;
   hvBlock(T, B, -w / 2, x0, -fz, fz, 0, EY, { f: lw > 5.6 ? [arch(-lw / 2 + 1.4, .7, 1.2, 2.3), arch(lw / 2 - 1.4, .7, 1.2, 2.3)] : [arch(0, .7, 1.2, 2.3)], b: [arch(0, .8, 1.2, 2.2)], l: [arch(-d * .22, .8, 1.2, 2.2), arch(d * .22, .8, 1.2, 2.2)], r: [arch(-cl, .7, 1.2, 2.3)] });
   // garage wing: three timber doors under beam headers
   const gn = 3, dw = Math.min(2.6, (cgw - 1.5) / gn), pier = (cgw - gn * dw) / (gn + 1), gh = [];
   for(let i = 0; i < gn; i++) gh.push({ x: -cgw / 2 + pier * (i + 1) + dw * (i + .5), y: .04, w: dw, h: 2.3, flat: 1, garage: 1, sur: .1 });
-  hvBlock(T, B, x1, w / 2, -fz, fz, 0, 3.0, { f: gh, b: [{ x: 0, y: 1.2, w: 1.2, h: 1.2, flat: 1 }], l: [arch(cl, .8, 1.1, 2)], r: [{ x: -2, y: 1.2, w: 1, h: 1.2, flat: 1 }, { x: 2, y: 1.2, w: 1, h: 1.2, flat: 1 }] });
+  hvBlock(T, B, x1, w / 2, -fz, gz, 0, 2.75, { f: gh, b: [{ x: 0, y: 1.2, w: 1.2, h: 1.2, flat: 1 }], l: [arch(cl + .8, .8, 1.1, 2)], r: [{ x: -2, y: 1.2, w: 1, h: 1.2, flat: 1 }, { x: 2, y: 1.2, w: 1, h: 1.2, flat: 1 }] });
   // centre block behind the court: heavy arched door, grilled windows, rear French doors
   const nb = Math.max(1, Math.round(cw / 3)), bay = cw / nb, mf = [{ x: 0, y: .5, w: 2, h: 2.6, door: 1, sur: .3 }], mb = [];
   for(let i = 0; i < nb; i++){ const bx = -cw / 2 + bay * (i + .5); if(Math.abs(bx) > .6) mf.push(arch(bx, .8, 1.3, 2.4)); mb.push({ x: bx, y: .12, w: 1.5, h: 2.7, door: 1, lites: 1, sur: .16 }); }
   hvBlock(T, B, x0, x1, -fz, zm, 0, HM, { f: mf, b: mb });
-  hvPlinth(B, -w / 2, x0, -fz, fz); hvPlinth(B, x1, w / 2, -fz, fz, true); hvPlinth(B, x0, x1, -fz, zm, true);
+  hvPlinth(B, -w / 2, x0, -fz, fz); hvPlinth(B, x1, w / 2, -fz, gz, true); hvPlinth(B, x0, x1, -fz, zm, true);
   // loggia: stone floor, arcade wall with arched bays, viga ceiling, lean-to tile roof; entry steps
   const arc = []; for(let i = 0; i < nb; i++) arc.push({ x: -cw / 2 + bay * (i + .5), y: .12, w: bay - .75, h: 2.65, open: 1 });
   B.push(cx, 0, zl, 0); hvWall(T, B, 'stucco', cw, 2.95, arc, .4); B.pop(); B.box('trim', cw + .2, .22, .6, cx, 2.95, zl - .15); B.box('stone', cw, .12, ld, cx, 0, zm + ld / 2);
@@ -243,12 +250,25 @@ function hvC(T, B, hd){
   B.box('wood', cw, .04, ld, cx, 3.12, zm + ld / 2); hvShed(T, B, x0 - .2, x1 + .2, zm, 3.55, zl + .45, 3.2);
   for(let z = zm + .5; z < fz - .3; z += .65){ B.bar('beam', new T.Vector3(x0 - .05, 2.85, z), new T.Vector3(x0 + .3, 2.85, z), .08, 8); B.bar('beam', new T.Vector3(x1 + .05, 2.7, z), new T.Vector3(x1 - .3, 2.7, z), .08, 8); }
   // court: pavers + apron, clay pots, wall lantern at the door
-  const cz = fz - zl + 1.2; B.box('paver', cw, .07, cz, cx, 0, zl + cz / 2); B.box('paver', 5.6, .05, 9, cx, 0, fz + 4.5);
+  const cz = fz - zl + 1.2; B.box('paver', cw, .07, cz, cx, 0, zl + cz / 2); B.box('paver', 5.6, .05, 9, cx, 0, fz + 4.5); B.box('paver', cgw - 1.2, .05, 10.6, w / 2 - cgw / 2, 0, gz + 5.3);
   hvPot(T, B, cx - 1.9, zm + 1.2, .12); hvPot(T, B, cx + 1.9, zm + 1.2, .12); hvPot(T, B, x0 + .8, fz - .7, .07); hvPot(T, B, x1 - .8, fz - .7, .07); hvLantern(T, B, cx + 1.45, 2.1, zm + .02);
   // roofs: centre block tall hip, wings lower hips; chimney
-  hvHip(T, B, cw, zm + fz, 1.15, cx, HM, (zm - fz) / 2, .55); hvHip(T, B, lw, d, .9, -w / 2 + lw / 2, EY, 0, .5); hvHip(T, B, cgw, d, .8, w / 2 - cgw / 2, 3.0, 0, .5);
+  hvHip(T, B, cw, zm + fz, 1.15, cx, HM, (zm - fz) / 2, .55); hvHip(T, B, lw, d, .9, -w / 2 + lw / 2, EY, 0, .5); hvHip(T, B, cgw, dg, .8, w / 2 - cgw / 2, 2.75, -.8, .5);
   hvChimney(T, B, x0 + 1.4, HM - .1, -fz + 2.6, 3.0); hvCornice(B, x0, x1, -fz, zm, HM);
   return HM + 3.6;
+}
+
+// rear covered loggia (stucco columns, beams, tile lean-to) opening onto a paver patio with a plunge pool; sits on the extended rear of the graded pad
+function hvRear(T, B, hd, style){
+  const { w, d } = hd, z0 = -d / 2, gw = Math.min(w * .35, 65.03 / d); let cx, wr;
+  if(style === 'C'){ const lw = Math.max(4.4, Math.min(7, w * .22)), cgw = Math.min(w * .4, 9.4), x0 = -w / 2 + lw, x1 = w / 2 - cgw; cx = (x0 + x1) / 2; wr = (x1 - x0) * .85; } else { cx = -gw / 2; wr = (w - gw) * .7; }
+  const nc = Math.max(3, Math.round(wr / 3.2) + 1), ld = 3.2, ya = 3.3, yb = 2.95;
+  B.box('paver', wr + 2, .05, ld + .3, cx, 0, z0 - (ld + .3) / 2); B.box('paver', wr + 2, .05, 4.9, cx, 0, z0 - ld - .3 - 2.45);
+  for(let i = 0; i < nc; i++){ const x = cx - wr / 2 + wr * i / (nc - 1); B.box('stone', .6, .35, .6, x, .05, z0 - ld + .1); B.box('stucco', .42, 2.5, .42, x, .4, z0 - ld + .1); B.box('trim', .6, .16, .6, x, 2.9, z0 - ld + .1); B.box('beam', .26, .3, .36, x, 2.72, z0 - ld - .15); }
+  B.box('beam', wr + .5, .3, .3, cx, 2.9, z0 - ld + .1); for(let x = -wr / 2; x <= wr / 2 + .01; x += .6) B.cyl('beam', .075, .075, ld + .5, 8, cx + x, 2.97, z0 + .1, Math.PI / 2, 0);
+  hvShed(T, B, cx - wr / 2 - .3, cx + wr / 2 + .3, z0 - .02, ya, z0 - ld - .4, yb);
+  const pz = z0 - ld - .3 - 2.45, pw = Math.min(3.4, wr * .5), pl = 3.6; if(!hd.noPool){ B.box('stone', pw + .5, .1, pl + .5, cx, .05, pz); B.box('pool', pw, .02, pl, cx, .156, pz); B.box('stone', pw + .5, .06, .25, cx, .15, pz - pl / 2 - .12); B.box('stone', pw + .5, .06, .25, cx, .15, pz + pl / 2 + .12); }   // landscape.js draws its own pool when Landscaping is on
+  hvPot(T, B, cx - wr / 2 - 1, z0 - ld - 1.5, 0); hvPot(T, B, cx + wr / 2 + 1, z0 - ld - 1.5, 0);
 }
 
 // contact-shadow decal (blurred dark rect, drawn once, shared), placed on the pad
@@ -258,7 +278,7 @@ function hvDecal(T, w, d){
   m.rotation.x = -Math.PI / 2; m.position.y = .03; m.renderOrder = 1; Object.defineProperty(m, 'castShadow', { get: () => false, set(){} }); Object.defineProperty(m, 'receiveShadow', { get: () => false, set(){} }); return m;
 }
 function buildHouseV2(T, style, hd){
-  const B = hvBuilder(T, houseMaterials(T)), top = (style === 'C' ? hvC : style === 'B' ? hvB : hvA)(T, B, hd), g = B.finish();
+  const B = hvBuilder(T, houseMaterials(T)), top = (style === 'C' ? hvC : style === 'B' ? hvB : hvA)(T, B, hd); hvRear(T, B, hd, style); const g = B.finish();
   g.add(hvDecal(T, hd.w, hd.d)); g.userData.top = top; return g;
 }
 

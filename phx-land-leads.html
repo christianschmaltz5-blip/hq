@@ -1279,7 +1279,7 @@ function mailPrint(kind, leads, round){
 }
 const otMaxN = () => Math.max(1, parseInt((document.getElementById('otMax') || {}).value, 10) || 25);   // same cap for letters, stack and envelopes so the batches match
 function otPrintStack(){   // one tab: each ready lead's letter followed by its one-pager, in the order you stuff the envelopes
-  const ok = (window._otRows || []).filter(l => l.ownerMailAddress && !fmtEnvelope(l).warn).slice(0, otMaxN());
+  const ok = (window._otRows || []).filter(l => l.landUseClass === 'residential' && l.ownerMailAddress && !fmtEnvelope(l).warn).slice(0, otMaxN());
   if(!ok.length){ document.getElementById('otPrintNote').textContent = 'Nothing to print: no leads in the table have a good mailing address.'; return; }
   const date = new Date().toLocaleDateString('en-US', {month:'long', day:'numeric', year:'numeric'}), ret = 'Christian Schmaltz\nP.O. Box 11097\nPhoenix, AZ 85061';
   try{ localStorage.setItem('onepagerBatch', JSON.stringify(ok.map(l => ({apn: l.apn, encl: !!onePagerLink(l), letter: letterPage(l, 1, date, ret)})))); }catch(e){ document.getElementById('otPrintNote').textContent = 'Could not prepare the stack (browser storage is full or blocked).'; return; }
@@ -1287,7 +1287,7 @@ function otPrintStack(){   // one tab: each ready lead's letter followed by its 
   document.getElementById('otPrintNote').textContent = `Opened ${ok.length} letters with their one-pagers in a new tab. Click Print all there once the maps finish loading.`;
 }
 function otPrint(kind){
-  const r = mailPrint(kind, (window._otRows || []).filter(l => l.ownerMailAddress && !fmtEnvelope(l).warn).slice(0, otMaxN()), Number(document.getElementById('otRound').value));
+  const r = mailPrint(kind, (window._otRows || []).filter(l => l.landUseClass === 'residential' && l.ownerMailAddress && !fmtEnvelope(l).warn).slice(0, otMaxN()), Number(document.getElementById('otRound').value));
   document.getElementById('otPrintNote').textContent = r.printed ? `Sent ${r.printed} ${kind === 'env' ? 'envelopes' : 'letters'} to the printer.` + (r.skipped ? ` Skipped ${r.skipped} with a bad or missing mailing address.` : '') : 'Nothing to print: no leads in the table have a good mailing address.';
 }
 function renderOutreachTracker(){
@@ -1298,8 +1298,8 @@ function renderOutreachTracker(){
   const any = l => m.phone[l.apn] || m.email[l.apn] || m.letter[l.apn];
   const rows = all.filter(l => show === 'all' || (show === 'none' && !any(l)) || (show === 'any' && any(l)) || (show === 'noletter' && !m.letter[l.apn]) || (show === 'nophone' && !m.phone[l.apn]) || (show === 'noemail' && !m.email[l.apn]));
   window._otRows = rows;
-  const nOk = rows.filter(l => l.ownerMailAddress && !fmtEnvelope(l).warn).length, pn = document.getElementById('otPrintNote');
-  if(pn) pn.textContent = `${nOk} of ${rows.length} leads below are ready to print` + (rows.length > nOk ? `; ${rows.length - nOk} are skipped because the mailing address needs a check.` : '.');
+  const nOk = rows.filter(l => l.landUseClass === 'residential' && l.ownerMailAddress && !fmtEnvelope(l).warn).length, pn = document.getElementById('otPrintNote');
+  if(pn) pn.textContent = `${nOk} of ${rows.length} leads below are ready to print` + (rows.length > nOk ? `; ${rows.length - nOk} are skipped (commercial lot or mailing address needs a check).` : '.');
   const n = k => all.filter(l => m[k][l.apn]).length;
   document.getElementById('otSummary').textContent = `${all.length} leads at this score: ${n('phone')} called, ${n('email')} emailed, ${n('letter')} letters written`;
   const box = (k, l) => `<td style="text-align:center;white-space:nowrap;"><label style="cursor:pointer;"><input type="checkbox" ${m[k][l.apn] ? 'checked' : ''} onchange="otToggle('${k}','${esc(l.apn)}',this)"> <span style="font-size:11px;color:var(--text-soft);">${m[k][l.apn] ? esc(m[k][l.apn]) : ''}</span></label></td>`;
@@ -1817,7 +1817,7 @@ function loadThree(){
 function addLandscape(scene, ctx, info){ try{ return typeof buildLandscape === 'function' ? buildLandscape(info.T, scene, Object.assign({ ctx, frontKnown: !ctx || ctx.frontKnown !== false }, info)) : null; }catch(e){ console.warn('landscape', e); return null; } }   // phx-land-leads/landscape.js; off by default, never breaks the viewer
 function disposeView(id){
   const v = p3dViews[id]; if(!v) return; delete p3dViews[id];
-  cancelAnimationFrame(v.q); v.ro.disconnect(); p3dCam[v.apn] = Object.assign({}, v.st);
+  v.dead = true; cancelAnimationFrame(v.q); v.ro.disconnect(); p3dCam[v.apn] = Object.assign({}, v.st);
   v.scene.traverse(o => { if(o.geometry) o.geometry.dispose(); [].concat(o.material || []).forEach(m => { if(m.map) m.map.dispose(); m.dispose(); }); });
   v.renderer.dispose(); v.renderer.forceContextLoss();
 }
@@ -1931,42 +1931,125 @@ function buildHouse(T, style, hd){
   g.userData.top = H + 3;
   return g;
 }
+// ---- ground look: aerial imagery (Esri World_Imagery, the same tiles the page's maps use; CORS-open) + soft slope heat map, both painted into one canvas texture over the parcel bbox
+const terrMode = {}, p3dTiles = {};   // apn -> 'img' | 'heat' | 'both'; apn -> Promise<canvas|null>
+function p3dTex(id, apn, m){ terrMode[apn] = m; ['img', 'heat', 'both'].forEach(k => { const e = document.getElementById('p3dtx' + k + '-' + id); if(e) e.classList.toggle('on', k === m); }); const v = p3dViews[id]; if(v && v.setTex) v.setTex(m); }
+function p3dImagery(apn, lng0, lat0, kx, bb){   // bb = [x0, y0, x1, y1] local meters -> canvas of the bbox (north up) or null when any tile fails / the canvas is tainted
+  if(p3dTiles[apn]) return p3dTiles[apn];
+  return p3dTiles[apn] = (async () => {
+    const lo = [lng0 + bb[0] / kx, lat0 + bb[1] / 110540], hi = [lng0 + bb[2] / kx, lat0 + bb[3] / 110540];
+    const tx = (g, z) => (g + 180) / 360 * 2 ** z, ty = (l, z) => { const s = Math.sin(l * Math.PI / 180); return (.5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI)) * 2 ** z; };
+    let z = 19; const cnt = z => (Math.floor(tx(hi[0], z)) - Math.floor(tx(lo[0], z)) + 1) * (Math.floor(ty(lo[1], z)) - Math.floor(ty(hi[1], z)) + 1); while(z > 13 && cnt(z) > 20) z--;
+    const px0 = tx(lo[0], z) * 256, px1 = tx(hi[0], z) * 256, py0 = ty(hi[1], z) * 256, py1 = ty(lo[1], z) * 256, jobs = [];
+    for(let i = Math.floor(px0 / 256); i <= Math.floor(px1 / 256); i++) for(let j = Math.floor(py0 / 256); j <= Math.floor(py1 / 256); j++) jobs.push([i, j]);
+    const c = document.createElement('canvas'); c.width = Math.max(2, Math.round(px1 - px0)); c.height = Math.max(2, Math.round(py1 - py0)); const x = c.getContext('2d'); let ok = 0;
+    await Promise.all(jobs.map(([i, j]) => new Promise(res => { const im = new Image(), to = setTimeout(res, 15000); im.crossOrigin = 'anonymous'; im.onload = () => { clearTimeout(to); x.drawImage(im, i * 256 - px0, j * 256 - py0); ok++; res(); }; im.onerror = () => { clearTimeout(to); res(); };
+      im.src = `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${j}/${i}`; })));
+    if(ok !== jobs.length) return null;
+    try{ x.getImageData(0, 0, 1, 1); }catch(e){ return null; }
+    return c;
+  })().catch(() => null);
+}
+function p3dHeat(el, W, H, bb){   // slope % bilinearly blended between USGS cells, green -> yellow -> orange -> red (same break points as the legend), canvas aligned to the bbox
+  const c = el.cells, nx = Math.max(1, c.findIndex(k => k.y !== c[0].y) < 0 ? c.length : c.findIndex(k => k.y !== c[0].y)), ny = c.length / nx, sl = el.sl.slice(), cx0 = c[0].x, cy0 = c[0].y;
+  for(let pass = 0; pass < 3; pass++){ const o = sl.slice(); for(let j = 0; j < ny; j++) for(let i = 0; i < nx; i++){ let t = 0, w = 0; for(let dj = -1; dj <= 1; dj++) for(let di = -1; di <= 1; di++){ const ii = i + di, jj = j + dj; if(ii < 0 || jj < 0 || ii >= nx || jj >= ny) continue; const q = o[jj * nx + ii]; if(q == null) continue; const ww = (di ? 1 : 2) * (dj ? 1 : 2); t += q * ww; w += ww; } if(w) sl[j * nx + i] = t / w; } }   // 3 Gaussian-ish passes over the cell grid: the per-cell slopes from 10 m USGS samples are noisy
+  const stops = [[2.5, [76, 175, 80]], [7.5, [253, 216, 53]], [12.5, [251, 140, 0]], [17.5, [211, 47, 47]]];
+  const col = s => { if(s <= stops[0][0]) return stops[0][1]; for(let k = 1; k < stops.length; k++) if(s <= stops[k][0]){ const t = (s - stops[k - 1][0]) / (stops[k][0] - stops[k - 1][0]), A = stops[k - 1][1], B = stops[k][1]; return [A[0] + (B[0] - A[0]) * t, A[1] + (B[1] - A[1]) * t, A[2] + (B[2] - A[2]) * t]; } return stops[3][1]; };
+  const at = (x, y) => { const u = (x - cx0) / el.dx, v = (y - cy0) / el.dy, i = Math.floor(u), j = Math.floor(v), fu = u - i, fv = v - j; let s = 0, w = 0;
+    [[0, 0, (1 - fu) * (1 - fv)], [1, 0, fu * (1 - fv)], [0, 1, (1 - fu) * fv], [1, 1, fu * fv]].forEach(([di, dj, ww]) => { const q = sl[Math.min(ny - 1, Math.max(0, j + dj)) * nx + Math.min(nx - 1, Math.max(0, i + di))]; if(q != null){ s += q * ww; w += ww; } }); return w > 1e-9 ? s / w : null; };
+  const w = Math.min(W, 96), h = Math.max(2, Math.round(w * H / W)), cv = document.createElement('canvas'); cv.width = w; cv.height = h; const x = cv.getContext('2d'), im = x.createImageData(w, h);
+  for(let j = 0; j < h; j++) for(let i = 0; i < w; i++){ const s = at(bb[0] + (i + .5) / w * (bb[2] - bb[0]), bb[1] + (1 - (j + .5) / h) * (bb[3] - bb[1])), k = (j * w + i) * 4, q = s == null ? [200, 190, 160] : col(s); im.data[k] = q[0]; im.data[k + 1] = q[1]; im.data[k + 2] = q[2]; im.data[k + 3] = 255; }
+  x.putImageData(im, 0, 0); return cv;
+}
+// signed distance (m, negative inside) from plan point (x,y) to a house pad rectangle in the house frame (u along the front, v toward the road)
+function p3dPadD(p, x, y){ const r0 = x - p.c[0], r1 = y - p.c[1], u = r0 * p.xa[0] + r1 * p.xa[1], v = r0 * p.za[0] + r1 * p.za[1], dx = Math.max(p.u0 - u, u - p.u1), dz = Math.max(p.v0 - v, v - p.v1); return Math.hypot(Math.max(dx, 0), Math.max(dz, 0)) + Math.min(Math.max(dx, dz), 0); }
 function buildView(T, box, a){
-  const { R, Ls, Fr, el, hd, style, split, apn } = a, V3 = T.Vector3, EX = 1.5, GREEN = '#cfd9bf', SC = ['#4caf50', '#fdd835', '#fb8c00', '#d32f2f'], sc4 = s => s >= 15 ? 3 : s >= 10 ? 2 : s >= 5 ? 1 : 0;
+  const { R, Ls, Fr, el, hd, style, split, apn } = a, V3 = T.Vector3, EX = 1.5;
   const renderer = new T.WebGLRenderer({ antialias: true }); renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2)); renderer.shadowMap.enabled = true; renderer.shadowMap.type = T.PCFSoftShadowMap;
-  const scene = new T.Scene(); scene.background = new T.Color('#eef2f6'); try{ if(typeof applyStudioLook === 'function') applyStudioLook(T, renderer, scene); }catch(e){ console.warn('studio look', e); } const cam = new T.PerspectiveCamera(42, 4 / 3, .5, 6000), gh = p3dElev(el, EX);
-  const xs = R.map(p => p[0]), ys = R.map(p => p[1]), bx = (Math.min(...xs) + Math.max(...xs)) / 2, by = (Math.min(...ys) + Math.max(...ys)) / 2, span = Math.max(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys), 20);
-  const P3 = (x, y, h) => new V3(x, h, -y), navy = new T.MeshBasicMaterial({ color: '#1f3a5f' }), cyan = new T.MeshBasicMaterial({ color: '#00bcd4' }), gold = new T.MeshBasicMaterial({ color: '#b8860b' });
-  // ground: triangulated county ring, subdivided so slope colors / relief follow the USGS grid; flat slab when there is no elevation data
+  const scene = new T.Scene(); scene.background = new T.Color('#eef2f6'); try{ if(typeof applyStudioLook === 'function') applyStudioLook(T, renderer, scene); }catch(e){ console.warn('studio look', e); } const cam = new T.PerspectiveCamera(42, 4 / 3, .5, 6000), gh0 = p3dElev(el, EX);
+  try{ const dome = scene.userData.studio && scene.userData.studio.dome; if(dome){   // soft sky: pale horizon -> blue zenith (tinted by scene.background, so the sun slider still recolours it)
+    const g = dome.geometry, p = g.attributes.position, ca = [], c = new T.Color(), zen = new T.Color('#86aee0'), hor = new T.Color('#ffffff'), gnd = new T.Color('#dde5ee');
+    for(let i = 0; i < p.count; i++){ const y = p.getY(i) / 4000; if(y > 0) c.copy(hor).lerp(zen, Math.pow(y, .55) * .85); else c.copy(hor).lerp(gnd, Math.min(1, -y * 3)); ca.push(c.r, c.g, c.b); }
+    g.setAttribute('color', new T.Float32BufferAttribute(ca, 3)); } }catch(e){ console.warn('sky', e); }
+  const xs = R.map(p => p[0]), ys = R.map(p => p[1]), bb0 = Math.min(...xs), bb1 = Math.min(...ys), bb2 = Math.max(...xs), bb3 = Math.max(...ys), bbw = Math.max(1, bb2 - bb0), bbh = Math.max(1, bb3 - bb1), bx = (bb0 + bb2) / 2, by = (bb1 + bb3) / 2, span = Math.max(bbw, bbh, 20);
+  const P3 = (x, y, h) => new V3(x, h, -y), navy = new T.MeshBasicMaterial({ color: '#f7f3e8' }), cyan = new T.MeshBasicMaterial({ color: '#19c6dc' }), gold = new T.MeshBasicMaterial({ color: '#d9a21b' }), sstep = t => t * t * (3 - 2 * t);
+  // ground height: USGS grid (bilinear) softened by a 9-tap blur so slopes shade smoothly, then the house pads are graded into it (cut uphill / fill + retaining wall downhill)
+  const sm = el ? Math.min(el.dx, el.dy) * .7 : 0, gB = el ? (x, y) => (4 * gh0(x, y) + 2 * (gh0(x + sm, y) + gh0(x - sm, y) + gh0(x, y + sm) + gh0(x, y - sm)) + gh0(x + sm, y + sm) + gh0(x - sm, y + sm) + gh0(x + sm, y - sm) + gh0(x - sm, y - sm)) / 16 : () => 0;
+  // houses: oriented to the longest road-front edge, facing the road; one level pad per house (mean of the footprint ground = balanced cut and fill), 1.4 m margin round the sides/back and a 6.5 m garage forecourt
+  const fe = Fr.reduce((b, e) => !b || Math.hypot(e[1][0] - e[0][0], e[1][1] - e[0][1]) > Math.hypot(b[1][0] - b[0][0], b[1][1] - b[0][1]) ? e : b, null), ang = fe ? Math.atan2(fe[1][1] - fe[0][1], fe[1][0] - fe[0][0]) : 0, ca = Math.cos(ang), sa = Math.sin(ang);
+  const plc = Ls.map(l => {
+    const c = [l.reduce((t, p) => t + p[0], 0) / l.length, l.reduce((t, p) => t + p[1], 0) / l.length], mid = fe ? [(fe[0][0] + fe[1][0]) / 2 - c[0], (fe[0][1] + fe[1][1]) / 2 - c[1]] : [0, -1], s = (mid[0] * -sa + mid[1] * ca) >= 0 ? 1 : -1;
+    const xa = s > 0 ? new V3(-ca, 0, sa) : new V3(ca, 0, -sa), za = s > 0 ? new V3(-sa, 0, -ca) : new V3(sa, 0, ca), hw = hd.w / 2, hz = hd.d / 2, xaP = [xa.x, -xa.z], zaP = [za.x, -za.z];
+    const ph = [[0, 0], [hw, hz], [-hw, hz], [hw, -hz], [-hw, -hz]].map(([u, v]) => gB(c[0] + u * xaP[0] + v * zaP[0], c[1] + u * xaP[1] + v * zaP[1])).reduce((t, v) => t + v, 0) / 5;
+    return { c, mid, xa, za, fd: fe ? mid[0] * za.x - mid[1] * za.z : 30, pad: { c, xa: xaP, za: zaP, u0: -hw - 1.4, u1: hw + 1.4, v0: -hz - 9, v1: hz + 6.5, ph } };
+  });
+  const pads = plc.map(q => q.pad);
+  const gh = (x, y) => { const b = gB(x, y); let bd = 1e9, bp = null; for(const p of pads){ const d = p3dPadD(p, x, y); if(d < bd){ bd = d; bp = p; } }
+    if(!bp) return b; if(bd <= 0) return bp.ph; if(b <= bp.ph) return bd <= .2 ? bp.ph : b;   // downhill of the pad: true ground, the retaining wall hides the step
+    const Wb = Math.min(16, Math.max(2.5, 2.2 * (b - bp.ph))); return bp.ph + (b - bp.ph) * sstep(Math.min(1, bd / Wb)); };   // uphill: smooth cut bank
+  // terrain: regular grid clipped to the county ring (so no T-junction cracks), shared vertices with analytic smooth normals, UVs = bbox fraction for the draped texture
   const rr = R.slice(); if(rr.length > 1 && rr[0][0] === rr[rr.length - 1][0] && rr[0][1] === rr[rr.length - 1][1]) rr.pop();
-  const nx = el ? Math.max(1, el.cells.findIndex(k => k.y !== el.cells[0].y) < 0 ? el.cells.length : el.cells.findIndex(k => k.y !== el.cells[0].y)) : 1, ny = el ? el.cells.length / nx : 1;
-  const slopeAt = slopeAtFn(el), colAt = (x, y) => { const s = slopeAt(x, y); return s == null ? GREEN : SC[sc4(s)]; };
-  const pos = [], col = [], cc = new T.Color(), tgt = el ? Math.min(el.dx, el.dy) * .7 : 1e9;
-  const emit = (A, B, C) => { const q = [A, B, C].map(p => P3(p[0], p[1], gh(p[0], p[1]))); if(q[1].clone().sub(q[0]).cross(q[2].clone().sub(q[0])).y < 0) q.reverse(); cc.set(colAt((A[0] + B[0] + C[0]) / 3, (A[1] + B[1] + C[1]) / 3)); q.forEach(p => { pos.push(p.x, p.y, p.z); col.push(cc.r, cc.g, cc.b); }); };
-  const sub = (A, B, C, dp) => { const L = Math.max(Math.hypot(A[0] - B[0], A[1] - B[1]), Math.hypot(B[0] - C[0], B[1] - C[1]), Math.hypot(C[0] - A[0], C[1] - A[1])); if(L <= tgt || dp > 6) return emit(A, B, C);
-    const Mi = (p, q) => [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2], ab = Mi(A, B), bc = Mi(B, C), ca = Mi(C, A); sub(A, ab, ca, dp + 1); sub(ab, B, bc, dp + 1); sub(ca, bc, C, dp + 1); sub(ab, bc, ca, dp + 1); };
-  T.ShapeUtils.triangulateShape(rr.map(p => new T.Vector2(p[0], p[1])), []).forEach(t => sub(rr[t[0]], rr[t[1]], rr[t[2]], 0));
-  const gg = new T.BufferGeometry(); gg.setAttribute('position', new T.Float32BufferAttribute(pos, 3)); gg.setAttribute('color', new T.Float32BufferAttribute(col, 3)); gg.computeVertexNormals();
-  const top = new T.Mesh(gg, new T.MeshStandardMaterial({ vertexColors: true, roughness: 1 })); top.receiveShadow = true; scene.add(top);
-  const sp = [], BASE = -2;   // slab sides
-  rr.forEach((p, i) => { const q = rr[(i + 1) % rr.length], a0 = P3(p[0], p[1], gh(p[0], p[1])), b0 = P3(q[0], q[1], gh(q[0], q[1])); [a0, b0, new V3(b0.x, BASE, b0.z), a0, new V3(b0.x, BASE, b0.z), new V3(a0.x, BASE, a0.z)].forEach(v => sp.push(v.x, v.y, v.z)); });
-  const sg = new T.BufferGeometry(); sg.setAttribute('position', new T.Float32BufferAttribute(sp, 3)); sg.computeVertexNormals(); scene.add(new T.Mesh(sg, new T.MeshStandardMaterial({ color: '#7d8b6e', roughness: 1, side: T.DoubleSide })));
+  const gs = Math.max(.6, Math.sqrt(bbw * bbh / 18000)), ni = Math.ceil(bbw / gs), nj = Math.ceil(bbh / gs), vmap = new Map(), vp = [], vn = [], vu = [], ix = []; let zmx = 0;
+  const vid = (x, y) => { const k = Math.round(x * 1e4) + ',' + Math.round(y * 1e4); let i = vmap.get(k); if(i === undefined){ i = vmap.size; vmap.set(k, i); const h = gh(x, y), e = Math.max(.35, gs * .5), hx = (gh(x + e, y) - gh(x - e, y)) / (2 * e), hy = (gh(x, y + e) - gh(x, y - e)) / (2 * e), n = new V3(-hx, 1, hy).normalize();
+    vp.push(x, h, -y); vn.push(n.x, n.y, n.z); vu.push((x - bb0) / bbw, (y - bb1) / bbh); zmx = Math.max(zmx, h); } return i; };
+  const clipHP = (P, f) => { const o = []; for(let i = 0; i < P.length; i++){ const A = P[i], B = P[(i + 1) % P.length], fa = f(A), fb = f(B); if(fa >= 0) o.push(A); if((fa >= 0) !== (fb >= 0)){ const t = fa / (fa - fb); o.push([A[0] + (B[0] - A[0]) * t, A[1] + (B[1] - A[1]) * t]); } } return o; };
+  for(let j = 0; j < nj; j++) for(let i = 0; i < ni; i++){
+    const xa0 = bb0 + i * gs, xb0 = xa0 + gs, ya0 = bb1 + j * gs, yb0 = ya0 + gs;
+    let P = clipHP(rr, p => p[0] - xa0); if(P.length < 3) continue; P = clipHP(P, p => xb0 - p[0]); if(P.length < 3) continue; P = clipHP(P, p => p[1] - ya0); if(P.length < 3) continue; P = clipHP(P, p => yb0 - p[1]); if(P.length < 3) continue;
+    const tri = T.ShapeUtils.triangulateShape(P.map(p => new T.Vector2(p[0], p[1])), []);
+    tri.forEach(t => { const A = P[t[0]], B = P[t[1]], C = P[t[2]], ar = (B[0] - A[0]) * (C[1] - A[1]) - (B[1] - A[1]) * (C[0] - A[0]); if(Math.abs(ar) < 1e-7) return; const q = [vid(A[0], A[1]), vid(B[0], B[1]), vid(C[0], C[1])]; if(ar < 0) q.reverse(); ix.push(q[0], q[1], q[2]); });
+  }
+  const BASE = -Math.max(3, zmx * .22 + 2);
+  const gg = new T.BufferGeometry(); gg.setAttribute('position', new T.Float32BufferAttribute(vp, 3)); gg.setAttribute('normal', new T.Float32BufferAttribute(vn, 3)); gg.setAttribute('uv', new T.Float32BufferAttribute(vu, 2)); gg.setIndex(ix);
+  const comp = document.createElement('canvas'), CS = 1536, W2 = Math.max(64, Math.round(bbw >= bbh ? CS : CS * bbw / bbh)), H2 = Math.max(64, Math.round(bbw >= bbh ? CS * bbh / bbw : CS)); comp.width = W2; comp.height = H2;
+  const tex = new T.CanvasTexture(comp); tex.colorSpace = T.SRGBColorSpace; tex.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy()); tex.wrapS = tex.wrapT = T.ClampToEdgeWrapping;
+  const top = new T.Mesh(gg, new T.MeshStandardMaterial({ map: tex, roughness: .95, metalness: 0 })); top.receiveShadow = true; scene.add(top);
+  // cross-section sides: layered earth (topsoil / sandy caliche / weathered rock / bedrock), following the ring at every grid-line crossing so the rim matches the terrain
+  const sp = [], sc = [], cc = new T.Color(), tops = [{ lo: () => BASE, hi: () => BASE * .55, c: '#7a6558' }, { lo: () => BASE * .55, hi: () => BASE * .2, c: '#b49a78' }, { lo: () => BASE * .2, hi: t => t - .9, c: '#c2a273' }, { lo: t => t - .9, hi: t => t, c: '#7d5a3a' }];
+  rr.forEach((p, i) => { const q = rr[(i + 1) % rr.length], ts = [0, 1]; const add = (p0, q0, o, g) => { if(Math.abs(q0 - p0) < 1e-9) return; const k0 = Math.ceil((Math.min(p0, q0) - o) / g), k1 = Math.floor((Math.max(p0, q0) - o) / g); for(let k = k0; k <= k1; k++){ const t = (o + k * g - p0) / (q0 - p0); if(t > 1e-6 && t < 1 - 1e-6) ts.push(t); } };
+    add(p[0], q[0], bb0, gs); add(p[1], q[1], bb1, gs); ts.sort((m, n) => m - n);
+    for(let s = 0; s < ts.length - 1; s++){ const x0 = p[0] + (q[0] - p[0]) * ts[s], y0 = p[1] + (q[1] - p[1]) * ts[s], x1 = p[0] + (q[0] - p[0]) * ts[s + 1], y1 = p[1] + (q[1] - p[1]) * ts[s + 1], t0 = gh(x0, y0), t1 = gh(x1, y1), jit = .94 + .1 * Math.abs((Math.sin(x0 * 12.9 + y0 * 78.2) * 43758.5) % 1);
+      tops.forEach(b => { const l0 = Math.min(b.lo(t0), t0), h0 = Math.max(l0, Math.min(b.hi(t0), t0)), l1 = Math.min(b.lo(t1), t1), h1 = Math.max(l1, Math.min(b.hi(t1), t1)); if(h0 - l0 < 1e-4 && h1 - l1 < 1e-4) return; cc.set(b.c).multiplyScalar(jit);
+        [[x0, y0, l0], [x1, y1, l1], [x1, y1, h1], [x0, y0, l0], [x1, y1, h1], [x0, y0, h0]].forEach(([x, y, h]) => { sp.push(x, h, -y); sc.push(cc.r, cc.g, cc.b); }); }); } });
+  const sg = new T.BufferGeometry(); sg.setAttribute('position', new T.Float32BufferAttribute(sp, 3)); sg.setAttribute('color', new T.Float32BufferAttribute(sc, 3)); sg.computeVertexNormals(); const sw = new T.Mesh(sg, new T.MeshStandardMaterial({ vertexColors: true, roughness: 1, side: T.DoubleSide })); sw.receiveShadow = true; scene.add(sw);
+  { const cg = new T.BufferGeometry(), cp = []; T.ShapeUtils.triangulateShape(rr.map(p => new T.Vector2(p[0], p[1])), []).forEach(t => t.forEach(k => cp.push(rr[k][0], BASE, -rr[k][1]))); cg.setAttribute('position', new T.Float32BufferAttribute(cp, 3)); cg.computeVertexNormals(); scene.add(new T.Mesh(cg, new T.MeshStandardMaterial({ color: '#3b3028', roughness: 1, side: T.DoubleSide }))); }
+  // retaining walls on every pad side where the ground falls away more than ~0.2 m (stone courses + a coping lip)
+  const stoneTex = p3dTexture(T, 128, 128, x => { x.fillStyle = '#8c7e69'; x.fillRect(0, 0, 128, 128); for(let j = 0; j < 4; j++) for(let i = -1; i < 4; i++){ const k = 168 + (((i + 3) * 7 + j * 13) % 5) * 9; x.fillStyle = `rgb(${k + 22},${k + 6},${k - 24})`; x.fillRect(i * 32 + (j % 2 ? 16 : 0) + 1.5, j * 32 + 1.5, 29, 29); } });
+  const wm = new T.MeshStandardMaterial({ map: stoneTex, roughness: 1, side: T.DoubleSide }), cm = new T.MeshStandardMaterial({ color: '#d9cfba', roughness: .9, side: T.DoubleSide });
+  const wallPos = [], wallUv = [], copPos = []; let wallLen = 0;
+  const Dw = .25 + 1.05 * gs;   // wall plane sits one grid cell beyond the pad step, so the coarse terrain ramp is hidden behind it; a flat stone deck covers the strip between pad edge and wall
+  pads.forEach(p => { const sides = [[[p.u0, p.v0], [p.u1, p.v0], [0, -1]], [[p.u1, p.v0], [p.u1, p.v1], [1, 0]], [[p.u1, p.v1], [p.u0, p.v1], [0, 1]], [[p.u0, p.v1], [p.u0, p.v0], [-1, 0]]], pl = (u, v) => [p.c[0] + u * p.xa[0] + v * p.za[0], p.c[1] + u * p.xa[1] + v * p.za[1]];
+    sides.forEach(([A, B, n]) => { const L0 = Math.hypot(B[0] - A[0], B[1] - A[1]), dx = (B[0] - A[0]) / L0, dz = (B[1] - A[1]) / L0, L = L0 + 2 * Dw, k = Math.max(2, Math.ceil(L / .7)), pts = []; for(let s = 0; s <= k; s++){ const f = s / k, u = A[0] - dx * Dw + dx * L * f, v = A[1] - dz * Dw + dz * L * f, w = pl(u + n[0] * Dw, v + n[1] * Dw), o = pl(u + n[0] * (Dw + .5), v + n[1] * (Dw + .5)), i = pl(u, v); pts.push({ w, i, b: gh(o[0], o[1]) }); }
+      for(let s = 0; s < k; s++){ const A0 = pts[s], B0 = pts[s + 1]; if(p.ph - A0.b < .2 || p.ph - B0.b < .2) continue; const bot = Math.min(A0.b, B0.b) - .5, yt = p.ph + .1, ds = L / k, h = yt - bot;
+        [[A0, yt, 0, 0], [B0, yt, ds, 0], [B0, bot, ds, h], [A0, yt, 0, 0], [B0, bot, ds, h], [A0, bot, 0, h]].forEach(([q, y, u, v]) => { wallPos.push(q.w[0], y, -q.w[1]); wallUv.push((wallLen + u) / 1.2, v / .6); });
+        [[A0.w, 0], [B0.w, 0], [B0.i, 1], [A0.w, 0], [B0.i, 1], [A0.i, 1]].forEach(([q]) => copPos.push(q[0], yt, -q[1])); wallLen += ds; } }); });
+  if(wallPos.length){ const g1 = new T.BufferGeometry(); g1.setAttribute('position', new T.Float32BufferAttribute(wallPos, 3)); g1.setAttribute('uv', new T.Float32BufferAttribute(wallUv, 2)); g1.computeVertexNormals(); const m1 = new T.Mesh(g1, wm); m1.castShadow = m1.receiveShadow = true; scene.add(m1);
+    const g2 = new T.BufferGeometry(); g2.setAttribute('position', new T.Float32BufferAttribute(copPos, 3)); g2.computeVertexNormals(); const m2 = new T.Mesh(g2, cm); m2.castShadow = m2.receiveShadow = true; scene.add(m2); }
   const bar = (p, q, r, m, par) => { const dv = q.clone().sub(p), len = dv.length(); if(len < 1e-6) return; const o = new T.Mesh(new T.CylinderGeometry(r, r, len, 6), m); o.position.copy(p).add(q).multiplyScalar(.5); o.quaternion.setFromUnitVectors(new V3(0, 1, 0), dv.normalize()); (par || scene).add(o); };
   const drape = (pts, closed, r, m) => { const n = closed ? pts.length : pts.length - 1; for(let i = 0; i < n; i++){ const p = pts[i], q = pts[(i + 1) % pts.length], k = Math.max(1, Math.ceil(Math.hypot(q[0] - p[0], q[1] - p[1]) / 4)); let last = null;
-    for(let s = 0; s <= k; s++){ const x = p[0] + (q[0] - p[0]) * s / k, y = p[1] + (q[1] - p[1]) * s / k, v = P3(x, y, gh(x, y) + .15); if(last) bar(last, v, r, m); last = v; } } };
-  const lr = Math.max(.25, span * .004); drape(rr, true, lr, navy); Fr.forEach(e => drape(e, false, lr * 1.4, cyan)); if(split) Ls.forEach(l => drape(l, true, lr * .8, gold));
-  // houses: oriented to the longest road-front edge, facing the road
-  const fe = Fr.reduce((b, e) => !b || Math.hypot(e[1][0] - e[0][0], e[1][1] - e[0][1]) > Math.hypot(b[1][0] - b[0][0], b[1][1] - b[0][1]) ? e : b, null), ang = fe ? Math.atan2(fe[1][1] - fe[0][1], fe[1][0] - fe[0][0]) : 0, ca = Math.cos(ang), sa = Math.sin(ang);
-  let front3 = new V3(0, 0, 1), c0 = new V3(bx, 0, -by), fdist = 30; const houses = [];
-  Ls.forEach((l, li) => {
-    const c = [l.reduce((t, p) => t + p[0], 0) / l.length, l.reduce((t, p) => t + p[1], 0) / l.length], mid = fe ? [(fe[0][0] + fe[1][0]) / 2 - c[0], (fe[0][1] + fe[1][1]) / 2 - c[1]] : [0, -1], s = (mid[0] * -sa + mid[1] * ca) >= 0 ? 1 : -1;
-    const xa = s > 0 ? new V3(-ca, 0, sa) : new V3(ca, 0, -sa), za = s > 0 ? new V3(-sa, 0, -ca) : new V3(sa, 0, ca), ya = new V3(0, 1, 0), hg = (() => { try{ if(typeof buildHouseV2 === 'function') return buildHouseV2(T, style, hd); }catch(e){ console.warn('houses.js', e); } return buildHouse(T, style, hd); })(), hw = hd.w / 2, hz = hd.d / 2;
-    const ys2 = [[0, 0], [hw, hz], [-hw, hz], [hw, -hz], [-hw, -hz]].map(([u, v]) => gh(c[0] + u * xa.x + v * za.x, c[1] - u * xa.z - v * za.z)), top0 = Math.max(...ys2), low = Math.min(...ys2);
+    for(let s = 0; s <= k; s++){ const x = p[0] + (q[0] - p[0]) * s / k, y = p[1] + (q[1] - p[1]) * s / k, v = P3(x, y, gh(x, y) + .1); if(last) bar(last, v, r, m); last = v; } } };
+  const lr = Math.max(.12, span * .0016); drape(rr, true, lr, navy); Fr.forEach(e => drape(e, false, lr * 1.3, cyan)); if(split) Ls.forEach(l => drape(l, true, lr * .7, gold));
+  // houses: each sits on its graded pad, base sunk into the ground on a concrete stem wall with two footing steps
+  let front3 = new V3(0, 0, 1), c0 = new V3(bx, 0, -by), fdist = 30; const houses = [], stemM = new T.MeshStandardMaterial({ color: '#a39887', roughness: 1 }), stepM = new T.MeshStandardMaterial({ color: '#b9ae9a', roughness: 1 });
+  plc.forEach((q, li) => {
+    const { c, xa, za, pad } = q, ya = new V3(0, 1, 0), hg = (() => { try{ const lsOn = typeof landSt === 'function' && landSt(apn).on && landSt(apn).pool; if(typeof buildHouseV2 === 'function') return buildHouseV2(T, style, Object.assign({}, hd, { noPool: !!lsOn })); }catch(e){ console.warn('houses.js', e); } return buildHouse(T, style, hd); })(), top0 = pad.ph;
     const og = new T.Group(); og.add(hg); og.quaternion.setFromRotationMatrix(new T.Matrix4().makeBasis(xa, ya, za)); og.position.set(c[0], top0, -c[1]); scene.add(og);
-    const fnd = new T.Mesh(new T.BoxGeometry(hd.w, top0 - low + 1, hd.d), new T.MeshStandardMaterial({ color: '#d8ccb4', roughness: 1 })); fnd.position.set(0, -(top0 - low + 1) / 2, 0); og.add(fnd);
+    const stem = new T.Mesh(new T.BoxGeometry(hd.w + .16, .9, hd.d + .16), stemM); stem.position.set(0, -.25, 0); og.add(stem);
+    const st1 = new T.Mesh(new T.BoxGeometry(hd.w + .55, .87, hd.d + .55), stepM); st1.position.set(0, -.365, 0); og.add(st1);
     og.traverse(o => { if(o.isMesh){ o.castShadow = true; o.receiveShadow = true; } }); houses.push({ c, xa: [xa.x, -xa.z], za: [za.x, -za.z], w: hd.w, d: hd.d, top0 });
-    if(li === 0){ front3 = za.clone(); c0 = new V3(c[0], top0, -c[1]); fdist = fe ? mid[0] * za.x - mid[1] * za.z : 30; }
+    if(li === 0){ front3 = za.clone(); c0 = new V3(c[0], top0, -c[1]); fdist = q.fd; }
   });
+  // texture composer (imagery / heat / both) + the graded pad, garage drive and entry path painted on top
+  const cx2 = comp.getContext('2d'), toPx = (x, y) => [(x - bb0) / bbw * W2, (1 - (y - bb1) / bbh) * H2];
+  const heat = el ? p3dHeat(el, W2, H2, [bb0, bb1, bb2, bb3]) : null; let img = null;
+  const poly = (p, u0, u1, v0, v1) => { cx2.beginPath(); [[u0, v0], [u1, v0], [u1, v1], [u0, v1]].forEach(([u, v], i) => { const g = toPx(p.c[0] + u * p.xa[0] + v * p.za[0], p.c[1] + u * p.xa[1] + v * p.za[1]); i ? cx2.lineTo(g[0], g[1]) : cx2.moveTo(g[0], g[1]); }); cx2.closePath(); };
+  const features = () => plc.forEach((q, li) => { const p = q.pad, hw = hd.w / 2, hz = hd.d / 2, gw = Math.min(hd.w * .35, 65.03 / hd.d), gx = hw - gw / 2, L = Math.min(45, Math.max(8, (li === 0 ? fdist : q.fd) - hz)), px = W2 / bbw;
+    cx2.globalAlpha = .8; cx2.fillStyle = '#cdbf9f'; poly(p, p.u0, p.u1, p.v0, p.v1); cx2.fill(); cx2.globalAlpha = .9; cx2.strokeStyle = '#6f624b'; cx2.lineWidth = Math.max(1.5, .08 * px); cx2.stroke();   // graded pad (gravel apron) + its edge
+    cx2.globalAlpha = .92; cx2.fillStyle = '#b6b1a6'; poly(p, gx - Math.min(3.4, gw - .8) / 2 - .3, gx + Math.min(3.4, gw - .8) / 2 + .3, hz - 1.6, hz + L); cx2.fill();   // garage drive, level with the forecourt
+    cx2.fillStyle = '#d8c8a6'; poly(p, -gw / 2 - .7, -gw / 2 + .7, hz, hz + Math.min(L, 6.5)); cx2.fill(); cx2.globalAlpha = 1; });   // entry path
+  const setTex = m => { cx2.imageSmoothingQuality = 'high'; cx2.globalAlpha = 1; cx2.fillStyle = '#cdb892'; cx2.fillRect(0, 0, W2, H2); if(img && m !== 'heat') cx2.drawImage(img, 0, 0, W2, H2);
+    if(heat && (m !== 'img' || !img)){ cx2.globalAlpha = img && m === 'both' ? .28 : .9; cx2.drawImage(heat, 0, 0, W2, H2); cx2.globalAlpha = 1; }
+    features(); tex.needsUpdate = true; v.mode = m; if(v.req) v.req(); };
   // buildable envelope (off until toggled): navy fill = inside the setback, red hatch = steep (>=15%) cells, dashed navy edge = the setback line
   const bg = new T.Group(); bg.visible = !!bldOn[apn]; scene.add(bg); 
   if(a.bz){ const B = a.bz, h = B.cs / 2, ok = [], stp = [], put = (arr, c) => { [[-h, -h], [h, -h], [h, h], [-h, -h], [h, h], [-h, h]].forEach(([dx, dy]) => { const x = c.x + dx, y = c.y + dy, q = P3(x, y, gh(x, y) + .25); arr.push(q.x, q.y, q.z, x / 3, y / 3); }); };
@@ -1985,30 +2068,33 @@ function buildView(T, box, a){
   // Sun control: setSun(null) restores the fixed default light; otherwise real solar position for the lot (local meters: x east, y north -> three x, -z)
   const sun0 = sun.position.clone(), bg0 = scene.background.clone(), lerpC = (c1, c2, t) => new T.Color(c1).lerp(new T.Color(c2), Math.max(0, Math.min(1, t)));
     const setSun = s => {
-    if(!s){ sun.position.copy(sun0); sun.intensity = 2.4; sun.color.set('#fff4e0'); hemi.intensity = 1.8; scene.background.copy(bg0); return null; }
+    if(!s){ try{ hvGlow(0); }catch(e){} sun.position.copy(sun0); sun.intensity = 2.4; sun.color.set('#fff4e0'); hemi.intensity = 1.8; scene.background.copy(bg0); return null; }
     const r = sunAt(a.lat, a.lng, s.season === 'summer' ? 172 : 355, s.h), al = Math.max(r.alt, 3) * Math.PI / 180, az = r.az * Math.PI / 180, day = Math.min(1, Math.max(0, r.alt / 8)), warm = Math.min(1, Math.max(0, (r.alt - 3) / 30));
     sun.position.set(bx + sr * 1.8 * Math.cos(al) * Math.sin(az), sr * 1.8 * Math.sin(al), -by - sr * 1.8 * Math.cos(al) * Math.cos(az));
-    sun.intensity = 2.4 * day; sun.color.copy(lerpC('#ff9a4d', '#fff4e0', warm)); hemi.intensity = .35 + 1.45 * day;
+    try{ hvGlow(Math.max(0, Math.min(1, 1 - r.alt / 12)) * .9); }catch(e){} sun.intensity = 2.4 * day; sun.color.copy(lerpC('#ff9a4d', '#fff4e0', warm)); hemi.intensity = .35 + 1.45 * day;
     scene.background.copy(lerpC('#1c2640', lerpC('#f1c9a4', '#eef2f6', warm), day)); return r;
   };
   // camera state + the two preset views
   const th0 = Math.atan2(front3.x, front3.z), fd = Math.max(14, Math.min(30, fdist - 1)), eyeP = c0.clone().addScaledVector(front3, fd); eyeP.y = gh(eyeP.x, -eyeP.z) + 1.7;
   const eyeT = new V3(c0.x, c0.y + 3.8, c0.z), ed = eyeP.clone().sub(eyeT), views = {
     reset: { tx: bx, ty: 0, tz: -by, th: th0, ph: .95, r: span * .95 + 18 }, aerial: { tx: bx, ty: 0, tz: -by, th: th0, ph: .5, r: span * 1.05 + 18 },
+    house: { tx: c0.x, ty: c0.y + 2.2, tz: c0.z, th: th0 + .62, ph: .98, r: Math.max(hd.w + 6, hd.d + 14) * 2 },
     eye: { tx: eyeT.x, ty: eyeT.y, tz: eyeT.z, th: Math.atan2(ed.x, ed.z), ph: Math.acos(ed.y / ed.length()), r: ed.length() } };
-  const fpts = R.flatMap(q => [new V3(q[0], 0, -q[1]), new V3(q[0], -8, -q[1])]);   // center + fill the frame with the whole slab, not just the bbox middle
+  const fpts = R.flatMap(q => [new V3(q[0], 0, -q[1]), new V3(q[0], BASE, -q[1])]);   // center + fill the frame with the whole slab, not just the bbox middle
   cam.aspect = 4 / 3; cam.updateProjectionMatrix();
   const frame = () => ['reset', 'aerial'].forEach(n => { const w = views[n]; for(let i = 0; i < 5; i++){
     cam.position.set(w.tx + w.r * Math.sin(w.ph) * Math.sin(w.th), w.ty + w.r * Math.cos(w.ph), w.tz + w.r * Math.sin(w.ph) * Math.cos(w.th)); cam.lookAt(w.tx, w.ty, w.tz); cam.updateMatrixWorld();
     const n2 = fpts.map(q => q.clone().project(cam)), x0 = Math.min(...n2.map(q => q.x)), x1 = Math.max(...n2.map(q => q.x)), y0 = Math.min(...n2.map(q => q.y)), y1 = Math.max(...n2.map(q => q.y)), h = w.r * Math.tan(21 * Math.PI / 180);
     const rt = new V3().setFromMatrixColumn(cam.matrixWorld, 0), up = new V3().setFromMatrixColumn(cam.matrixWorld, 1), mx = (x0 + x1) / 2 * h * cam.aspect, my = (y0 + y1) / 2 * h;
     w.tx += rt.x * mx + up.x * my; w.ty += rt.y * mx + up.y * my; w.tz += rt.z * mx + up.z * my; w.r *= Math.max(x1 - x0, y1 - y0) / 1.5; } }); frame();
-  const st = Object.assign({}, p3dCam[apn] || views.reset), maxR = span * 5 + 100;
+  const st = Object.assign({}, p3dCam[apn] || views.house), maxR = span * 5 + 100;
   const place = () => { st.ph = Math.min(1.75, Math.max(.05, st.ph)); st.r = Math.min(maxR, Math.max(4, st.r)); cam.position.set(st.tx + st.r * Math.sin(st.ph) * Math.sin(st.th), st.ty + st.r * Math.cos(st.ph), st.tz + st.r * Math.sin(st.ph) * Math.cos(st.th)); cam.lookAt(st.tx, st.ty, st.tz); };
-  const v = { setSun, bld: bg, box, apn, renderer, scene, st, views, maxR, q: 0, name: p3dCam[apn] ? null : 'reset' };
+  const v = { setSun, setTex, gh, pads, bld: bg, box, apn, renderer, scene, st, views, maxR, q: 0, name: p3dCam[apn] ? null : 'house' };
   v.draw = () => { v.q = 0; place(); renderer.render(scene, cam); }; v.req = () => { if(!v.q) v.q = requestAnimationFrame(v.draw); };
   const fit = () => { const W = box.clientWidth, Hh = box.clientHeight; if(!W || !Hh) return; renderer.setSize(W, Hh, false); if(Math.abs(W / Hh - cam.aspect) > .01){ cam.aspect = W / Hh; cam.updateProjectionMatrix(); frame(); if(v.name) Object.assign(st, views[v.name]); } cam.aspect = W / Hh; cam.updateProjectionMatrix(); v.req(); };
   if(sunSt[apn] && sunSt[apn].on) setSun(sunSt[apn]);
+  setTex(terrMode[apn] || 'both');
+  p3dImagery(apn, a.ll0[0], a.ll0[1], a.ll0[2], [bb0, bb1, bb2, bb3]).then(c => { if(v.dead) return; img = c; setTex(v.mode); const e = document.getElementById('p3dimgT-' + a.id); if(e) e.textContent = c ? 'Imagery: Esri World Imagery (Esri, Maxar, Earthstar Geographics, and the GIS User Community)' : 'aerial imagery unavailable here: showing shaded terrain + cost heat'; });
   v.ro = new ResizeObserver(fit); v.ro.observe(box);
   const cv = renderer.domElement, ptr = new Map(); cv.setAttribute('role', 'img'); cv.setAttribute('aria-label', '3D site model: drag to orbit, scroll or pinch to zoom');
   cv.addEventListener('pointerdown', e => { cv.setPointerCapture(e.pointerId); ptr.set(e.pointerId, e); });
@@ -2037,7 +2123,7 @@ function plan3d(lead, ring, ctx, lots, redraw){
   const cs = compSfs(lead), hs = houseSel[lead.apn], key = hs !== undefined ? (hs === 'comps' && !cs.med ? 3500 : hs) : cs.med ? 'comps' : 3500, hsf = key === 'comps' ? cs.med : key, hd = houseDims(hsf), hstyle = houseStyle[lead.apn] === 'B' || houseStyle[lead.apn] === 'C' ? houseStyle[lead.apn] : 'A';
   const SC = ['#4caf50', '#fdd835', '#fb8c00', '#d32f2f'], id = ++p3dSeq, apn = esc(String(lead.apn));
   const sbM = setbackFt / FT, bz = buildableGrid(R, sbM, slopeAtFn(el)), bzEdge = (() => { const e = insetPoly(R, sbM); return e.length > 2 && Math.abs(polyArea(e) / bz.envelope - 1) < .08 ? e : null; })(), bon = !!bldOn[lead.apn];   // dashed edge only when the simple convex inset agrees with the grid (concave lots: fill only)
-  setTimeout(() => mount3d(id, { apn: lead.apn, R, Ls, Fr, el, hd, style: hstyle, split, ctx, bz, bzEdge, lat: lead.lat || lat0, lng: lead.lng || lng0 }), 0);
+  setTimeout(() => mount3d(id, { id, ll0: [lng0, lat0, kx], apn: lead.apn, R, Ls, Fr, el, hd, style: hstyle, split, ctx, bz, bzEdge, lat: lead.lat || lat0, lng: lead.lng || lng0 }), 0);
   const m = n => '$' + Math.round(n).toLocaleString(), p = profitFor(lead, 0, 0), pill = (t, e) => `<span class="pill3d">${t}${e ? ' <small>est.</small>' : ''}</span>`;
   const frontFt = ctx && ctx.frontKnown ? ctx.front.reduce((t, e) => t + Math.hypot(e[1][0] - e[0][0], e[1][1] - e[0][1]), 0) * FT : 0;
   const sa = el ? slopeAdder(el, hsf, hd.st, lead.landAcres || 0) : null, siteN = (p ? p.n : 1) * (parseFloat(document.getElementById('hcSite').value) || 0);
@@ -2045,10 +2131,11 @@ function plan3d(lead, ring, ctx, lots, redraw){
   const pills = [ctx && !ctx.frontKnown ? pill('road not found: house direction not set') : '', split ? pill(lots.length + ' lots (sketch)') : pill(LOT_SPLITS ? 'no split drawable' : '1 house'), p ? pill(m(p.cost / p.n) + '/home all-in', 1) + pill('Site work ' + m(p.n * (parseFloat(document.getElementById('hcSite').value) || 0)), 1) : '', frontFt ? pill(Math.round(frontFt).toLocaleString() + ' ft frontage', 1) : '', pill('House ' + hsf.toLocaleString() + ' sf · ' + hd.st + '-story', 1) + pill('Build ~' + m(hsf * (parseFloat(document.getElementById('hcHard').value) || 0)), 1) + (hd.area > .3 * Math.min(...Ls.map(polyArea)) ? pill('tight fit: check setbacks') : '') + pill((lead.landAcres || 0).toFixed(2) + ' ac'), el ? pill('Avg slope ' + el.avg.toFixed(1) + '%', 1) + pill('Max ' + el.max.toFixed(0) + '%', 1) + pill('Relief ' + el.reliefFt.toFixed(0) + ' ft', 1) : el === null ? pill('slope unavailable (reload to retry)') : !el ? pill('loading slope…') : ''].join('') + slopePills + `<span id="p3dbldp-${id}" style="display:${bon ? 'contents' : 'none'}">${pill('Buildable ~' + Math.round(bz.buildable / SF2M).toLocaleString() + ' sf of ' + Math.round(bz.total / SF2M).toLocaleString() + ' sf (' + Math.round(100 * bz.buildable / bz.total) + '%)', 1)}</span>`;
   const btn = (c, t, l) => `<button type="button" onclick="p3dCmd(${id},'${c}')"${l ? ` aria-label="${l}"` : ''}>${t}</button>`;
   const ss = sunSt[lead.apn] || { on: false, h: 12, season: 'summer' }, sunRow = `<div class="p3d-sizes">Sun: <input type="range" id="p3dsun-${id}" min="6" max="19" step="0.25" value="${ss.h}" aria-label="Time of day" oninput="sunSet(${id},'${apn}',{on:true,h:+this.value})" style="width:150px;vertical-align:middle;"> <button type="button" id="p3dsunS-${id}" class="${ss.on && ss.season === 'summer' ? 'on' : ''}" onclick="sunSet(${id},'${apn}',{on:true,season:'summer'})">Summer</button><button type="button" id="p3dsunW-${id}" class="${ss.on && ss.season === 'winter' ? 'on' : ''}" onclick="sunSet(${id},'${apn}',{on:true,season:'winter'})">Winter</button><button type="button" onclick="sunSet(${id},'${apn}',{on:false})">Default light</button> <span class="pm-why" id="p3dsunT-${id}">default light</span></div>`;
-  const view = `<div class="p3d-view" id="p3dv-${id}"><div class="pm-why" style="padding:14px;">Loading 3D viewer…</div></div><div class="p3d-sizes" id="p3db-${id}">${btn('aerial', 'Aerial')}${btn('eye', 'Eye level')}${btn('reset', 'Reset')}<button type="button" class="${bon ? 'on' : ''}" onclick="pickBuildable(${id},'${apn}',this)">Buildable area</button>${typeof landBtn === 'function' ? landBtn(apn) : ''}${btn('in', '+', 'Zoom in')}${btn('out', '&minus;', 'Zoom out')}<span class="pm-why">drag to orbit, scroll or pinch to zoom</span></div>${sunRow}${typeof landUI === 'function' ? landUI(apn) : ''}`;
+  const tm = terrMode[lead.apn] || 'both', groundRow = `<div class="p3d-sizes">Ground: ${[['img', 'Imagery'], ['heat', 'Cost heat'], ['both', 'Both']].map(([k, t]) => `<button type="button" id="p3dtx${k}-${id}" class="${k === tm ? 'on' : ''}" onclick="p3dTex(${id},'${apn}','${k}')">${t}</button>`).join('')} <span class="pm-why" id="p3dimgT-${id}">loading aerial imagery…</span></div>`;
+  const view = `<div class="p3d-view" id="p3dv-${id}"><div class="pm-why" style="padding:14px;">Loading 3D viewer…</div></div><div class="p3d-sizes" id="p3db-${id}">${btn('house', 'House')}${btn('reset', 'Parcel')}${btn('aerial', 'Aerial')}${btn('eye', 'Eye level')}<button type="button" class="${bon ? 'on' : ''}" onclick="pickBuildable(${id},'${apn}',this)">Buildable area</button>${typeof landBtn === 'function' ? landBtn(apn) : ''}${btn('in', '+', 'Zoom in')}${btn('out', '&minus;', 'Zoom out')}<span class="pm-why">drag to orbit, scroll or pinch to zoom</span></div>${sunRow}${groundRow}${typeof landUI === 'function' ? landUI(apn) : ''}`;
   const sizes = `<div class="p3d-sizes">House size: ${(cs.med ? [['comps', 'Comps ~' + cs.med.toLocaleString() + ' sf']] : []).concat([2500, 3000, 3500, 4000].map(v => [v, v.toLocaleString() + ' sf'])).map(([k, t]) => `<button type="button" class="${k === key ? 'on' : ''}" onclick="pickHouseSf('${apn}','${k}')">${t}</button>`).join('')}${cs.n ? ` <span class="pm-why">nearby new builds: ${cs.lo.toLocaleString()}-${cs.hi.toLocaleString()} sf (${cs.n} sales)</span>` : ''}</div><div class="p3d-sizes">Style: ${['A', 'B', 'C'].map(s => `<button type="button" class="${s === hstyle ? 'on' : ''}" onclick="pickHouseStyle('${apn}','${s}')">Style ${s}</button>`).join('')}<span class="pm-why">${hstyle === 'A' ? 'curved parapet, barrel-tile roof, balcony + curved stair' : hstyle === 'C' ? 'single-story ranch, courtyard loggia, 3-car garage' : 'hip tile roofs, roof terrace, pergola porch'}</span></div>`;
-  const legend = el ? `<div class="pm-why">Slope: ${['&lt;5%', '5-10%', '10-15%', '&ge;15% (steep)'].map((t, i) => `<span style="background:${SC[i]};display:inline-block;width:10px;height:10px;margin:0 3px 0 8px;"></span>${t}`).join('')} &middot; terrain relief drawn 1.5&times; exaggerated</div>` : '';
-  return `<div class="p3d"><b>3D site plan + costs</b> ${CF('e', 'schematic')}${view}${sizes}${legend}<div class="p3d-pills">${pills}</div><div class="p3d-note pm-why" id="p3dbldn-${id}" style="display:${bon ? '' : 'none'}"><b>Buildable area</b>: navy = inside a ${setbackFt} ft setback from every parcel edge; red hatch = steep (&ge;15% slope), limited. The setback is this page's single placeholder assumption (front, side and rear alike), NOT the zoning code; hillside-ordinance limits are not modeled. Estimate, not a survey.</div><div class="p3d-note pm-why">Schematic drawn from the county parcel boundary: NOT LiDAR or surveyed terrain. ${ctx && ctx.cachedAt ? 'Site data retrieved ' + ctx.cachedAt.slice(0, 10) + '. ' : ''}${el ? 'Slope colors and relief are estimated from USGS 3DEP public elevation data (relief drawn 1.5&times; exaggerated), not a survey.' : 'The ground is drawn flat.'} ${split ? 'Lot lines are the sketch above; ' : LOT_SPLITS ? 'No lot split could be drawn here; ' : 'One house on the whole parcel, no lot split (switch Lot splits on at the top to sketch splits); '}the house is a massing model sized by square feet (1 story to 3,000 sf, 2 above; footprint = sf per story + 700 sf garage/porch; Spanish Style A or B), not a design or floor plan. ${p ? `Costs are the profit model's ${p.n} home${p.n > 1 ? 's' : ''}: all-in = land, build, soft costs, site work, demolition, split and financing; site work = homes × the calculator's site-work input. Estimates, not bids.${sa ? ' <b>Slope premium</b> is a separate hillside estimate (grading, walls, stepped/pier foundations, drainage, driveway, rock trenching, engineering): unit rates are judgment estimates, NOT bids, none web-sourced; hillside-ordinance effects are not modeled.' : ''}` : 'Costs unavailable: no priced comps or land basis for this lead.'}</div></div>`;
+  const legend = el ? `<div class="pm-why">Slope: ${['&lt;5%', '5-10%', '10-15%', '&ge;15% (steep)'].map((t, i) => `<span style="background:${SC[i]};display:inline-block;width:10px;height:10px;margin:0 3px 0 8px;"></span>${t}`).join('')} &middot; terrain relief drawn 1.5&times; exaggerated; colors blend smoothly between the sparse elevation samples</div>` : '';
+  return `<div class="p3d"><b>3D site plan + costs</b> ${CF('e', 'schematic')}${view}${sizes}${legend}<div class="p3d-pills">${pills}</div><div class="p3d-note pm-why" id="p3dbldn-${id}" style="display:${bon ? '' : 'none'}"><b>Buildable area</b>: navy = inside a ${setbackFt} ft setback from every parcel edge; red hatch = steep (&ge;15% slope), limited. The setback is this page's single placeholder assumption (front, side and rear alike), NOT the zoning code; hillside-ordinance limits are not modeled. Estimate, not a survey.</div><div class="p3d-note pm-why">Schematic drawn from the county parcel boundary: NOT LiDAR or surveyed terrain. ${ctx && ctx.cachedAt ? 'Site data retrieved ' + ctx.cachedAt.slice(0, 10) + '. ' : ''}${el ? 'Slope colors and relief are estimated from USGS 3DEP public elevation data (a coarse grid, smoothed between samples; relief drawn 1.5&times; exaggerated), not a survey. Aerial imagery is draped by the parcel bounding box (Esri World Imagery: Esri, Maxar, Earthstar Geographics, and the GIS User Community) and can sit a few meters off. The house stands on an assumed graded pad (cut into the uphill side, filled and held by a retaining wall on the downhill side, level with the garage forecourt); pad, wall, footing steps and the generic soil layers in the cut sides are schematic, not an engineered grading plan or soil borings.' : 'The ground is drawn flat.'} ${split ? 'Lot lines are the sketch above; ' : LOT_SPLITS ? 'No lot split could be drawn here; ' : 'One house on the whole parcel, no lot split (switch Lot splits on at the top to sketch splits); '}the house is a schematic model sized by square feet (1 story to 3,000 sf, 2 above; footprint = sf per story + 700 sf garage/porch; Spanish Style A or B), not a design or floor plan. ${p ? `Costs are the profit model's ${p.n} home${p.n > 1 ? 's' : ''}: all-in = land, build, soft costs, site work, demolition, split and financing; site work = homes × the calculator's site-work input. Estimates, not bids.${sa ? ' <b>Slope premium</b> is a separate hillside estimate (grading, walls, stepped/pier foundations, drainage, driveway, rock trenching, engineering): unit rates are judgment estimates, NOT bids, none web-sourced; hillside-ordinance effects are not modeled.' : ''}` : 'Costs unavailable: no priced comps or land basis for this lead.'}</div></div>`;
 }
 async function reelHero(){
   const el = document.getElementById('reel-hero');
