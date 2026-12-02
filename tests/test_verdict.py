@@ -108,25 +108,26 @@ class EconomicsTests(unittest.TestCase):
 
 class ScoreTests(unittest.TestCase):
     def test_comps_score_and_final_score(self):
-        self.assertEqual(verdict.comps_score({"label": "Pass", "marginPct": -20}), 0)
-        self.assertEqual(verdict.comps_score({"label": "Pass", "marginPct": -50}), 0)
-        self.assertEqual(verdict.comps_score({"label": "Good", "marginPct": 25}), 100)
-        self.assertEqual(verdict.comps_score({"label": "Good", "marginPct": 40}), 100)
+        self.assertEqual(verdict.comps_score({"label": "Pass", "residualRatio": 0.5}), 15)
+        self.assertEqual(verdict.comps_score({"label": "Pass", "residualRatio": 0}), 0)
+        self.assertEqual(verdict.comps_score({"label": "Pass", "residualRatio": 1.0}), 70)
+        self.assertEqual(verdict.comps_score({"label": "Pass", "residualRatio": -3}), 0)
+        self.assertEqual(verdict.comps_score({"label": "Good", "residualRatio": 2.0}), 100)
+        self.assertEqual(verdict.comps_score({"label": "Good", "residualRatio": 4}), 100)
+        self.assertEqual(verdict.comps_score({"label": "Good", "residualRatio": 1.5}), 90)
         self.assertEqual(verdict.comps_score(None), 50)
         self.assertEqual(verdict.comps_score({}), 50)
-        stress = {"marginPct": -2.5, "fragile": True}
-        self.assertEqual(verdict.comps_score({"label": "Good", "marginPct": 25, "medianStress": stress}), 38.88888888888889)
-        stress["fragile"] = False
-        self.assertEqual(verdict.comps_score({"label": "Good", "marginPct": 25, "medianStress": stress}), 100)
-        l = {"score": 130, "verdict": {"label": "Good", "marginPct": 25}}
+        stress = {"residualRatio": 0.1, "fragile": True}   # median-psf stress never changes the score, only risk
+        self.assertEqual(verdict.comps_score({"label": "Good", "residualRatio": 2.0, "medianStress": stress}), 100)
+        l = {"score": 130, "verdict": {"label": "Good", "residualRatio": 2.0}}
         verdict.rescore(l)
         self.assertEqual((l["score"], l["compsScore"], l["signalScore"], l["peakScore"]), (100, 100, 130, 100))
         verdict.rescore(l)   # idempotent: signalScore is not overwritten by the final score
         self.assertEqual(l["signalScore"], 130)
         l = {"score": 50, "verdict": None}
         verdict.rescore(l)
-        self.assertEqual(l["score"], 50)   # round(0.8*50 + 0.2*50)
-        l = {"score": -40, "verdict": {"label": "Pass", "marginPct": -30}}
+        self.assertEqual(l["score"], 50)   # neutral 50, signal adds nothing
+        l = {"score": -40, "verdict": {"label": "Pass", "residualRatio": -0.3}}
         verdict.rescore(l)
         self.assertEqual(l["score"], 0)
 
@@ -198,10 +199,14 @@ class OverrideTests(unittest.TestCase):
         self.assertEqual(parcel["landOverride"], 535000)
         self.assertEqual(parcel["landPriceOverride"]["sourceUrl"], CLOUD_OVERRIDE["sourceUrl"])
 
-    def test_unreliable_valuation_gives_no_verdict(self):
+    def test_unreliable_valuation_uses_assessed_reference_not_a_price(self):
         parcel = lead()
         parcel["valuation"]["unreliable"] = True
-        self.assertIsNone(verdict.underwrite(parcel, fetch_comps=False, overrides={}))
+        v = verdict.underwrite(parcel, fetch_comps=False, overrides={})
+        self.assertEqual((v["landBenchmarkSource"], v["landVerified"], v["land"]), ("assessed", False, round(168400 * verdict.ASSESSED_TO_MARKET)))
+        self.assertNotEqual(v["label"], "Good")
+        parcel["assessedValue"] = None
+        self.assertIsNone(verdict.underwrite(parcel, fetch_comps=False, overrides={}))   # no benchmark and no area average: no verdict
 
 
 class CachedGuardTests(unittest.TestCase):
@@ -238,9 +243,9 @@ class AreaAverageLandTests(unittest.TestCase):
         self.assertEqual(result["land"], 900000)   # reliable valuation wins
         self.assertNotIn("preliminary", result)
 
-    def test_area_average_verdict_is_preliminary_and_high_risk(self):
+    def test_area_average_is_last_resort_benchmark_and_high_risk(self):
         parcel = lead()
-        parcel.update(currentZoning="R1-100", landSf=10000, landAcres=2, area="east")
+        parcel.update(currentZoning="R1-100", landSf=10000, landAcres=2, area="east", assessedValue=None)
         parcel["valuation"]["unreliable"] = True
         result = verdict.underwrite(parcel, fetch_comps=False, overrides={}, area_per_acre=self.AREAS)
         self.assertEqual((result["land"], result["landBasis"], result["preliminary"], result["risk"]), (800000, "area-avg", True, "High"))
@@ -249,10 +254,49 @@ class AreaAverageLandTests(unittest.TestCase):
         parcel["currentZoning"] = "C-2"
         self.assertIsNone(verdict.underwrite(parcel, fetch_comps=False, overrides={}, area_per_acre=self.AREAS))
 
-    def test_preliminary_score_capped_below_hot(self):
-        l = {"score": 100, "verdict": {"label": "Maybe", "marginPct": 25, "preliminary": True}}
+    def test_unverified_land_is_not_capped_and_owner_signals_add_nothing(self):
+        l = {"score": 100, "verdict": {"label": "Maybe", "residualRatio": 2.0, "preliminary": True}}
         verdict.rescore(l)
-        self.assertEqual((l["score"], l["compsScore"], l["signalScore"]), (59, 100, 100))
+        self.assertEqual((l["score"], l["compsScore"], l["signalScore"]), (100, 100, 100))
+        l = {"score": 100, "verdict": {"label": "Maybe", "residualRatio": 1.0}}
+        verdict.rescore(l)
+        self.assertEqual(l["score"], 70)   # break-even deal = 70, no signal bonus
+        l["signalScore"] = 0
+        verdict.rescore(l)
+        self.assertEqual(l["score"], 70)
+
+    def test_owner_penalty_only_for_unlikely_sellers(self):
+        v = {"label": "Maybe", "residualRatio": 1.0}
+        for name, hit in (("CITY OF SCOTTSDALE", True), ("PHOENIX CITY OF", True), ("EAGLE CREST ASSOC", True), ("TROON GOLF & COUNTRY CLUB INC", True),
+                          ("LENNAR ARIZONA", True), ("FIRST BAPTIST CHURCH", True), ("ARIZONA STATE CREDIT UNION", True),
+                          ("SMITH FAMILY TRUST", False), ("DESERT HOLDINGS LLC", False), ("JOHN ESTATE OF DOE", False), ("MILLER & ASSOCIATES LTD", False), ("LINCOLN SMITH", False)):
+            l = {"ownerName": name, "reasons": [], "verdict": v}
+            verdict.rescore(l); verdict.rescore(l)   # idempotent reason
+            self.assertEqual((name, l["score"], len(l["reasons"])), (name, 45 if hit else 70, 1 if hit else 0))
+
+
+class ResidualLandTests(unittest.TestCase):
+    def test_larry_hughes_scored_on_residual_not_guessed_land(self):
+        """APN 21911390: 5.18 ac R1-190 hillside, comps $726 psf, land comps unreliable (median $725K), assessed $411,200, area avg $455,169/ac."""
+        l = dict(lead(), apn="21911390", currentZoning="R1-190 (HD/HC)", landSf=225768, landAcres=5.183, parcelStatus="vacant", defaultDemoCost=None,
+                 assessedValue=411200, valuation={"mostLikelyValue": 724802, "unreliable": True}, area="east", jurisdiction="SCOTTSDALE",
+                 esl=dict(inEsl=True, slopePct=22.76, usableAcres=1.814), houseComps={**lead()["houseComps"], "psf": 726, "medPsf": 609})
+        v = verdict.underwrite(l, fetch_comps=False, overrides={}, area_per_acre={"east": 455169, "phx": 455169})
+        self.assertEqual((v["landBenchmark"], v["landBenchmarkSource"], v["landVerified"]), (575680, "assessed", False))
+        self.assertEqual(v["areaLandRef"], 2359141)   # reference only; never priced
+        self.assertEqual((v["hillsideSitePerLot"], v["usableAcres"], v["needsCivil"]), (100_000, 1.81, True))
+        # residual = finished*(1-sell-target)/(1+fin) - C - hold, /(1+close), with hard $325, site 65k + 100k hillside
+        c = (325 * 3800 * 1.08 + 165_000) * 1.10
+        self.assertAlmostEqual(v["residualLand"], (726 * 3800 * (1 - .03 - .10) / 1.07 - c - 20_000) / 1.01, delta=1)
+        self.assertEqual((v["residualLand"], v["supportableOffer"]), (568769, 568769))
+        self.assertGreater(v["profit"], 0)                       # not the old -$1.54M on a $2.36M guess
+        self.assertEqual(v["medianStress"]["residualLand"], 210851)
+        verdict.rescore(l := {"signalScore": 61, "verdict": v})
+        self.assertTrue(v["stressFlips"])                         # median-psf stress flips Pass: risk flag only, base ratio 0.988 sets the score
+        self.assertEqual((l["compsScore"], l["score"]), (69, 69))  # 15 + (0.988-0.5)/0.5*55 = 68.7; owner signals add nothing
+
+    def test_hillside_cost_from_stored_slope(self):
+        self.assertEqual([verdict.hillside_site({"esl": dict(slopePct=s)}) for s in (5, 12, 17, 22, 30)], [0, 25_000, 60_000, 100_000, 150_000])
 
 
 class CompMetadataTests(unittest.TestCase):
@@ -441,6 +485,32 @@ class LotSplitSwitchTests(unittest.TestCase):
         self.assertNotEqual(stamps[False][0], stamps[True][0])
         self.assertEqual((stamps[False][1], stamps[True][1]), (False, True))
         self.assertIs(verdict.A["splits"], False)   # default OFF
+
+
+class UsableShareTests(unittest.TestCase):
+    def test_naos_cuts_split_capacity_and_flags_civil(self):
+        l = dict(currentZoning="R1-7", landSf=43560, landAcres=1.0, minLotSf=7000, esl=dict(inEsl=True, slopePct=5, usableAcres=0.4))
+        self.assertEqual(verdict.usable_share(l), 0.4)
+        self.assertEqual(verdict.split_n(l)[0], 2)                  # 43560*.85*.4/7000 = 2.1 -> 2 (4 without NAOS)
+        self.assertEqual(verdict.split_n({**l, "esl": None})[0], 4)
+        self.assertTrue(verdict.needs_civil(l))                     # usable < 50%
+        self.assertEqual(verdict.terrain_risk(l), 1)
+        self.assertEqual(verdict.usable_share({**l, "esl": dict(inEsl=False)}), 1)   # outside ESL unchanged
+        self.assertFalse(verdict.needs_civil({**l, "esl": dict(inEsl=True, slopePct=5, usableAcres=0.9)}))
+
+
+class SlimIndexTests(unittest.TestCase):
+    def test_slim_applies_page_filter_and_sorts(self):
+        from make_slim import slim
+        d = {"updated": "x", "lotSplits": False, "leads": [
+            {"apn": "a", "score": 1, "ownerName": "BOB"}, {"apn": "b", "score": 9, "ownerName": "CITY OF PHOENIX", "verdict": {"label": "Good"}},
+            {"apn": "c", "score": 5, "ownerName": "AL", "verdict": {"label": "Good", "needsCivil": True}, "esl": {"inEsl": True}}]}
+        r = slim(d)["leads"]
+        self.assertEqual([x["apn"] for x in r], ["c", "a"])
+        self.assertTrue(r[0]["needsCivil"] and r[0]["inEsl"])
+        self.assertIsNone(r[1]["verdict"])
+        many = {"leads": [{"apn": str(i), "score": i} for i in range(200)]}
+        self.assertEqual(len(slim(many)["leads"]), 60)
 
 
 if __name__ == "__main__":

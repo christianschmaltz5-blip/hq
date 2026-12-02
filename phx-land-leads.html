@@ -4,15 +4,39 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>North Phoenix Land Leads — Christian's HQ</title>
+<script>
+// First paint must not wait for the 8 MB data.js: show the slim index (slim.js, written by agents/phx_land_leads/make_slim.py)
+// as a read-only preview, then load data.js + Leaflet + houses and run the real page script (kept below as text/plain).
+// This script sits in <head> before the stylesheets so a slow font/CSS host cannot hold the loads back.
+(function(){
+  const t0 = performance.now();
+  const add = src => new Promise(done => { const s = document.createElement('script'); s.src = src; s.async = false; s.onload = s.onerror = done; document.head.appendChild(s); });
+  const e = x => String(x == null ? '' : x).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const m = n => n == null ? '' : (n < 0 ? '-' : '') + '$' + Math.abs(Math.round(n)).toLocaleString();
+  const ready = new Promise(r => document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', r) : r());
+  function preview(){
+    const S = window.PHX_SLIM, box = document.getElementById('leads-list'); if(!S || !S.leads || !box) return;
+    let splits = false; try{ splits = localStorage.getItem('lotSplits') === '1'; }catch(x){}
+    const showV = S.lotSplits === splits;   // stored labels priced under the other lot-split mode are not shown (same rule as the page)
+    box.innerHTML = '<div class="pv-note">Preview of the top leads while the full analysis loads…</div>' + S.leads.slice(0, 25).map((l, i) =>
+      `<div class="pv-card"><span class="pv-addr">${i + 1}. ${e(String(l.address || l.apn).split(/\s{2,}/)[0])}</span><span>score <b>${e(l.score)}</b></span>${showV && l.verdict ? `<span><b>${e(l.verdict)}</b>${l.profit != null ? ' · profit ' + m(l.profit) : ''}</span>` : ''}<span>${e(l.acres)} ac</span><span>${e(l.zoning) || '—'}</span><span>${e(l.owner)}</span>${l.inEsl ? '<span>ESL</span>' : ''}${showV && l.needsCivil ? '<span>needs civil (est.)</span>' : ''}</div>`).join('');
+    performance.mark('preview-rendered');
+  }
+  function boot(){
+    const s = document.createElement('script'); s.textContent = document.getElementById('mainJs').textContent; document.body.appendChild(s);
+    performance.mark('main-ran'); window.__phxBootMs = Math.round(performance.now() - t0);
+  }
+  Promise.all([Promise.all([add('phx-land-leads/slim.js'), ready]).then(preview), add('phx-land-leads/data.js'), add('phx-land-leads/landscape.js'), add('phx-land-leads/houses.js'), add('https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js'), ready
+  ]).then(boot);
+})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="modulepreload" href="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.module.min.js" crossorigin>   <!-- downloads beside data.js (the hero 3D card is above the fold); execution still waits for the near-viewport import in reelHero/mount3d. Delete this line to fetch three.js only on demand. -->
 <link rel="preconnect" href="https://gis.mcassessor.maricopa.gov" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="assets/css/shell.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" media="print" onload="this.media='all'">
 <style>
 #vacantMap, #teardownMap{height:calc(100vh - 130px); min-height:560px; border-radius:var(--radius-sm); border:1px solid var(--card-border);}
 .card.collapsed > :not(.card-head){display:none !important}
@@ -146,6 +170,11 @@
   #letterText{display:none!important;}
   #letterPrintArea{display:block!important; white-space:pre-wrap; font-family:'Courier New', monospace; font-size:12.5px; line-height:1.6;}
 }
+.sk{background:linear-gradient(90deg,#e8ebf0 25%,#f4f6f9 50%,#e8ebf0 75%);background-size:200% 100%;animation:skm 1.2s linear infinite;border-radius:8px}
+@keyframes skm{to{background-position:-200% 0}}
+.pv-note{font:600 12.5px Inter,sans-serif;color:#667;padding:4px 2px 10px}
+.pv-card{border:1px solid var(--card-border);border-radius:10px;background:#fff;padding:10px 14px;margin-bottom:8px;font:13px Inter,sans-serif;display:flex;gap:6px 14px;flex-wrap:wrap;align-items:baseline}
+.pv-card .pv-addr{flex:1 1 260px;font-weight:700}
 </style>
 </head>
 <body>
@@ -269,7 +298,7 @@
           <input type="checkbox" id="hideFlood"> <label for="hideFlood" style="font-size:12.5px; color:var(--text-soft); align-self:center;">Hide floodplain-constrained</label>
         </div>
         <div style="font-size:11px; color:var(--text-faint); margin:-10px 0 14px;">Price filter uses county assessed value — no real asking price is available in any public feed, so treat this as a rough size filter, not a real price range.</div>
-        <div id="leads-list"></div>
+        <div id="leads-list"><div class="pv-note">Loading leads…</div><div class="sk" style="height:46px;margin-bottom:8px"></div><div class="sk" style="height:46px;margin-bottom:8px"></div><div class="sk" style="height:46px;margin-bottom:8px"></div></div>
       </div>
 
       <div class="map-pair" id="maps">
@@ -597,11 +626,8 @@ BEFORE YOU SIGN ANYTHING
   </div>
 </div>
 
-<script src="phx-land-leads/data.js"></script>
-<script src="phx-land-leads/landscape.js"></script>
-<script src="phx-land-leads/houses.js"></script>
 <script src="assets/js/shell.js"></script>
-<script>
+<script type="text/plain" id="mainJs">
 const D = window.PHX_LAND_LEADS || {leads:[], history:[], zipCodes:[]};
 D.leads = (D.leads || []).filter(l => !/\b(PHOENIX CITY OF|CITY OF PHOENIX)\b/i.test(l.ownerName || ''));  // city-owned land isn't a lead
 // ONE page-wide switch: default ONE house per lot; lot splits are opt-in (localStorage `lotSplits`). verdict.py stamps D.lotSplits the same way.
@@ -1200,8 +1226,10 @@ function eslHtml(lead){
     const others = (e.otherLandforms || []).length ? ' (also touches ' + esc(e.otherLandforms.join(', ')) + ')' : '';
     body = e.naosPct == null
       ? esc(e.landform) + others + ' · slope not available (' + esc(e.slopeStatus) + '), so NAOS is not estimated.'
-      : '<b>' + esc(e.landform) + '</b>' + others + ' · slope <b>' + num1(e.slopePct) + '%</b> (' + e.slopeSamples + ' elevation samples) · NAOS <b>' + e.naosPct + '%</b> · natural <b>' + num1(e.naosAcres) + ' ac</b> · usable <b>' + num1(e.usableAcres) + ' ac</b> of ' + num1(lead.landAcres) + ' ac';
+      : '<b>' + esc(e.landform) + '</b>' + others + ' · slope <b>' + num1(e.slopePct) + '%</b> (' + e.slopeSamples + ' elevation samples) · NAOS <b>' + e.naosPct + '%</b> · natural <b>' + num1(e.naosAcres) + ' ac</b> · usable <b>' + num1(e.usableAcres) + ' ac</b> of ' + num1(lead.landAcres) + ' ac (upper bound on buildable area: setbacks, 30 ft minimum NAOS width and envelope rules not modeled)'
+    if(needsCivil(lead)) body += ' · <b style="color:#b03a3a;">steep / limited usable area: needs geotech/civil before offer (est.)</b>';
   }
+  if(isHD(lead) && e.inEsl) body += '<div style="color:#9a7a1c;font-weight:700;">indicative: HD-era approvals may govern, check rezoning/plat stipulations</div>';
   return '<div class="comps-section"><div class="comps-title">ESL / NAOS</div><div class="valuation-box"><div class="valuation-likely">' + body + '</div></div><div class="comps-note">' + esc(e.basis) + '. Setbacks, washes and HOA rules shrink the buildable area further.' + link + '</div></div>';
 }
 function compsSectionHtml(lead){
@@ -1429,7 +1457,7 @@ function leadCard(lead, idx){
     <div class="lead-stats">
       <span>Assessed <b>${money(lead.assessedValue)}</b></span>
       <span>$/ac <b>${money(lead.assessedValuePerAcre)}</b></span>
-      <span>By-right <b>${lead.byRightUnits==null?'n/a':lead.byRightUnits+' units'}</b></span>
+      <span>By-right <b>${lead.byRightUnits==null?'n/a':lead.byRightUnits+' units'}${lead.byRightUnitsRaw!=null?' <small title="Estimate: '+lead.byRightUnitsRaw+' units on the full parcel, cut to the NAOS-usable share">(on usable acres, est.)</small>':''}</b></span>
       <span>Rezone target <b>${lead.rezoneTargetUnits==null?'n/a':lead.rezoneTargetUnits+' units'}</b></span>
       <span>Rezonings nearby (0.5mi) <b>${lead.rezoningNearby}</b></span>
       <span>Sale date <b>${esc(lead.saleDate)||'unknown'}</b></span>
@@ -2167,7 +2195,10 @@ async function initParcelMap(lead, idx){
   const map = L.map(box).setView([lead.lat, lead.lng], 17); box._map = map;
   const sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', { maxZoom: 19, attribution: 'Imagery &copy; Esri' }).addTo(map);
   const flat = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors' });
-  const ov = overlayLayers(); defaultOn(ov).forEach(l => l.addTo(map));
+  const ov = overlayLayers();   // county/city overlay tiles are slow: add the default ones only after the map is fitted to the parcel and its base tiles are in (or after a timeout)
+  let ovDone = false, ovT = setTimeout(() => addOv(), 6000);
+  const addOv = () => { if(ovDone) return; ovDone = true; clearTimeout(ovT); defaultOn(ov).forEach(l => l.addTo(map)); };
+  box._ovArm = () => { if(ovDone) return; clearTimeout(ovT); ovT = setTimeout(addOv, 2500); sat.once('load', addOv); };
   L.control.layers({ 'Satellite': sat, 'Street map': flat }, ov, { collapsed: true }).addTo(map);
   const lg = L.control({ position: 'bottomleft' });
   lg.onAdd = () => { const d = L.DomUtil.create('div', 'pm-legend'); d.innerHTML = '<span style="color:#d93025;font-weight:700;">▬</span> parcel boundary (county)<br><span style="color:#00bcd4;font-weight:700;">▬</span> road frontage<br><span style="color:#ffd400;font-weight:700;">▬</span> proposed lot · <span style="color:#9aa3b2;font-weight:700;">▬</span> remaining land<br><span style="color:#f57c00;font-weight:700;">▬</span> access stem · <span style="color:#4f8cff;font-weight:700;">▬</span> building envelope<br><span style="color:#c2185b;font-weight:700;">▬</span> building · ● drag a handle to move a line'; return d; };
@@ -2293,7 +2324,7 @@ async function initParcelMap(lead, idx){
     }
     drawLots(); drawHandles(); renderText();
     box._fit = () => { if(outline) map.fitBounds(outline.getBounds(), { padding: [24, 24], maxZoom: 19 }); };
-    if(!box._fitted){ box._fit(); box._fitted = true; }
+    if(!box._fitted){ box._fit(); box._fitted = true; if(box._ovArm) box._ovArm(); }
   };
   map.invalidateSize();
   box._redraw();
@@ -2301,14 +2332,16 @@ async function initParcelMap(lead, idx){
 var prefetchToken = 0;
 // load comps, parcel boundary and zoning for the top of the list in the background, so a card is already filled in when it is opened
 async function prefetchDetails(list){
-  const tok = ++prefetchToken;
-  for(const l of list.slice(0, 40)){
-    if(tok !== prefetchToken) return;
-    if(l.lat == null || l.lng == null) continue;
-    await Promise.all([fetchParcel(l).catch(() => {}), fetchZone(l).catch(() => {}), (isCommLead(l) ? fetchCommComps : fetchHouseComps)(l).catch(() => {})]);
-    const box = document.getElementById('house-' + l.apn);
-    if(box && tok === prefetchToken) box.innerHTML = isCommLead(l) ? commCompsHtml(l) : houseCompsHtml(l);
-  }
+  const tok = ++prefetchToken, q = list.slice(0, 12).filter(l => l.lat != null && l.lng != null);
+  const worker = async () => {   // 3 at a time: enough to fill the top cards, few enough not to starve the open card's own requests
+    for(let l; (l = q.shift()); ){
+      if(tok !== prefetchToken) return;
+      await Promise.all([fetchParcel(l).catch(() => {}), fetchZone(l).catch(() => {}), (isCommLead(l) ? fetchCommComps : fetchHouseComps)(l).catch(() => {})]);
+      const box = document.getElementById('house-' + l.apn);
+      if(box && tok === prefetchToken) box.innerHTML = isCommLead(l) ? commCompsHtml(l) : houseCompsHtml(l);
+    }
+  };
+  await Promise.all([worker(), worker(), worker()]);
 }
 
 // ── Lead workflow: stage + favorite, saved in this browser ──
@@ -2644,9 +2677,9 @@ function applyFilters(){
   currentLeads = listFiltered;
   Object.keys(calcStates).forEach(k => delete calcStates[k]);  // keyed by list position, which just changed
   renderLeads(listFiltered);
-  renderMaps(base);
+  deferMaps(base);   // the big maps only build when the Maps tab is shown (they cost ~1 s of main thread)
   prefetchDetails(listFiltered);
-  listFiltered.slice(0, 5).forEach((l, i) => { const d = document.getElementById('detail-' + i); if(d && !d.classList.contains('show')) toggleLead(i); });   // the top leads open on their own
+  listFiltered.slice(0, 1).forEach((l, i) => { const d = document.getElementById('detail-' + i); if(d && !d.classList.contains('show')) toggleLead(i); });   // the top leads open on their own
 }
 document.getElementById('typeFilter').addEventListener('change', applyFilters);
 document.getElementById('landUseFilter').addEventListener('change', applyFilters);
@@ -3036,7 +3069,10 @@ function priceBasisHtml(l){
 }
 function commZoned(l){ return /^(C-|CP|PSC|A-|I-|IND)/i.test((l.currentZoning || '').trim()); }   // county says residential, zoning says otherwise
 // ESL slope risk points (Scottsdale only; mirrors terrain_risk() in verdict.py)
-function terrainRisk(l){ const sl = (l.esl || {}).slopePct || 0; return sl >= 15 ? 2 : sl >= 10 ? 1 : 0; }
+function usableShare(l){ const e = l.esl || {}; return e.inEsl && e.usableAcres != null && l.landAcres ? Math.min(1, e.usableAcres / l.landAcres) : 1; }   // NAOS-usable share of the parcel (estimate); mirrors usable_share() in verdict.py
+function isHD(l){ return /HD\b/i.test(l.currentZoning || ''); }   // old Hillside District zoning: ESL Table A NAOS is only indicative
+function needsCivil(l){ return ((l.esl || {}).slopePct || 0) >= 15 || usableShare(l) < 0.5; }   // mirrors needs_civil() in verdict.py
+function terrainRisk(l){ const sl = (l.esl || {}).slopePct || 0; return sl >= 15 ? 2 : (sl >= 10 || usableShare(l) < 0.5) ? 1 : 0; }
 function profitFor(l, extraHard, psfOverride, o){
   o = o || {};
   if(commZoned(l) || (!o.ungated && !landBasis(l).ok && !landBasis(l).areaAvg)) return null;   // non-residential zoning never prices; ungated waives only the missing land price; area-avg land prices as preliminary
@@ -3109,7 +3145,7 @@ function profitLine(l){
   }
   const alt = p.n > 1 && Math.abs((parseFloat(document.getElementById('moSplitHaircut').value) || 0) - 80) > 0.5 ? profitFor(l, 0, 0, { haircut: 0.8 }) : null;   // display only: split homes at 80% (the AGENTS.md figure)
   const altNote = alt ? ` · <span title="Display only: split homes valued at 80% instead of the page's split factor.">at 80% split value: ${m(alt.profit)} (${(alt.margin * 100).toFixed(0)}%)</span>` : '';
-  return `<div class="lead-sub" data-profit-apn="${esc(l.apn)}" style="padding:0 16px 8px;" onclick="event.stopPropagation()">${badge}📈 <b>${p.strategy}</b> · land ~${m(p.land)} · finished ~${m(p.finished)} · profit <b style="color:${p.profit > 0 ? '#2f6b47' : '#b03a3a'};">${m(p.profit)}</b> (${(p.margin * 100).toFixed(0)}%)${altNote}${typeof slopeProfitHtml === 'function' ? slopeProfitHtml(l, m) : ''} · risk ${p.risk}${selectedComps(l).fellBack ? ' · ⚠ FALLBACK comps' : ''}${runNote}${[l.landCompLookup,l.newBuildLookup].filter(x => x && x.error).map(x => `<div>Lookup error: ${esc(x.error)} · attempted ${esc(x.retrievedAt || 'unknown')}</div>`).join('')}${compSensitivityHtml(l)}${landBasis(l).areaAvg ? '<div><b>' + esc(landBasis(l).areaAvg.landBasisNote) + '</b> (guess, not a land comp; risk forced High)</div>' : ''}${landBasis(l).override ? '<div style="margin-top:6px;">' + priceBasisHtml(l) + '</div>' : ''}</div>`;
+  return `<div class="lead-sub" data-profit-apn="${esc(l.apn)}" style="padding:0 16px 8px;" onclick="event.stopPropagation()">${badge}📈 <b>${p.strategy}</b> · land ~${m(p.land)} · finished ~${m(p.finished)} · profit <b style="color:${p.profit > 0 ? '#2f6b47' : '#b03a3a'};">${m(p.profit)}</b> (${(p.margin * 100).toFixed(0)}%)${altNote}${typeof slopeProfitHtml === 'function' ? slopeProfitHtml(l, m) : ''}${needsCivil(l) ? ` · <b style="color:#b03a3a;" title="Estimate${isHD(l) ? ' (indicative: HD-era approvals may govern)' : ''}: ESL slope ${num1((l.esl||{}).slopePct)}%, NAOS-usable ${Math.round(usableShare(l)*100)}% of the parcel. Flagged at slope >= 15% or usable < 50%. Not modeled: surveyed topo, Sec. 6.1060 reductions.">steep / limited usable area: needs geotech/civil before offer (est.)</b>${usableShare(l) < 1 ? ` · land ${m(p.land / (l.landAcres * usableShare(l)))}/buildable ac (est.)` : ''}` : ''} · risk ${p.risk}${selectedComps(l).fellBack ? ' · ⚠ FALLBACK comps' : ''}${runNote}${[l.landCompLookup,l.newBuildLookup].filter(x => x && x.error).map(x => `<div>Lookup error: ${esc(x.error)} · attempted ${esc(x.retrievedAt || 'unknown')}</div>`).join('')}${compSensitivityHtml(l)}${landBasis(l).areaAvg ? '<div><b>' + esc(landBasis(l).areaAvg.landBasisNote) + '</b> (guess, not a land comp; risk forced High)</div>' : ''}${landBasis(l).override ? '<div style="margin-top:6px;">' + priceBasisHtml(l) + '</div>' : ''}</div>`;
 }
 // Owner one-pager link: non-preliminary leads where the deal still works at a $400/sf build if the owner credits their land
 // at no less than ONEPAGER_MIN_LAND_SHARE of the estimated land value (the sheet shows no land price; it is agreed later).
@@ -3293,7 +3329,7 @@ function splitInfo(l){   // capacity; always 1 home while the page's Lot splits 
   const minLot = l.minLotSf || (m ? parseInt(m[1],10) * 1000 : (parseFloat(document.getElementById('moMinLot').value) || 14375));   // minLotSf: per-jurisdiction min lot (east leads)
   if(!l.minLotSf && (l.area === 'east' || !m)) return { n: 1, known: false };   // no known min lot (outside Phoenix, or zoning without an R1-/RE- size): never assume a 14,375 sf split
   const usable = (typeof usablePct === 'number' ? usablePct : 85) / 100;
-  return { n: LOT_SPLITS ? Math.max(1, Math.min(4, Math.floor((l.landSf || 0) * usable / minLot))) : 1, known: !!(l.minLotSf || m) };
+  return { n: LOT_SPLITS ? Math.max(1, Math.min(4, Math.floor((l.landSf || 0) * usable * usableShare(l) / minLot))) : 1, known: !!(l.minLotSf || m) };
 }
 function splitLots(l){ return splitInfo(l).n; }
 function maxOfferRows(){
@@ -3400,7 +3436,7 @@ renderMaxOffer();
   calc();
 })();
 renderTopProfit();
-reelHero();
+requestAnimationFrame(() => setTimeout(() => (window.requestIdleCallback || (f => setTimeout(f, 800)))(() => reelHero(), { timeout: 4000 }), 0));   // 3D hero card mounts after first paint, not in the load task
 renderBids();
 renderRuns();
 renderDiscarded();
@@ -3504,7 +3540,7 @@ function renderMapInstance(inst, leads){
       <div style="font-family:'Inter',sans-serif;font-size:12.5px;">
         <div style="font-weight:700;">${esc(l.address)||'(no address)'}</div>
         <div style="font-weight:700;color:#1d3252;margin:3px 0;">Score ${l.score} · ${l.parcelStatus === 'improved' ? 'Underused lot' : 'Vacant'} · ${vl || 'No verdict'}</div>
-        <div>${esc(l.landAcres)} ac · Zoned ${esc(l.currentZoning)||'—'}</div>${l.esl && l.esl.naosPct != null ? '<div>ESL ' + esc(l.esl.landform) + ' · NAOS ' + l.esl.naosPct + '% · usable ' + num1(l.esl.usableAcres) + ' ac (estimate)</div>' : ''}${(l.verdict || {}).landBasisNote ? '<div><b>' + esc(l.verdict.landBasisNote) + '</b></div>' : ''}${compSensitivityHtml(l)}
+        <div>${esc(l.landAcres)} ac · Zoned ${esc(l.currentZoning)||'—'}</div>${l.esl && l.esl.naosPct != null ? '<div>ESL ' + esc(l.esl.landform) + ' · NAOS ' + l.esl.naosPct + '% · usable ' + num1(l.esl.usableAcres) + ' ac (upper bound, estimate)</div>' : ''}${(l.verdict || {}).landBasisNote ? '<div><b>' + esc(l.verdict.landBasisNote) + '</b></div>' : ''}${compSensitivityHtml(l)}
         ${!vl ? `<div style="margin:8px 0;">${esc(noVerdictReason(l))}</div>` : ''}<button class="mail-btn" type="button" style="margin-top:6px;" onclick="openLeadScenario('${esc(l.apn)}')">${vl ? 'Open project scenario' : 'Calculate a project scenario'}</button>${loadCalcs()[l.apn] ? '<div style="margin-top:6px;">Saved scenario: ' + esc(calcSummary(loadCalcs()[l.apn].st)) + '</div>' : ''}
       </div>`);
     inst.markers.push(marker);
@@ -3522,7 +3558,9 @@ function runProfit(l){
   const a = String(l.address || '').split(/\s{2,}/)[0].toLowerCase(), r = loadRuns().find(x => x.name.toLowerCase() === a);
   return r ? r.gain : null;
 }
-let vacantMapInst = null, teardownMapInst = null, mapData = null;
+let vacantMapInst = null, teardownMapInst = null, mapData = null, pendingMapBase = null, curTab = null;
+function deferMaps(base){ pendingMapBase = base; if(curTab === 'maps') flushMaps(); }
+function flushMaps(){ if(pendingMapBase){ const b = pendingMapBase; pendingMapBase = null; renderMaps(b); } }
 function renderMaps(leads){
   const vacant = (leads||[]).filter(l => l.parcelStatus !== 'improved');
   const teardown = (leads||[]).filter(l => l.parcelStatus === 'improved');
@@ -3566,6 +3604,8 @@ renderOutreachTracker();
     secs.forEach(el => { el.style.display = el.dataset.tab === k ? '' : 'none'; });
     bar.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.t === k));
     try{ localStorage.setItem('phxTab', k); }catch(e){}
+    curTab = k;
+    if(k === 'maps'){ flushMaps(); }
     if(k === 'maps') setTimeout(() => { [vacantMapInst, teardownMapInst].forEach(m => m && m.map.invalidateSize()); drawMaps(); }, 60);   // after the tab has laid out
   };
   bar.addEventListener('click', e => { const b = e.target.closest('button'); if(b){ showTab(b.dataset.t); window.scrollTo(0, 0); } });

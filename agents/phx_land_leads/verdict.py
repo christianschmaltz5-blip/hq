@@ -28,8 +28,22 @@ A = dict(sf=HOUSE_COMP_POLICY["planSf"], hard=(275, 325), soft=0.08, site=65_000
          adu=dict(n=0, sf=800, hard=350, site=15_000, value=0),
          split_cost=25_000, haircut=0.8, min_lot=14_375, usable=0.85, good=0.10, maybe=0.05,
          splits=False)   # ONE house per lot by default; --splits opts in to pricing lot splits (also changes assumptionsVersion)
-COMPS_WEIGHT = 0.8                  # lead score = 80% comps margin + 20% additive signals (signalScore)
-MARGIN_FLOOR, MARGIN_CEIL = -20, 25 # marginPct mapped linearly onto comps score 0..100
+# Lead score = residual land value vs the land benchmark (0..100) minus OWNER_PENALTY for owners unlikely to sell; owner signals add nothing.
+# residualLand / land benchmark -> 0..100, piecewise linear. Anchors are meaningful, not fitted to a mean (748 verdicts: median ratio 0.22, only 8% reach 1.0):
+# 1.0 = the deal just works at the 10% target margin (every Good verdict has ratio >= 1.0), so 70; 0.5 = land would have to be half its price, 15; <= 0 = 0.
+RATIO_CURVE = ((0, 0), (0.5, 15), (1.0, 70), (1.5, 90), (2.0, 100))   # ratio <= 0 (negative residual) scores 0, >= 2.0 scores 100
+OWNER_PENALTY = 25   # points off for owners unlikely to sell (below); LLC/trust/estate owners are NOT penalised
+# Conservative whole-word match on ownerName: government, utilities, schools, churches, HOAs/common areas, institutional/REIT owners.
+UNLIKELY_SELLER = re.compile(
+    r"\b(CITY OF|TOWN OF|COUNTY OF|STATE OF|UNITED STATES|U ?S ?A|GOVERNMENT|DEPT|DEPARTMENT OF|BUREAU|AUTHORITY|"
+    r"SCHOOL|UNIFIED|IRRIGATION|FLOOD CONTROL|WATER (?:CO|COMPANY|DISTRICT|USERS)|SALT RIVER PROJECT|ARIZONA PUBLIC SERVICE|SOUTHWEST GAS|ELECTRIC COOP\w*|"
+    r"CHURCH|CHURCHES|DIOCESE|PARISH|MINISTRIES|MINISTRY|CONGREGATION|SYNAGOGUE|MOSQUE|LATTER[- ]DAY|"
+    r"ASSOC|ASSN|HOUSING ALLIANCE|COUNTRY CLUB|HOMEOWNERS?|HOME OWNERS|PROPERTY OWNERS|COMMUNITY ASSN|COMMUNITY ASSOCIATION|MASTER ASSN|MASTER ASSOCIATION|HOA|COMMON AREAS?|"
+    r"REIT|INVITATION HOMES|AMERICAN HOMES 4 RENT|PROGRESS RESIDENTIAL|OPENDOOR|PENSION|INSURANCE|CREDIT UNION)\b")
+ASSESSED_TO_MARKET = 1.4   # county assessed value understates land: median reliable land-comp value / assessed = 1.40 over 374 leads (2026-11-30)
+# ponytail: placeholder extra site/engineering cost per lot by mean slope %, replace with real civil bids; (min slope, $ per lot)
+HILLSIDE_SITE = ((25, 150_000), (20, 100_000), (15, 60_000), (10, 25_000))
+SLOPE_DIR = Path(__file__).resolve().parents[2] / "phx-land-leads" / "slope"
 
 OVERRIDES = json.loads(Path(__file__).with_name("overrides.json").read_text())
 COMP_SOURCE = "Maricopa County Assessor nearby home sales"
@@ -185,6 +199,34 @@ def supportable_land(x, target):
     return (e["finished"] * (1 - x["sell"] - target) / (1 + x["fin"]) - x["n"] * e["C"] - x["n"] * (x.get("hold") or 0) - (x.get("demo") or 0) - (max(0, x["n"] - 1) * x["splitCost"]) - e["aduCost"]) / (1 + (x.get("close") or 0))
 
 
+def usable_share(l):
+    """Share of the parcel left after the Scottsdale ESL NAOS estimate (estimate only); 1 when no ESL data. Keep in sync with usableShare() in phx-land-leads.html."""
+    e = l.get("esl") or {}
+    return min(1, e["usableAcres"] / l["landAcres"]) if e.get("inEsl") and e.get("usableAcres") is not None and l.get("landAcres") else 1
+
+
+def needs_civil(l):
+    """Steep / heavily NAOS-restricted: needs civil/geotech before an offer. Same slope cutoff as terrain_risk and the page's slope flag wording."""
+    return ((l.get("esl") or {}).get("slopePct") or 0) >= 15 or usable_share(l) < 0.5
+
+
+def slope_pct(l):
+    """Mean slope %: the ESL estimate, else the stored USGS slope file (phx-land-leads/slope/<apn>.json, slope.py)."""
+    s = (l.get("esl") or {}).get("slopePct")
+    if s is not None:
+        return s
+    try:
+        return json.loads((SLOPE_DIR / f"{l['apn']}.json").read_text()).get("avg") or 0
+    except (OSError, KeyError, ValueError):
+        return 0
+
+
+def hillside_site(l):
+    """Extra site/engineering $ per lot for slope. NAOS/ESL acreage loss is already in usable_share()."""
+    s = slope_pct(l)
+    return next((cost for floor, cost in HILLSIDE_SITE if s >= floor), 0)
+
+
 def split_n(l):
     m = re.match(r"(?:R1|RE)-(\d+)", l.get("currentZoning") or "", re.I)
     # minLotSf: per-jurisdiction min lot stamped by find_leads for non-Phoenix parcels (RU-43, DR-190 ...)
@@ -192,7 +234,7 @@ def split_n(l):
         return 1, False   # unsupported zone or guessed min lot: provisional 1 home
     min_lot = l.get("minLotSf") or (int(m.group(1)) * 1000 if m else A["min_lot"])
     if not l.get("minLotSf") and (l.get("area") == "east" or not m): return 1, False   # no known min lot outside Phoenix: never assume a 14,375 sf split
-    return max(1, min(4, math.floor((l.get("landSf") or 0) * A["usable"] / min_lot))), bool(l.get("minLotSf") or m)
+    return max(1, min(4, math.floor((l.get("landSf") or 0) * A["usable"] * usable_share(l) / min_lot))), bool(l.get("minLotSf") or m)
 
 
 def psf_flag(l):
@@ -203,7 +245,7 @@ def psf_flag(l):
 def terrain_risk(l):
     """Risk points from ESL slope (Scottsdale only; no slope = 0). Keep in sync with terrainRisk() in phx-land-leads.html."""
     slope = (l.get("esl") or {}).get("slopePct") or 0
-    return 2 if slope >= 15 else 1 if slope >= 10 else 0
+    return 2 if slope >= 15 else 1 if (slope >= 10 or usable_share(l) < 0.5) else 0
 
 
 def verdict_label(high_profit, high_margin, low_margin, risk):
@@ -238,17 +280,23 @@ def underwrite(l, *, fetch_comps=True, overrides=None, area_per_acre=None):
     land_ok = bool(override or (v.get("mostLikelyValue") and not v.get("unreliable")))
     # No reliable land comp or hand-set price: assessed value is not a price, so never use it as land.
     land = override["landCost"] if override else (v["mostLikelyValue"] if land_ok else 0)
-    # Fallback only: area-median $/acre gives a preliminary, always-High-risk verdict (+2 risk on top of land_ok's +2).
-    per_acre = None if land else (area_per_acre or {}).get("east" if l.get("area") == "east" else "phx")
-    if per_acre and l.get("landAcres"):
-        land = per_acre * l["landAcres"]
+    area_pa = (area_per_acre or {}).get("east" if l.get("area") == "east" else "phx")
+    area_ref = round(area_pa * l["landAcres"]) if area_pa and l.get("landAcres") else None   # reference only
+    # Land benchmark for the score: hand-set price > reliable land comps > assessed value x ASSESSED_TO_MARKET (a reference, not a price) > area-average (last resort).
+    basis = "override" if override else "land comps" if land_ok else None
+    if not land and l.get("assessedValue"):
+        land, basis = l["assessedValue"] * ASSESSED_TO_MARKET, "assessed"
+    per_acre = None
+    if not land and area_ref:
+        land, basis, per_acre = area_ref, "area-avg", area_pa
     if not land:
         return None
     guess = 2 if per_acre else 0
+    hill = hillside_site(l)
     n_split, known = split_n(l) if A["splits"] else (1, False)
 
     def inputs(n, hard, psf=None):
-        return dict(sf=A["sf"], hard=hard, soft=A["soft"], site=A["site"], fin=A["fin"], sell=A["sell"], close=A["close"], cont=A["cont"], hold=A["hold"],
+        return dict(sf=A["sf"], hard=hard, soft=A["soft"], site=A["site"] + hill, fin=A["fin"], sell=A["sell"], close=A["close"], cont=A["cont"], hold=A["hold"],
                     land=land, demo=(l.get("defaultDemoCost") or 0) if l.get("parcelStatus") == "improved" else 0,
                     n=n, psf=hc["psf"] if psf is None else psf, haircut=A["haircut"], splitCost=A["split_cost"], adu=A["adu"] if l.get("currentZoning") else None)
 
@@ -263,10 +311,11 @@ def underwrite(l, *, fetch_comps=True, overrides=None, area_per_acre=None):
             + (2 if hc["psf"] > psf_flag(l) else 0) + terrain_risk(l))   # unverified: sale price above the area's plausible $/sf
     risk = "Low" if risk <= 1 else "Medium" if risk <= 3 else "High"
     label = verdict_label(best["profit"], best["margin"], cheap["margin"], risk)
-    if not l.get("currentZoning") and label == "Good":
-        label = "Maybe"   # zoning unconfirmed: never Good
+    if (not l.get("currentZoning") or not land_ok) and label == "Good":
+        label = "Maybe"   # zoning unconfirmed or land price unverified: never Good
     median_psf = hc.get("medPsf") or (hc["psf"] if fallback else None)
     stress = None
+    stress_flips = False
     if median_psf:
         med_high, med_low = run(A["hard"][1], median_psf), run(A["hard"][0], median_psf)
         med_risk_points = ((0 if land_ok else 2) + guess + ((hc.get("n") or 0) < (6 if fallback else 4)) + ((hc.get("radiusMi") or 0) >= 3)
@@ -274,42 +323,70 @@ def underwrite(l, *, fetch_comps=True, overrides=None, area_per_acre=None):
                            + ((1 if known else 2) if med_high["n"] > 1 else 0) + (2 if median_psf > psf_flag(l) else 0) + terrain_risk(l))
         med_risk = "Low" if med_risk_points <= 1 else "Medium" if med_risk_points <= 3 else "High"
         med_label = verdict_label(med_high["profit"], med_high["margin"], med_low["margin"], med_risk)
-        if not l.get("currentZoning") and med_label == "Good":
+        if (not l.get("currentZoning") or not land_ok) and med_label == "Good":
             med_label = "Maybe"
-        stress = dict(salePsf=median_psf, label=med_label, profit=round(med_high["profit"]), marginPct=round(med_high["margin"]*100, 1), homes=med_high["n"],
+        med_offer = max(supportable_land(inputs(n, A["hard"][1], median_psf), A["good"]) for n in sorted({1, n_split}))
+        stress = dict(residualLand=round(med_offer), residualRatio=round(med_offer / land, 3), salePsf=median_psf, label=med_label, profit=round(med_high["profit"]), marginPct=round(med_high["margin"]*100, 1), homes=med_high["n"],
                       fragile=med_label != label)
+        stress_flips = stress["fragile"]
+        if stress_flips:   # median-psf stress flips the verdict: one risk notch up; the label is re-run with it (can drop Good to Maybe); the score is unaffected
+            risk = "Medium" if risk == "Low" else "High"
+            label = verdict_label(best["profit"], best["margin"], cheap["margin"], risk)
+            if (not l.get("currentZoning") or not land_ok) and label == "Good":
+                label = "Maybe"
     m = best["margin"]
     offer, offer_n = max(((supportable_land(inputs(n, A["hard"][1]), A["good"]), n)
                          for n in sorted({1, n_split})), key=lambda item: item[0])
+    acres, share = l.get("landAcres"), usable_share(l)
     return dict(label=label,
+                residualLand=round(offer), residualPerAcre=round(offer / acres) if acres else None,
+                residualPerBuildableAcre=round(offer / (acres * share)) if acres and share else None,
+                residualRatio=round(offer / land, 3), stressFlips=stress_flips, landBenchmark=round(land), landBenchmarkSource=basis, landVerified=land_ok,
+                landCompMedian=v.get("mostLikelyValue"), assessedRef=l.get("assessedValue"), areaLandRef=area_ref,
+                hillsideSitePerLot=hill, slopePct=slope_pct(l) or None,
+                usableAcres=round(acres * share, 2) if acres else None,
                 strategy=f"{best['n']} homes" if best["n"] > 1 else "1 custom home", land=round(land),
                 finished=round(best["finished"]), profit=round(best["profit"]), marginPct=round(m * 100), marginPctAt275=round(cheap["margin"] * 100),
-                profitAt275=round(cheap["profit"]), salePsf=hc["psf"], risk=risk, medianStress=stress, capacityConfirmed=False,
+                profitAt275=round(cheap["profit"]), usableShare=round(usable_share(l), 3), needsCivil=needs_civil(l),
+                landPerBuildableAcre=round(land / (l["landAcres"] * usable_share(l))) if l.get("landAcres") and usable_share(l) < 1 else None, salePsf=hc["psf"], risk=risk, medianStress=stress, capacityConfirmed=False,
                 supportableOffer=round(offer), offerHomes=offer_n, offerTargetMargin=A["good"], offerHardPsf=A["hard"][1],
                 compSource=hc["source"], compSourceUrl=hc["sourceUrl"], compRetrievedAt=hc["retrievedAt"],
                 compFellBack=fallback, compError=hc["error"], compFallbackReason=hc["fallbackReason"],
-                **(dict(landBasis="area-avg", preliminary=True, areaPerAcre=round(per_acre),
-                        landBasisNote=f"Preliminary: land priced at area-average ${per_acre:,.0f}/acre") if per_acre else {}))
+                **(dict(landBasis=basis, preliminary=True, landBasisNote="Land price unverified: no reliable land comps; benchmark is the " + (
+                        f"area-average ${per_acre:,.0f}/acre" if per_acre else "assessed value x 1.4 (reference only)"))
+                   if not land_ok else {}), **(dict(areaPerAcre=round(per_acre)) if per_acre else {}))
 
 
 def comps_score(v):
-    """0-100 from the verdict margin (min with median-stress margin when fragile); no verdict = neutral 50."""
-    if not v or not v.get("label"):
+    """0-100 from the BASE-case residualLand / land benchmark via RATIO_CURVE; the median-psf stress only flags risk. No verdict = neutral 50."""
+    if not v or not v.get("label") or v.get("residualRatio") is None:
         return 50
-    m, s = v["marginPct"], v.get("medianStress") or {}
-    if s.get("fragile") and s.get("marginPct") is not None:
-        m = min(m, s["marginPct"])
-    return max(0, min(100, (m - MARGIN_FLOOR) / (MARGIN_CEIL - MARGIN_FLOOR) * 100))
+    r = v["residualRatio"]
+    for (x0, y0), (x1, y1) in zip(RATIO_CURVE, RATIO_CURVE[1:]):
+        if r <= x1:
+            return max(0, y0 + (y1 - y0) * (r - x0) / (x1 - x0))
+    return 100
+
+
+def owner_penalized(l):
+    """True when ownerName looks like an owner unlikely to sell: government/utility/school/church/HOA/institution or a big builder."""
+    from find_leads import BUILDER_OWNER_KEYWORDS   # lazy: find_leads imports this module
+    name = (l.get("ownerName") or "").upper()
+    return bool(UNLIKELY_SELLER.search(name) or any(k in name for k in BUILDER_OWNER_KEYWORDS))
 
 
 def rescore(l):
-    """Final score from the attached verdict; signalScore keeps the additive score_lead() value."""
-    sig = l.setdefault("signalScore", l.get("score") or 0)
+    """Score = deal quality only (base-case residual land vs land benchmark), minus OWNER_PENALTY for owners unlikely to sell.
+    signalScore (find_leads.score_lead) stays on the lead for display/outreach but adds no points."""
+    l.setdefault("signalScore", l.get("score") or 0)
     c = comps_score(l.get("verdict"))
     l["compsScore"] = round(c)
-    l["score"] = max(0, min(100, round(COMPS_WEIGHT * c + (1 - COMPS_WEIGHT) * min(100, sig))))
-    if (l.get("verdict") or {}).get("preliminary"):
-        l["score"] = min(l["score"], 59)   # guessed (area-avg) land never makes a lead hot (cutoff 60)
+    pen = OWNER_PENALTY if owner_penalized(l) else 0
+    l["ownerPenalty"] = -pen
+    l["reasons"] = [r for r in l.get("reasons") or [] if not r.startswith("owner unlikely to sell")]
+    if pen:
+        l["reasons"].append(f"owner unlikely to sell (government/utility/school/church/HOA/builder/institution): {l.get('ownerName')} (-{pen} pts)")
+    l["score"] = max(0, min(100, round(c - pen)))
     l["peakScore"] = max(l["score"], l.get("peakScore") or 0)
 
 

@@ -207,6 +207,21 @@ def process(lead, cache, state):
     return esl_stats(c["landform"], c.get("otherLandforms", []), c["slopePct"], c.get("slopeSamples", 0), c["slopeStatus"], acres)
 
 
+def stamp_byright(l):
+    """By-right units on the NAOS-usable share of the parcel (estimate). find_leads rewrites byRightUnits each pull, so keep the raw count in byRightUnitsRaw."""
+    e, raw = l["esl"], l.pop("byRightUnitsRaw", None)
+    if raw is None:
+        raw = l.get("byRightUnits")
+    if raw is None:
+        return
+    if e.get("inEsl") and e.get("usableAcres") is not None and l.get("landAcres"):
+        share = min(1, e["usableAcres"] / l["landAcres"])
+        l["byRightUnitsRaw"] = raw
+        l["byRightUnits"] = math.floor(raw * share) if isinstance(raw, int) else round(raw * share, 1)
+    else:
+        l["byRightUnits"] = raw
+
+
 def main():
     d = json.loads(re.search(r"= (\{.*\});", DATA.read_text(), re.S).group(1))
     cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
@@ -218,6 +233,7 @@ def main():
     with ThreadPoolExecutor(6) as ex:             # leads overlap too; the shared pacer still caps request starts at ~4/sec
         for n, (l, r) in enumerate(zip(sc, ex.map(lambda l: process(l, cache, state), sc)), 1):
             l["esl"] = r
+            stamp_byright(l)
             if n % 25 == 0:
                 CACHE.write_text(json.dumps(cache, indent=1)); print(f"  esl {n} done", flush=True)
     d["naosTable"] = TABLE
