@@ -1421,6 +1421,7 @@ function leadCard(lead, idx){
   const statusBadge = lead.parcelStatus === 'improved'
     ? `<span class="reason-chip" style="background:var(--warning-soft);color:#8f6418;border-color:rgba(179,131,31,.3);font-weight:700;">UNDERUSED LOT</span>`
     : '';
+  const clusterBadge = (lead.ownerCluster || {}).size > 1 ? `<span class="reason-chip" title="Same owner, parcels within ~250 m">${lead.ownerCluster.rank} of ${lead.ownerCluster.size} lots, same owner</span>` : '';
   const typeClass = lead.parcelStatus === 'improved' ? 'teardown' : 'vacant';
   const isHot = lead.score >= 60;
   const cond = loadCondition()[lead.apn];
@@ -1432,7 +1433,7 @@ function leadCard(lead, idx){
   return `<div class="lead-card ${typeClass}${isHot?' is-hot':''}" data-idx="${idx}">
     <div class="lead-head" onclick="toggleLead(${idx})">
       <div>
-        <div class="lead-addr">${newBadge} ${statusBadge} ${condBadge} ${statusChip(lead)} <span id="notebadge-${idx}" class="reason-chip" title="You have a note on this lead" style="${loadNotes()[lead.apn] ? '' : 'display:none;'}">📝 Note</span> ${staleBadge} ${contactedBadge} <span id="calcbadge-${idx}" class="reason-chip" style="${loadCalcs()[lead.apn] ? '' : 'display:none;'}font-weight:700;">💾 ${esc((loadCalcs()[lead.apn] || {}).summary || '')}</span> ${esc(lead.address)||'(no address on file)'}</div>
+        <div class="lead-addr">${newBadge} ${statusBadge} ${condBadge} ${statusChip(lead)} <span id="notebadge-${idx}" class="reason-chip" title="You have a note on this lead" style="${loadNotes()[lead.apn] ? '' : 'display:none;'}">📝 Note</span> ${staleBadge} ${contactedBadge} ${clusterBadge} <span id="calcbadge-${idx}" class="reason-chip" style="${loadCalcs()[lead.apn] ? '' : 'display:none;'}font-weight:700;">💾 ${esc((loadCalcs()[lead.apn] || {}).summary || '')}</span> ${esc(lead.address)||'(no address on file)'}</div>
         <div class="lead-sub">${onePagerLink(lead)}APN ${esc(lead.apn)} · ${esc(lead.landAcres)} ac · Zoned ${esc(lead.currentZoning)||'—'}${lead.landUseClass ? ` (county use: ${lead.landUseClass === 'commercial' ? '🏢 commercial' : lead.landUseClass === 'industrial' ? '🏭 industrial' : '🏠 residential'}${lead.landUseClass === 'residential' && /^(C-?\d|CP|CMX|PCD|NC|A-[12]|IND)/i.test((lead.currentZoning || '').trim()) ? ' ⚠ zoning is commercial' : ''})` : ''} · Owner: ${esc(lead.ownerName)||'—'} · ${esc(dealTypeLabel)}</div>
       </div>
       <div style="display:flex;flex-direction:column;align-items:flex-end;gap:8px;" onclick="event.stopPropagation()">
@@ -3071,8 +3072,9 @@ function commZoned(l){ return /^(C-|CP|PSC|A-|I-|IND)/i.test((l.currentZoning ||
 // ESL slope risk points (Scottsdale only; mirrors terrain_risk() in verdict.py)
 function usableShare(l){ const e = l.esl || {}; return e.inEsl && e.usableAcres != null && l.landAcres ? Math.min(1, e.usableAcres / l.landAcres) : 1; }   // NAOS-usable share of the parcel (estimate); mirrors usable_share() in verdict.py
 function isHD(l){ return /HD\b/i.test(l.currentZoning || ''); }   // old Hillside District zoning: ESL Table A NAOS is only indicative
-function needsCivil(l){ return ((l.esl || {}).slopePct || 0) >= 15 || usableShare(l) < 0.5; }   // mirrors needs_civil() in verdict.py
-function terrainRisk(l){ const sl = (l.esl || {}).slopePct || 0; return sl >= 15 ? 2 : (sl >= 10 || usableShare(l) < 0.5) ? 1 : 0; }
+function slopePct(l){ const s = (l.esl || {}).slopePct; return s != null ? s : ((slopeStore[l.apn] || {}).avg || 0); }   // ESL slope, else the stored USGS slope file; mirrors slope_pct() in verdict.py
+function needsCivil(l){ return slopePct(l) >= 15 || usableShare(l) < 0.5; }   // mirrors needs_civil() in verdict.py
+function terrainRisk(l){ const sl = slopePct(l); return sl >= 15 ? 2 : (sl >= 10 || usableShare(l) < 0.5) ? 1 : 0; }
 function profitFor(l, extraHard, psfOverride, o){
   o = o || {};
   if(commZoned(l) || (!o.ungated && !landBasis(l).ok && !landBasis(l).areaAvg)) return null;   // non-residential zoning never prices; ungated waives only the missing land price; area-avg land prices as preliminary

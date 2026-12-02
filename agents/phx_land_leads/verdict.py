@@ -40,6 +40,9 @@ UNLIKELY_SELLER = re.compile(
     r"CHURCH|CHURCHES|DIOCESE|PARISH|MINISTRIES|MINISTRY|CONGREGATION|SYNAGOGUE|MOSQUE|LATTER[- ]DAY|"
     r"ASSOC|ASSN|HOUSING ALLIANCE|COUNTRY CLUB|HOMEOWNERS?|HOME OWNERS|PROPERTY OWNERS|COMMUNITY ASSN|COMMUNITY ASSOCIATION|MASTER ASSN|MASTER ASSOCIATION|HOA|COMMON AREAS?|"
     r"REIT|INVITATION HOMES|AMERICAN HOMES 4 RENT|PROGRESS RESIDENTIAL|OPENDOOR|PENSION|INSURANCE|CREDIT UNION)\b")
+RECENT_BUYER_PENALTY = 15   # points off when the owner bought under 2 years ago (just bought, likely building); replaces, never stacks on, OWNER_PENALTY
+RECENT_SALE_YEARS, RECENT_BUYER_YEARS = 5, 2
+AREA_REF_MAX_ACRES = 1.5   # the area-average score benchmark prices at most this many acres
 ASSESSED_TO_MARKET = 1.4   # county assessed value understates land: median reliable land-comp value / assessed = 1.40 over 374 leads (2026-11-30)
 # ponytail: placeholder extra site/engineering cost per lot by mean slope %, replace with real civil bids; (min slope, $ per lot)
 HILLSIDE_SITE = ((25, 150_000), (20, 100_000), (15, 60_000), (10, 25_000))
@@ -207,7 +210,7 @@ def usable_share(l):
 
 def needs_civil(l):
     """Steep / heavily NAOS-restricted: needs civil/geotech before an offer. Same slope cutoff as terrain_risk and the page's slope flag wording."""
-    return ((l.get("esl") or {}).get("slopePct") or 0) >= 15 or usable_share(l) < 0.5
+    return slope_pct(l) >= 15 or usable_share(l) < 0.5
 
 
 def slope_pct(l):
@@ -243,8 +246,8 @@ def psf_flag(l):
 
 
 def terrain_risk(l):
-    """Risk points from ESL slope (Scottsdale only; no slope = 0). Keep in sync with terrainRisk() in phx-land-leads.html."""
-    slope = (l.get("esl") or {}).get("slopePct") or 0
+    """Risk points from slope_pct (ESL or stored USGS slope, any jurisdiction; no slope = 0). Keep in sync with terrainRisk() in phx-land-leads.html."""
+    slope = slope_pct(l)
     return 2 if slope >= 15 else 1 if (slope >= 10 or usable_share(l) < 0.5) else 0
 
 
@@ -252,6 +255,16 @@ def verdict_label(high_profit, high_margin, low_margin, risk):
     if high_margin >= A["good"] and risk != "High":
         return "Good"
     return "Maybe" if high_profit >= 0 and (high_margin >= A["maybe"] or low_margin >= A["good"]) else "Pass"
+
+
+def recent_sale(l, today=None):
+    """(price, year, age in years) from the lead's own last sale, or None when saleDate/salePrice are missing or malformed."""
+    try:
+        sold = datetime.strptime(l["saleDate"], "%m/%d/%Y").date()
+        price = float(l["salePrice"])
+    except (KeyError, TypeError, ValueError):
+        return None
+    return (price, sold.year, ((today or date.today()) - sold).days / 365.25) if price > 0 else None
 
 
 def area_land_per_acre(leads):
@@ -292,6 +305,18 @@ def underwrite(l, *, fetch_comps=True, overrides=None, area_per_acre=None):
     if not land:
         return None
     guess = 2 if per_acre else 0
+    # Score benchmark (separate from `land`, which drives the offer/profit math): verified land stays; else the HIGHEST of the vacant parcel's own sale
+    # under 5 years old, assessed x ASSESSED_TO_MARKET, and the area average capped at AREA_REF_MAX_ACRES (a lower benchmark would inflate the score).
+    sale = recent_sale(l)
+    if land_ok:
+        bench, bench_src = land, basis
+    else:
+        # ponytail: the residual prices ONE home, so the area reference covers at most AREA_REF_MAX_ACRES, not all the acres; no cap on assessed/sale figures
+        capped = round(area_pa * min(l["landAcres"], AREA_REF_MAX_ACRES)) if area_pa and l.get("landAcres") else None
+        opts = ([(sale[0], f"last sale {sale[1]}")] if sale and sale[2] < RECENT_SALE_YEARS and l.get("parcelStatus") == "vacant" else []) \
+            + ([(l["assessedValue"] * ASSESSED_TO_MARKET, f"assessed x {ASSESSED_TO_MARKET}")] if l.get("assessedValue") else []) + ([(capped, "area average")] if capped else [])
+        bench, bench_src = max(opts)
+    recent_buyer = bool(sale and sale[2] < RECENT_BUYER_YEARS)
     hill = hillside_site(l)
     n_split, known = split_n(l) if A["splits"] else (1, False)
 
@@ -326,7 +351,7 @@ def underwrite(l, *, fetch_comps=True, overrides=None, area_per_acre=None):
         if (not l.get("currentZoning") or not land_ok) and med_label == "Good":
             med_label = "Maybe"
         med_offer = max(supportable_land(inputs(n, A["hard"][1], median_psf), A["good"]) for n in sorted({1, n_split}))
-        stress = dict(residualLand=round(med_offer), residualRatio=round(med_offer / land, 3), salePsf=median_psf, label=med_label, profit=round(med_high["profit"]), marginPct=round(med_high["margin"]*100, 1), homes=med_high["n"],
+        stress = dict(residualLand=round(med_offer), residualRatio=round(med_offer / bench, 3), salePsf=median_psf, label=med_label, profit=round(med_high["profit"]), marginPct=round(med_high["margin"]*100, 1), homes=med_high["n"],
                       fragile=med_label != label)
         stress_flips = stress["fragile"]
         if stress_flips:   # median-psf stress flips the verdict: one risk notch up; the label is re-run with it (can drop Good to Maybe); the score is unaffected
@@ -341,7 +366,7 @@ def underwrite(l, *, fetch_comps=True, overrides=None, area_per_acre=None):
     return dict(label=label,
                 residualLand=round(offer), residualPerAcre=round(offer / acres) if acres else None,
                 residualPerBuildableAcre=round(offer / (acres * share)) if acres and share else None,
-                residualRatio=round(offer / land, 3), stressFlips=stress_flips, landBenchmark=round(land), landBenchmarkSource=basis, landVerified=land_ok,
+                residualRatio=round(offer / bench, 3), stressFlips=stress_flips, landBenchmark=round(bench), landBenchmarkSource=bench_src, recentBuyer=recent_buyer, landVerified=land_ok,
                 landCompMedian=v.get("mostLikelyValue"), assessedRef=l.get("assessedValue"), areaLandRef=area_ref,
                 hillsideSitePerLot=hill, slopePct=slope_pct(l) or None,
                 usableAcres=round(acres * share, 2) if acres else None,
@@ -353,7 +378,7 @@ def underwrite(l, *, fetch_comps=True, overrides=None, area_per_acre=None):
                 compSource=hc["source"], compSourceUrl=hc["sourceUrl"], compRetrievedAt=hc["retrievedAt"],
                 compFellBack=fallback, compError=hc["error"], compFallbackReason=hc["fallbackReason"],
                 **(dict(landBasis=basis, preliminary=True, landBasisNote="Land price unverified: no reliable land comps; benchmark is the " + (
-                        f"area-average ${per_acre:,.0f}/acre" if per_acre else "assessed value x 1.4 (reference only)"))
+                        f"highest of last sale, assessed x 1.4 and area average (max {AREA_REF_MAX_ACRES} ac): {bench_src}" + (f" (${area_pa:,.0f}/acre)" if bench_src == "area average" else " (reference only)")))
                    if not land_ok else {}), **(dict(areaPerAcre=round(per_acre)) if per_acre else {}))
 
 
@@ -381,13 +406,43 @@ def rescore(l):
     l.setdefault("signalScore", l.get("score") or 0)
     c = comps_score(l.get("verdict"))
     l["compsScore"] = round(c)
-    pen = OWNER_PENALTY if owner_penalized(l) else 0
+    recent = bool((l.get("verdict") or {}).get("recentBuyer"))
+    pen = OWNER_PENALTY if owner_penalized(l) else RECENT_BUYER_PENALTY if recent else 0   # one deduction, never stacked
     l["ownerPenalty"] = -pen
-    l["reasons"] = [r for r in l.get("reasons") or [] if not r.startswith("owner unlikely to sell")]
-    if pen:
+    l["reasons"] = [r for r in l.get("reasons") or [] if not r.startswith(("owner unlikely to sell", "recent buyer"))]
+    if pen == OWNER_PENALTY:
         l["reasons"].append(f"owner unlikely to sell (government/utility/school/church/HOA/builder/institution): {l.get('ownerName')} (-{pen} pts)")
+    elif pen:
+        l["reasons"].append(f"recent buyer: bought {l.get('saleDate')} for ${l.get('salePrice'):,.0f}, likely building (-{pen} pts)")
     l["score"] = max(0, min(100, round(c - pen)))
     l["peakScore"] = max(l["score"], l.get("peakScore") or 0)
+
+
+def stamp_owner_clusters(leads, metres=250):
+    """ownerCluster = {size, rank} on leads sharing ownerName + jurisdiction chained within `metres` of each other (rank 1 = best score); removed otherwise. Scores untouched."""
+    for l in leads:
+        l.pop("ownerCluster", None)
+    groups = {}
+    for l in leads:
+        if l.get("ownerName") and l.get("lat") is not None and l.get("lng") is not None:
+            groups.setdefault((l["ownerName"], l.get("jurisdiction")), []).append(l)
+    near = lambda a, b: math.hypot((a["lat"] - b["lat"]) * 111_320, (a["lng"] - b["lng"]) * 111_320 * math.cos(math.radians(a["lat"]))) <= metres   # equirectangular
+    for g in groups.values():
+        seen = set()
+        for i, start in enumerate(g):   # ponytail: O(n^2) per owner group; fine until one owner holds thousands of parcels
+            if i in seen:
+                continue
+            comp, todo = [], [i]
+            seen.add(i)
+            while todo:
+                a = todo.pop()
+                comp.append(g[a])
+                for j, b in enumerate(g):
+                    if j not in seen and near(g[a], b):
+                        seen.add(j); todo.append(j)
+            if len(comp) > 1:
+                for k, l in enumerate(sorted(comp, key=lambda x: -x["score"]), 1):
+                    l["ownerCluster"] = {"size": len(comp), "rank": k}
 
 
 def recalculate_data(data, *, cached=False):
@@ -400,6 +455,7 @@ def recalculate_data(data, *, cached=False):
         lead["verdict"] = underwrite(lead, fetch_comps=not cached, area_per_acre=areas)
         rescore(lead)
     data["leads"].sort(key=lambda l: -l["score"])
+    stamp_owner_clusters(data["leads"])
     data["lotSplits"] = A["splits"]   # the page refuses stored verdicts whose mode differs from its switch
     data["assumptionsVersion"] = hashlib.sha1(json.dumps(A, sort_keys=True).encode()).hexdigest()[:8]   # changes whenever the cost assumptions do
     data["underwrittenAt"] = datetime.now(timezone.utc).isoformat(timespec="seconds")

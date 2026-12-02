@@ -1,5 +1,6 @@
 """Offline underwriting and GIS failure tests: python3 -m unittest discover -s tests."""
 import json
+from datetime import date
 from pathlib import Path
 import sys
 import unittest
@@ -203,7 +204,7 @@ class OverrideTests(unittest.TestCase):
         parcel = lead()
         parcel["valuation"]["unreliable"] = True
         v = verdict.underwrite(parcel, fetch_comps=False, overrides={})
-        self.assertEqual((v["landBenchmarkSource"], v["landVerified"], v["land"]), ("assessed", False, round(168400 * verdict.ASSESSED_TO_MARKET)))
+        self.assertEqual((v["landBenchmarkSource"], v["landVerified"], v["land"]), ("assessed x 1.4", False, round(168400 * verdict.ASSESSED_TO_MARKET)))
         self.assertNotEqual(v["label"], "Good")
         parcel["assessedValue"] = None
         self.assertIsNone(verdict.underwrite(parcel, fetch_comps=False, overrides={}))   # no benchmark and no area average: no verdict
@@ -282,7 +283,7 @@ class ResidualLandTests(unittest.TestCase):
                  assessedValue=411200, valuation={"mostLikelyValue": 724802, "unreliable": True}, area="east", jurisdiction="SCOTTSDALE",
                  esl=dict(inEsl=True, slopePct=22.76, usableAcres=1.814), houseComps={**lead()["houseComps"], "psf": 726, "medPsf": 609})
         v = verdict.underwrite(l, fetch_comps=False, overrides={}, area_per_acre={"east": 455169, "phx": 455169})
-        self.assertEqual((v["landBenchmark"], v["landBenchmarkSource"], v["landVerified"]), (575680, "assessed", False))
+        self.assertEqual((v["landBenchmark"], v["landBenchmarkSource"], v["landVerified"]), (682754, "area average", False))   # 455,169/ac x 1.5 ac cap beats assessed x 1.4 = 575,680
         self.assertEqual(v["areaLandRef"], 2359141)   # reference only; never priced
         self.assertEqual((v["hillsideSitePerLot"], v["usableAcres"], v["needsCivil"]), (100_000, 1.81, True))
         # residual = finished*(1-sell-target)/(1+fin) - C - hold, /(1+close), with hard $325, site 65k + 100k hillside
@@ -292,8 +293,8 @@ class ResidualLandTests(unittest.TestCase):
         self.assertGreater(v["profit"], 0)                       # not the old -$1.54M on a $2.36M guess
         self.assertEqual(v["medianStress"]["residualLand"], 210851)
         verdict.rescore(l := {"signalScore": 61, "verdict": v})
-        self.assertTrue(v["stressFlips"])                         # median-psf stress flips Pass: risk flag only, base ratio 0.988 sets the score
-        self.assertEqual((l["compsScore"], l["score"]), (69, 69))  # 15 + (0.988-0.5)/0.5*55 = 68.7; owner signals add nothing
+        self.assertTrue(v["stressFlips"])                         # median-psf stress flips Pass: risk flag only, base ratio vs capped area average sets the score
+        self.assertEqual((l["compsScore"], l["score"]), (52, 52))  # ratio vs the capped area average; owner signals add nothing
 
     def test_hillside_cost_from_stored_slope(self):
         self.assertEqual([verdict.hillside_site({"esl": dict(slopePct=s)}) for s in (5, 12, 17, 22, 30)], [0, 25_000, 60_000, 100_000, 150_000])
@@ -485,6 +486,54 @@ class LotSplitSwitchTests(unittest.TestCase):
         self.assertNotEqual(stamps[False][0], stamps[True][0])
         self.assertEqual((stamps[False][1], stamps[True][1]), (False, True))
         self.assertIs(verdict.A["splits"], False)   # default OFF
+
+
+class ScoreBenchmarkTests(unittest.TestCase):
+    def uw(self, area=500_000, **kw):
+        l = {**lead(), "apn": "TESTAPN", "valuation": {}, "landAcres": 1, "parcelStatus": "vacant", "assessedValue": 100000, **kw}
+        return l, verdict.underwrite(l, fetch_comps=False, area_per_acre={"phx": area})
+
+    def test_unverified_benchmark_is_higher_of_assessed_and_area(self):
+        _, v = self.uw()
+        self.assertEqual((v["landBenchmark"], v["landBenchmarkSource"]), (500_000, "area average"))
+        l, v = self.uw(assessedValue=1_000_000)
+        self.assertEqual((v["landBenchmark"], v["landBenchmarkSource"]), (1_400_000, "assessed x 1.4"))
+        self.assertEqual(v["land"], 1_400_000)   # offer/profit math keeps the old land figure
+
+    def test_recent_sale_is_benchmark_and_recent_buyer_penalised(self):
+        yr = date.today().year
+        l, v = self.uw(area=200_000, saleDate=f"01/01/{yr}", salePrice=380_000.0)
+        self.assertEqual((v["landBenchmark"], v["landBenchmarkSource"], v["recentBuyer"]), (380_000, f"last sale {yr}", True))
+        l["verdict"] = v
+        verdict.rescore(l)
+        self.assertEqual(l["ownerPenalty"], -verdict.RECENT_BUYER_PENALTY)
+        self.assertTrue(any(r.startswith("recent buyer") for r in l["reasons"]))
+        old = f"01/01/{yr - 3}"   # 3 years: benchmark yes, buyer penalty no
+        _, v = self.uw(area=200_000, saleDate=old, salePrice=380_000.0)
+        self.assertEqual((v["landBenchmark"], v["recentBuyer"]), (380_000, False))
+        _, v = self.uw(area=200_000, saleDate=f"01/01/{yr}", salePrice=380_000.0)   # sale joins the max: wins only when highest
+        self.assertEqual((v["landBenchmark"], v["landBenchmarkSource"]), (380_000, f"last sale {yr}"))
+        _, v = self.uw(area=100_000, saleDate=f"01/01/{yr}", salePrice=380_000.0, parcelStatus="improved")
+        self.assertEqual(v["landBenchmarkSource"], "assessed x 1.4")
+        _, v = self.uw(landAcres=5)   # 5 acres: area benchmark capped at 1.5 acres
+        self.assertEqual((v["landBenchmark"], v["landBenchmarkSource"]), (750_000, "area average"))
+
+
+class SlopeAndClusterTests(unittest.TestCase):
+    def test_terrain_risk_uses_stored_slope_for_any_jurisdiction(self):
+        with patch.object(verdict, "slope_pct", return_value=16):
+            l = {"apn": "x", "jurisdiction": "FOUNTAIN HILLS"}
+            self.assertEqual(verdict.terrain_risk(l), 2)
+            self.assertTrue(verdict.needs_civil(l))
+        with patch.object(verdict, "slope_pct", return_value=11):
+            self.assertEqual(verdict.terrain_risk({"apn": "x"}), 1)
+
+    def test_owner_cluster_stamps_size_and_rank_without_changing_scores(self):
+        mk = lambda apn, owner, lat, score: dict(apn=apn, ownerName=owner, jurisdiction="PHX", lat=lat, lng=-112.0, score=score)
+        ls = [mk("a", "SMITH", 33.0, 40), mk("b", "SMITH", 33.001, 70), mk("c", "SMITH", 33.1, 10), mk("d", "JONES", 33.0, 5)]
+        verdict.stamp_owner_clusters(ls)
+        self.assertEqual([l.get("ownerCluster") for l in ls], [{"size": 2, "rank": 2}, {"size": 2, "rank": 1}, None, None])
+        self.assertEqual([l["score"] for l in ls], [40, 70, 10, 5])
 
 
 class UsableShareTests(unittest.TestCase):
