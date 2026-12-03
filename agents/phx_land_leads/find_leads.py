@@ -73,8 +73,8 @@ ZONING_BY_JURIS = {
     # No official layers found for these two; third-party ArcGIS Online copies, treat as unverified.
     "CAREFREE": ("https://services6.arcgis.com/clPWQMwZfdWn4MQZ/arcgis/rest/services/TOC_Zoning/FeatureServer/104/query",
                  "Zoning", "Town of Carefree zoning (unofficial third-party copy, last edited 2022)"),
-    "FOUNTAIN HILLS": ("https://services7.arcgis.com/tKxHAVUwBYWFvNcs/arcgis/rest/services/ToFH_2005_LandUse___Zoning/FeatureServer/0/query",
-                       "TEXTSTRING", "Town of Fountain Hills zoning labels (unofficial third-party CAD copy)"),
+    "FOUNTAIN HILLS": ("https://services1.arcgis.com/MdyCMZnX1raZ7TS3/arcgis/rest/services/Fountain_Hills_Zoning/FeatureServer/0/query",
+                       "citycode", "Town of Fountain Hills zoning (community-hosted ArcGIS copy; zone codes link to the town code, verified 2026-12-02)"),
 }
 # (jurisdiction, base zone) -> min lot sf, checked against each code. Other R1-/RU-/DR-/R-/Rural-N
 # zones fall back to N x 1,000 sf and are flagged unverified.
@@ -82,6 +82,11 @@ VERIFIED_MIN_LOT_SF = {
     ("NO CITY/TOWN", "RU-43"): 43560, ("NO CITY/TOWN", "RU-190"): 190000,
     ("CAVE CREEK", "DR-190"): 190000, ("CAVE CREEK", "DR-89"): 89000,
     ("SCOTTSDALE", "R1-190"): 190000,
+    # Fountain Hills: minimums read off the layer's own Label text (e.g. "R1-43: ... 1 acre minimum")
+    ("FOUNTAIN HILLS", "R1-6"): 6000, ("FOUNTAIN HILLS", "R1-6A"): 6000, ("FOUNTAIN HILLS", "R1-8"): 8000,
+    ("FOUNTAIN HILLS", "R1-8A"): 8000, ("FOUNTAIN HILLS", "R1-10"): 10000, ("FOUNTAIN HILLS", "R1-10A"): 10000,
+    ("FOUNTAIN HILLS", "R1-18"): 18000, ("FOUNTAIN HILLS", "R1-35"): 35000, ("FOUNTAIN HILLS", "R1-35H"): 35000,
+    ("FOUNTAIN HILLS", "R1-43"): 43560, ("FOUNTAIN HILLS", "R-190"): 190000,
 }
 ZONE_LOT_RE = re.compile(r"^(?:R1|RU|DR|R|RURAL)-(\d+)$")
 
@@ -732,8 +737,6 @@ def enrich_parcel(p):
         zoning_rec = point_query(url, lat, lng, field)
         current_zoning = ((zoning_rec or {}).get(field) or "").strip() or None
         min_lot, lot_verified = min_lot_sf(juris, current_zoning)
-        if juris == "FOUNTAIN HILLS" and min_lot is None:   # CAD labels mix zones with case/ordinance numbers
-            current_zoning, zoning_rec = None, {"_failed": True}
         gp_rec, rezoning_nearby, surrounding_zones = None, None, []   # Phoenix-only layers
     else:
         zoning_source, min_lot, lot_verified = None, None, False
