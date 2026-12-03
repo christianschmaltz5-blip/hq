@@ -21,6 +21,9 @@ for area, name in (("phx", "Phoenix"), ("east", "East")):   # all Good leads are
     lines.append(f"Top profit, {name} (screened comps; placeholder costs):")
     lines += [f"${l['verdict']['profit']/1e3:,.0f}k {l['address'].split('  ')[0].title()} ({l['verdict']['strategy']}, {l['verdict']['salePsf']}/sf){' PRELIMINARY LAND' if l['verdict'].get('landBasis') == 'area-avg' else ''}{' FLOODPLAIN' if l.get('inFloodplain') else ''}{' LOSES AT MEDIAN' if (l['verdict'].get('medianStress') or {}).get('profit', 0) < 0 else ''}" for l in best]
 
+try: lines.append(open("/tmp/hq-phx-land-audit.txt").read().strip())
+except OSError: pass
+
 good = [l for l in fresh if (l.get("verdict") or {}).get("label") == "Good"]
 if good:
     lines.append(f"{len(good)} GOOD deals at placeholder costs: " + ", ".join(l["address"].split("  ")[0].title() for l in good[:3]))
