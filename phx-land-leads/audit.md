@@ -3,7 +3,7 @@
 
 | Score | Lot | Label | Risk | Flags |
 |---|---|---|---|---|
-| 91 | 14235 E Lone Wolf Trl | Maybe | Medium | zoning unknown |
+| 91 | 14235 E Lone Wolf Trl | Good | Medium | clean |
 | 90 | 28212 N 70Th St | Good | Medium | clean |
 | 90 |  | Maybe | High | High risk |
 | 89 | 28221 N 69Th St | Good | Medium | clean |
