@@ -12,16 +12,16 @@
 // };
 
 window.UNDERWRITING_RUNS = {
-  "updated": "2026-11-23",
+  "updated": "2026-12-07",
   "runs": [
     {
       "name": "2242 E Taylor St",
       "address": "2242 E Taylor St, Phoenix AZ 85006",
       "zip": "85006",
-      "bucket": "qualifying",
+      "bucket": "nearMiss",
       "units": 5,
       "askingPrice": 639000,
-      "inPlaceNOI": 56100,
+      "inPlaceNOI": 40135,
       "currentAvgRent": 1000,
       "currentAvgRentSource": "default",
       "rentPremium": 85,
@@ -34,29 +34,29 @@ window.UNDERWRITING_RUNS = {
       "equityMultiple": 0.24,
       "noiVarianceFlag": true,
       "verdict": "INSUFFICIENT RENT DATA (zip not scanned yet)",
-      "sourceUrl": "https://www.crexi.com/properties/search?term=2242%20E%20Taylor%20St%20Phoenix%20AZ%2085006"
+      "sourceUrl": "https://www.crexi.com/properties/2357577/arizona-2242-e-taylor-st"
     },
     {
-      "name": "Midtown Phoenix 8-unit (Fairmount)",
-      "address": "1017-1031 E Fairmount Ave, Phoenix AZ 85014",
-      "zip": "85014",
-      "bucket": "qualifying",
-      "units": 8,
-      "askingPrice": 1895000,
-      "inPlaceNOI": 123200,
+      "name": "Mountain View",
+      "address": "425 E Brown Rd, Mesa AZ 85203",
+      "zip": "85203",
+      "bucket": "nearMiss",
+      "units": 30,
+      "askingPrice": 6600000,
+      "inPlaceNOI": 365987,
       "currentAvgRent": 1000,
       "currentAvgRentSource": "default",
       "rentPremium": 85,
       "rentPremiumSource": "default",
-      "TAC": 2130280,
-      "stabilizedValue": 1015790,
-      "valueAddProfit": -1114489,
-      "profitMargin": -0.5232,
-      "cashOnCash": -0.0655,
-      "equityMultiple": -1.02,
+      "TAC": 7336399,
+      "stabilizedValue": 3809214,
+      "valueAddProfit": -3527185,
+      "profitMargin": -0.4808,
+      "cashOnCash": -0.0577,
+      "equityMultiple": -0.87,
       "noiVarianceFlag": true,
       "verdict": "INSUFFICIENT RENT DATA (zip not scanned yet)",
-      "sourceUrl": "https://www.crexi.com/properties/search?term=1017%20E%20Fairmount%20Ave%20Phoenix%20AZ%2085014"
+      "sourceUrl": "https://www.crexi.com/properties/2781740/arizona-mountain-view"
     }
   ],
   "history": [
@@ -164,6 +164,12 @@ window.UNDERWRITING_RUNS = {
     },
     {
       "date": "2026-11-23",
+      "dealsRun": 2,
+      "pencilCount": 0,
+      "topDeal": "2242 E Taylor St ($-132,124)"
+    },
+    {
+      "date": "2026-12-07",
       "dealsRun": 2,
       "pencilCount": 0,
       "topDeal": "2242 E Taylor St ($-132,124)"
