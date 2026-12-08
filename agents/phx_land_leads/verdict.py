@@ -383,10 +383,13 @@ def underwrite(l, *, fetch_comps=True, overrides=None, area_per_acre=None):
 
 
 def comps_score(v):
-    """0-100 from the BASE-case residualLand / land benchmark via RATIO_CURVE; the median-psf stress only flags risk. No verdict = neutral 50."""
+    """0-100 via RATIO_CURVE from the average of the BASE and median-psf-stress residualLand / land benchmark ratios (a lead must work at median prices too). No verdict = neutral 50."""
     if not v or not v.get("label") or v.get("residualRatio") is None:
         return 50
     r = v["residualRatio"]
+    stress = (v.get("medianStress") or {}).get("residualRatio")
+    if stress is not None:
+        r = (r + stress) / 2
     for (x0, y0), (x1, y1) in zip(RATIO_CURVE, RATIO_CURVE[1:]):
         if r <= x1:
             return max(0, y0 + (y1 - y0) * (r - x0) / (x1 - x0))

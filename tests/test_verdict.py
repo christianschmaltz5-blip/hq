@@ -118,8 +118,8 @@ class ScoreTests(unittest.TestCase):
         self.assertEqual(verdict.comps_score({"label": "Good", "residualRatio": 1.5}), 90)
         self.assertEqual(verdict.comps_score(None), 50)
         self.assertEqual(verdict.comps_score({}), 50)
-        stress = {"residualRatio": 0.1, "fragile": True}   # median-psf stress never changes the score, only risk
-        self.assertEqual(verdict.comps_score({"label": "Good", "residualRatio": 2.0, "medianStress": stress}), 100)
+        stress = {"residualRatio": 0.0, "fragile": True}   # score uses the average of base and median-psf stress ratios
+        self.assertEqual(verdict.comps_score({"label": "Good", "residualRatio": 2.0, "medianStress": stress}), 70)
         l = {"score": 130, "verdict": {"label": "Good", "residualRatio": 2.0}}
         verdict.rescore(l)
         self.assertEqual((l["score"], l["compsScore"], l["signalScore"], l["peakScore"]), (100, 100, 130, 100))
@@ -294,7 +294,7 @@ class ResidualLandTests(unittest.TestCase):
         self.assertEqual(v["medianStress"]["residualLand"], 210851)
         verdict.rescore(l := {"signalScore": 61, "verdict": v})
         self.assertTrue(v["stressFlips"])                         # median-psf stress flips Pass: risk flag only, base ratio vs capped area average sets the score
-        self.assertEqual((l["compsScore"], l["score"]), (52, 52))  # ratio vs the capped area average; owner signals add nothing
+        self.assertEqual((l["compsScore"], l["score"]), (23, 23))  # avg ratio 0.571 on the curve; owner signals add nothing
 
     def test_hillside_cost_from_stored_slope(self):
         self.assertEqual([verdict.hillside_site({"esl": dict(slopePct=s)}) for s in (5, 12, 17, 22, 30)], [0, 25_000, 60_000, 100_000, 150_000])
