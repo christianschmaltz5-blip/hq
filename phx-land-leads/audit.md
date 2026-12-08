@@ -1,5 +1,5 @@
 # Land-leads nightly audit
-2026-12-07 - 752 leads, top 10 below
+2026-12-08 - 733 leads, top 10 below
 
 | Score | Lot | Label | Risk | Flags |
 |---|---|---|---|---|
@@ -14,4 +14,4 @@
 | 82 | 12269 N Sunset Vista Dr | Good | Medium | clean |
 | 82 | 37932 N 104Th Pl | Good | Medium | clean |
 
-Assessed-to-market factor: using 1.4; recent vacant sales imply 1.33 (n=100) - ok
+Assessed-to-market factor: using 1.4; recent vacant sales imply 1.34 (n=100) - ok
