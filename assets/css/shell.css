@@ -335,3 +335,14 @@ body .tabbar button.on{background:var(--charcoal); color:#fff; border-color:var(
   .card,.kpi-card,.link-card,.sidebar,.topbar,body .tabbar{background:rgba(255,255,255,.93);}
 }
 .page > h2{width:fit-content; max-width:100%; padding:6px 14px; border-radius:14px; background:rgba(255,255,255,.62); border:1px solid rgba(255,255,255,.85); -webkit-backdrop-filter:var(--glass-blur); backdrop-filter:var(--glass-blur);}
+
+/* Phone / touch performance: live backdrop blur over a photo repaints every scroll frame on phone GPUs.
+   Drop it and use the same solid fallback the @supports block above already defines. */
+@media (max-width:900px),(pointer:coarse){
+  *,*::before,*::after{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+  .card,.kpi-card,.link-card,.sidebar,.topbar,body .tabbar,.page .page-title,.page .page-sub,.page > h2{background:rgba(255,255,255,.93)}
+  body{background-attachment:scroll}
+  a,button,input,select,summary,[onclick]{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+  .card,.link-card,.kpi-card,.lead-card{transition:none}
+  .card:hover,.link-card:hover,.kpi-card:hover,.lead-card:hover{transform:none}
+}
