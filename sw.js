@@ -1,0 +1,24 @@
+// HQ service worker: instant repeat loads. Pages = network first (so edits show up); static files, data and CDN libs = cached copy now, refreshed in the background.
+const CACHE = 'hq-v1';
+const CDN = ['cdnjs.cloudflare.com', 'cdn.jsdelivr.net', 'unpkg.com', 'fonts.googleapis.com', 'fonts.gstatic.com'];
+const SHELL = ['phx-land-leads.html', 'index.html', 'assets/css/shell.css', 'assets/js/shell.js', 'phx-land-leads/slim.js', 'manifest.webmanifest'];
+self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => Promise.all(SHELL.map(u => c.add(u).catch(() => {})))).then(() => self.skipWaiting())); });
+self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
+const ok = r => r && (r.ok || r.type === 'opaque');
+self.addEventListener('fetch', e => {
+  const req = e.request, url = new URL(req.url);
+  if (req.method !== 'GET') return;
+  const sameOrigin = url.origin === location.origin;
+  if (!sameOrigin && !CDN.includes(url.hostname)) return;      // map tiles, county GIS, USGS: always live
+  if (sameOrigin && /contacts|\.enc\.json|\.bak|sw\.js$/.test(url.pathname)) return;
+  if (req.mode === 'navigate') {                                // pages: network first, cached copy if offline or slow
+    e.respondWith(Promise.race([fetch(req).then(r => { if (ok(r)) { const c = r.clone(); caches.open(CACHE).then(x => x.put(req, c)); } return r; }),
+      new Promise((_, rej) => setTimeout(rej, 4000))]).catch(() => caches.match(req).then(r => r || fetch(req))));
+    return;
+  }
+  e.respondWith(caches.open(CACHE).then(async cache => {        // everything else: cached now, refreshed behind the scenes
+    const hit = await cache.match(req);
+    const fresh = fetch(req, sameOrigin ? { cache: 'no-cache' } : undefined).then(r => { if (ok(r)) cache.put(req, r.clone()); return r; }).catch(() => hit);
+    return hit || fresh;
+  }));
+});
