@@ -355,7 +355,7 @@ body .tabbar button.on{background:var(--charcoal); color:#fff; border-color:var(
   table.stack tr{background:#fff;border:1px solid rgba(20,30,60,.14);border-radius:10px;margin:0 0 10px;padding:8px 12px}
   table.stack td{display:flex;justify-content:space-between;align-items:baseline;gap:14px;border:0!important;padding:4px 0!important;text-align:right;white-space:normal;min-width:0;word-break:break-word}
   table.stack td .sv{flex:1 1 0;min-width:0;text-align:right;white-space:normal;overflow-wrap:anywhere}
-  table.stack td .sv *{white-space:normal!important;max-width:100%}
+  table.stack td .sv *{white-space:normal!important;max-width:100%;min-width:0!important;width:auto!important}
   table.stack td .sv b{white-space:nowrap!important;overflow-wrap:normal}
   table.stack td:first-child .sv,table.stack td:nth-child(2) .sv{text-align:left}
   table.stack td::before{content:attr(data-label);flex:0 0 38%;text-align:left;font-size:11px;font-weight:600;letter-spacing:.02em;color:#6b7686;text-transform:uppercase}
