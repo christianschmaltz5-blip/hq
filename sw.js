@@ -1,5 +1,5 @@
 // HQ service worker: instant repeat loads. Pages = network first (so edits show up); static files, data and CDN libs = cached copy now, refreshed in the background.
-const CACHE = 'hq-v1';
+const CACHE = 'hq-v2';
 const CDN = ['cdnjs.cloudflare.com', 'cdn.jsdelivr.net', 'unpkg.com', 'fonts.googleapis.com', 'fonts.gstatic.com'];
 const SHELL = ['phx-land-leads.html', 'index.html', 'assets/css/shell.css', 'assets/js/shell.js', 'phx-land-leads/slim.js', 'manifest.webmanifest'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => Promise.all(SHELL.map(u => c.add(u).catch(() => {})))).then(() => self.skipWaiting())); });
