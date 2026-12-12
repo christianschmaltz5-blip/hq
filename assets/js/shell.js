@@ -33,4 +33,5 @@ if ('serviceWorker' in navigator) window.addEventListener('load', function(){ na
   function later(){ clearTimeout(timer); timer = setTimeout(run, 150); }
   document.addEventListener('DOMContentLoaded', function(){ run(); new MutationObserver(later).observe(document.body, {childList:true, subtree:true}); });
   window.addEventListener('resize', later);
+  document.addEventListener('click', later, true);   // a tab switch reveals tables that were hidden when the page rendered
 })();
