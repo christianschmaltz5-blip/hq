@@ -25,7 +25,8 @@ if ('serviceWorker' in navigator) window.addEventListener('load', function(){ na
       if(t.scrollWidth <= box.clientWidth + 2) return;
       var heads = Array.prototype.map.call(t.querySelectorAll('thead th'), function(h){ return h.textContent.trim(); });
       if(!heads.length) return;
-      t.querySelectorAll('tbody tr').forEach(function(tr){ Array.prototype.forEach.call(tr.children, function(td, i){ if(td.tagName === 'TD') td.setAttribute('data-label', heads[i] || ''); }); });
+      t.querySelectorAll('tbody tr').forEach(function(tr){ Array.prototype.forEach.call(tr.children, function(td, i){ if(td.tagName !== 'TD') return; td.setAttribute('data-label', heads[i] || '');
+        if(!td.querySelector(':scope > .sv')){ var sv = document.createElement('span'); sv.className = 'sv'; while(td.firstChild) sv.appendChild(td.firstChild); td.appendChild(sv); } }); });
       t.classList.add('stack');
     });
   }
