@@ -1,5 +1,5 @@
 // HQ service worker: instant repeat loads. Pages, CSS and small scripts = network first (so edits show up); big data files and CDN libs = cached copy now, refreshed in the background.
-const CACHE = 'hq-v3';
+const CACHE = 'hq-v4';
 const CDN = ['cdnjs.cloudflare.com', 'cdn.jsdelivr.net', 'unpkg.com', 'fonts.googleapis.com', 'fonts.gstatic.com'];
 const SHELL = ['phx-land-leads.html', 'index.html', 'assets/css/shell.css', 'assets/js/shell.js', 'phx-land-leads/slim.js', 'manifest.webmanifest'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => Promise.all(SHELL.map(u => c.add(u).catch(() => {})))).then(() => self.skipWaiting())); });
@@ -13,7 +13,7 @@ self.addEventListener('fetch', e => {
   if (sameOrigin && /contacts|\.enc\.json|\.bak|sw\.js$/.test(url.pathname)) return;
   const heavy = !sameOrigin || /\/(data|slim|landscape|houses)\.js$|\/(site|slope)\//.test(url.pathname);   // big data and libraries: cached copy first
   if (req.mode === 'navigate' || !heavy) {                                // pages: network first, cached copy if offline or slow
-    e.respondWith(Promise.race([fetch(req).then(r => { if (ok(r)) { const c = r.clone(); caches.open(CACHE).then(x => x.put(req, c)); } return r; }),
+    e.respondWith(Promise.race([fetch(req, { cache: 'no-cache' }).then(r => { if (ok(r)) { const c = r.clone(); caches.open(CACHE).then(x => x.put(req, c)); } return r; }),
       new Promise((_, rej) => setTimeout(rej, 4000))]).catch(() => caches.match(req).then(r => r || fetch(req))));
     return;
   }
