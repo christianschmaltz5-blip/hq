@@ -346,3 +346,21 @@ body .tabbar button.on{background:var(--charcoal); color:#fff; border-color:var(
   .card,.link-card,.kpi-card,.lead-card{transition:none}
   .card:hover,.link-card:hover,.kpi-card:hover,.lead-card:hover{transform:none}
 }
+
+/* Phone layout: wide tables become one card per row (class "stack" is added by shell.js only to tables that overflow). */
+@media (max-width:640px){
+  table.stack{min-width:0!important;width:100%!important;border:0}
+  table.stack thead{display:none}
+  table.stack tbody,table.stack tr{display:block;width:100%}
+  table.stack tr{background:#fff;border:1px solid rgba(20,30,60,.14);border-radius:10px;margin:0 0 10px;padding:8px 12px}
+  table.stack td{display:flex;justify-content:space-between;align-items:baseline;gap:14px;border:0!important;padding:4px 0!important;text-align:right;white-space:normal;min-width:0;word-break:break-word}
+  table.stack td::before{content:attr(data-label);flex:0 0 42%;text-align:left;font-size:11px;font-weight:600;letter-spacing:.02em;color:#6b7686;text-transform:uppercase}
+  table.stack td:empty{display:none}
+  table.stack td:first-child{display:block;text-align:left;font-weight:700;font-size:12px;color:#6b7686}
+  table.stack td:first-child::before{content:"#";margin-right:2px;flex:none}
+  table.stack td:nth-child(2){display:block;text-align:left;font-weight:600;font-size:14px;padding-bottom:6px!important}
+  table.stack td:nth-child(2)::before{display:none}
+  /* phones: bigger tap targets, and 16px inputs so iOS Safari does not zoom the page when a field is focused */
+  button,.mail-btn,summary{min-height:36px}
+  select,textarea,input:not([type=checkbox]):not([type=radio]):not([type=range]){font-size:16px!important;min-height:38px}
+}
