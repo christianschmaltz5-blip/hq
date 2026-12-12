@@ -1,5 +1,5 @@
 # Land-leads nightly audit
-2026-12-10 - 752 leads, top 10 below
+2026-12-12 - 748 leads, top 10 below
 
 | Score | Lot | Label | Risk | Flags |
 |---|---|---|---|---|
@@ -11,7 +11,7 @@
 | 74 | 15935 N Ringtail Trl | Maybe | High | High risk |
 | 74 | 10274 E Horizon Dr | Good | Medium | clean |
 | 74 | 10713 E Whitethorn Dr | Good | Low | clean |
+| 73 | 27040 N 65Th Pl | Good | Medium | clean |
 | 72 | 37932 N 104Th Pl | Good | Medium | clean |
-| 72 | 10453 E Celestial Dr | Good | Medium | clean |
 
-Assessed-to-market factor: using 1.4; recent vacant sales imply 1.34 (n=100) - ok
+Assessed-to-market factor: using 1.4; recent vacant sales imply 1.36 (n=99) - ok
