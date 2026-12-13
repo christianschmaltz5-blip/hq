@@ -1,5 +1,5 @@
 # Land-leads nightly audit
-2026-12-12 - 748 leads, top 10 below
+2026-12-13 - 747 leads, top 10 below
 
 | Score | Lot | Label | Risk | Flags |
 |---|---|---|---|---|
