@@ -12,7 +12,7 @@
 // };
 
 window.UNDERWRITING_RUNS = {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "runs": [
     {
       "name": "2242 E Taylor St",
@@ -170,6 +170,12 @@ window.UNDERWRITING_RUNS = {
     },
     {
       "date": "2026-12-07",
+      "dealsRun": 2,
+      "pencilCount": 0,
+      "topDeal": "2242 E Taylor St ($-132,124)"
+    },
+    {
+      "date": "2026-12-14",
       "dealsRun": 2,
       "pencilCount": 0,
       "topDeal": "2242 E Taylor St ($-132,124)"
