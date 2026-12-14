@@ -2307,7 +2307,7 @@ async function initParcelMap(lead, idx){
     const num = (n, label, why) => `<div class="pm-row"><div class="pm-num">${n}</div><div><b>${label}</b> ${CF('e', 'estimated')}<div class="pm-why">${why}</div></div></div>`;
     const whyEl = document.getElementById('pmwhy-' + idx); if(whyEl) whyEl.innerHTML = whyHtml(lead, hasZone ? zn : null, estA, estZ);
     const polyNote = ctx ? `${ctx.pts.length} corners, measures ${f2(ctx.areaM2 / SQM_AC)} ac vs ${f2(acres)} ac on record (${((ctx.areaM2 / SQM_AC / acres - 1) * 100).toFixed(1)}%)` : 'no boundary';
-    info.innerHTML = `<div class="pm-facts"><span><b>APN:</b> ${esc(lead.apn)} ${CF('v', 'verified · county')} <a href="https://mcassessor.maricopa.gov/mcs/?q=${encodeURIComponent(lead.apn)}&mod=pd" target="_blank" rel="noopener">check on the Assessor site</a></span><span><b>Acreage:</b> ${f2(acres)} ac ${CF('v', 'verified · county record')}</span><span><b>Boundary:</b> official county polygon, not a bounding box · ${polyNote}</span><span><b>Jurisdiction:</b> ${par.juris ? esc(jur) + ' ' + CF('v', 'verified · county') : 'unavailable ' + CF('u', 'unknown')}</span><span><b>Zoning:</b> ${hasZone ? '<b>' + esc(zn.zone) + '</b> ' + CF('v', 'verified · official map') : 'unavailable ' + CF('u', 'unknown')}</span><span><b>Road:</b> ${ctx && ctx.roadName ? esc(ctx.roadName) + ' ' + CF('e', 'estimated') : (ctx && ctx.frontKnown ? 'unnamed' : 'not found ' + CF('u', 'unknown'))}</span></div>
+    info.innerHTML = `<div class="pm-facts"><span><b>APN:</b> ${esc(lead.apn)} ${CF('v', 'verified · county')} <a href="https://mcassessor.maricopa.gov/mcs/?q=${encodeURIComponent(lead.apn)}&mod=pd" target="_blank" rel="noopener">check on the Assessor site</a> <span class="lead-docs" data-apn="${esc(lead.apn)}"></span></span><span><b>Acreage:</b> ${f2(acres)} ac ${CF('v', 'verified · county record')}</span><span><b>Boundary:</b> official county polygon, not a bounding box · ${polyNote}</span><span><b>Jurisdiction:</b> ${par.juris ? esc(jur) + ' ' + CF('v', 'verified · county') : 'unavailable ' + CF('u', 'unknown')}</span><span><b>Zoning:</b> ${hasZone ? '<b>' + esc(zn.zone) + '</b> ' + CF('v', 'verified · official map') : 'unavailable ' + CF('u', 'unknown')}</span><span><b>Road:</b> ${ctx && ctx.roadName ? esc(ctx.roadName) + ' ' + CF('e', 'estimated') : (ctx && ctx.frontKnown ? 'unnamed' : 'not found ' + CF('u', 'unknown'))}</span></div>
       <div class="pm-assume no-print">Scenario: <select class="filter-input" onchange="setLayoutOpt(${idx},'scenario',this.value)"><option value="removal"${st.scenario === 'removal' ? ' selected' : ''}>Assume buildings removed</option><option value="keep"${st.scenario === 'keep' ? ' selected' : ''}>Keep existing buildings</option></select>
         Layout: <select class="filter-input" onchange="setLayoutOpt(${idx},'style',this.value)"><option value="auto"${st.style === 'auto' ? ' selected' : ''}>Auto</option><option value="strip"${st.style === 'strip' ? ' selected' : ''}>Side by side along the road</option><option value="rear"${st.style === 'rear' ? ' selected' : ''}>Front + rear (flag lot)</option></select>
         <label><input type="checkbox" ${st.exact ? 'checked' : ''} onchange="setLayoutOpt(${idx},'exact',this.checked)"> cut lots at exactly the target size and show leftover land</label>
@@ -3139,6 +3139,18 @@ function slopeProfitHtml(l, m){
   if(!q) return '';
   return ` · <span title="Existing profit plus a hillside estimate: site work + ${m(sa.base)} (low ${m(sa.low)}, high ${m(sa.high)}) from avg ${st.avg.toFixed(1)}% / max ${st.max.toFixed(0)}% / relief ${Math.round(st.reliefFt)} ft. Unit rates are judgment estimates, NOT bids, not web-sourced; hillside-ordinance effects not modeled. Verdict is not changed."><b>Profit with slope costs (est.)</b> <b style="color:${q.profit > 0 ? '#2f6b47' : '#b03a3a'};">${m(q.profit)}</b> (${(q.margin * 100).toFixed(0)}%)${sa.flag ? ' · needs geotech/civil before offer' : ''}</span>`;
 }
+// Recorded documents (phx-land-leads/docs.json, built by agents/phx_land_leads/docs.py): recorded subdivision plat, deed, parcel map. Soil/geotech reports are not on county sites.
+let docsP;
+function fillDocs(){
+  const spans = [...document.querySelectorAll('.lead-docs:empty')]; if(!spans.length) return;
+  docsP = docsP || fetch('phx-land-leads/docs.json').then(r => r.json()).catch(() => ({}));
+  docsP.then(d => spans.forEach(s => {
+    const x = d[s.dataset.apn]; if(!x){ return; }
+    const a = (u, t) => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>` : '';
+    s.innerHTML = '· ' + [a(x.plat, 'recorded plat' + (x.mcr ? ' (MCR ' + esc(x.mcr) + ')' : '')), a(x.deed, 'last deed'), a(x.maps, 'parcel map')].filter(Boolean).join(' · ') + (x.plat ? '' : ' <span title="No recorded subdivision plat on file: unplatted or metes-and-bounds parcel. Order a boundary survey.">(no plat on file)</span>');
+  }));
+}
+new MutationObserver(fillDocs).observe(document.documentElement, { childList: true, subtree: true });
 function luxuryHtml(l, m){
   const lx = (l.verdict || {}).luxury; if(!lx || !lx.length) return '';
   return ` · <span title="Luxury build-cost scenarios for one custom home at this land price. 'needs' is the sale $/sf that clears a 10% margin. Info only: the verdict stays on the $275-325/sf screen."><b>Luxury cost:</b> ${lx.map(s => `$${s.hardPsf}/sf <b style="color:${s.profit > 0 ? '#2f6b47' : '#b03a3a'};">${m(s.profit)}</b> (needs $${s.needPsf.toLocaleString()}/sf)`).join(' · ')}</span>`;
