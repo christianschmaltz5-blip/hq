@@ -800,7 +800,7 @@ test('one-pager combined stress rejects lead 21668446 and missing medians', () =
   const context = vm.createContext({ ONEPAGER_BUILD_PSF: 400, ONEPAGER_MIN_LAND_SHARE: 0.5 });
   vm.runInContext(declaration('onePagerStress'), context);
   const v = { land: 232168, offerHomes: 1, medianStress: { profit: 42448, homes: 1 } };
-  assert.equal(Math.round(context.onePagerStress(v)), -195623);
+  assert.equal(Math.round(context.onePagerStress(v)), -254173)   // 42,448 - 75x3,800x1.20x1.15x1.07 + 0.5x232,168x1.07;
   assert.ok(!(context.onePagerStress({ land: 1, medianStress: {} }) >= 0));
 });
 

@@ -16,7 +16,7 @@ def yrs(s):
     except Exception: return None
 
 def residual(v):  # independent recompute of residual land from the documented formula
-    C = (325 * 3800 * 1.08 + 65000 + (v.get("hillsideSitePerLot") or 0)) * 1.10
+    C = (325 * 3800 * 1.20 + 65000 + (v.get("hillsideSitePerLot") or 0)) * 1.15
     return (v["salePsf"] * 3800 * (1 - .03 - .10) / 1.07 - C - 20000) / 1.01
 
 rows, problems = [], 0

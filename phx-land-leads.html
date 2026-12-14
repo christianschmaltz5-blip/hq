@@ -340,7 +340,7 @@
         <div class="filter-row">
           <label style="font-size:12.5px;color:var(--text-soft);">Build cost ($/sf) <i>placeholder</i><input class="filter-input" id="hcHard" type="number" value="275" style="width:80px;"></label>
           <label style="font-size:12.5px;color:var(--text-soft);">Site work per lot ($) <i>placeholder</i><input class="filter-input" id="hcSite" type="number" value="65000" style="width:100px;"></label>
-          <label style="font-size:12.5px;color:var(--text-soft);">Design/permits/fees (% of build)<input class="filter-input" id="hcSoft" type="number" value="8" style="width:60px;"></label>
+          <label style="font-size:12.5px;color:var(--text-soft);">Design/permits/fees (% of build)<input class="filter-input" id="hcSoft" type="number" value="20" style="width:60px;"></label>
           <label style="font-size:12.5px;color:var(--text-soft);">Loan interest (% of total cost)<input class="filter-input" id="hcFin" type="number" value="7" style="width:60px;"></label>
           <label style="font-size:12.5px;color:var(--text-soft);">Selling costs (% of sale)<input class="filter-input" id="hcSell" type="number" value="3" style="width:60px;"></label>
           <label style="font-size:12.5px;color:var(--text-soft);">Profit target (% of sale)<input class="filter-input" id="hcProfit" type="number" value="10" style="width:60px;"></label>
@@ -665,7 +665,7 @@ document.getElementById('meta-row').innerHTML = `
 // this number.
 // SCREEN: extra costs the quick screen carries (placeholders; mirror A in verdict.py). close = land closing % of land, cont = contingency % of build+soft+site, hold = tax/insurance/utilities $ per home.
 const slopeStore = {}, slopeReq = {};   // apn -> stored record or null (no file), filled by slopeLoad
-const SCREEN = { close: 0.01, cont: 0.10, hold: 20000 };
+const SCREEN = { close: 0.01, cont: 0.15, hold: 20000 };
 const SUBDIVISION_DEFAULTS = {
   costPerLot: 65000, lotSalePrice: 130000, sellingCostPct: 0.07, holdYears: 2,
   softPct: 0.08, contPct: 0.10, ltcPct: 0.65, constrRate: 0.075, landClosePct: 0.01, taxPct: 0.007,   // placeholders, not bids
@@ -3158,18 +3158,18 @@ function profitLine(l){
 }
 // Owner one-pager link: non-preliminary leads where the deal still works at a $400/sf build if the owner credits their land
 // at no less than ONEPAGER_MIN_LAND_SHARE of the estimated land value (the sheet shows no land price; it is agreed later).
-// The verdict's max land offer is at $325/sf, so subtract the extra hard cost: (400 - 325) x 3,800 sf x 1.08 soft x 1.10 contingency per home.
+// The verdict's max land offer is at $325/sf, so subtract the extra hard cost: (400 - 325) x 3,800 sf x 1.20 soft x 1.15 contingency per home.
 // Combined stress: median-comp profit, minus the extra hard cost at ONEPAGER_BUILD_PSF, plus the 50% land credit (all x1.07 financing).
 // Must be finite and >= 0. Same formula is inlined in phx-onepager.html.
 function onePagerStress(v){
   const ms = v && v.medianStress || {};
   if(!Number.isFinite(ms.profit)) return NaN;   // null/missing/Infinity must fail closed, not coerce to 0
-  return ms.profit -(ONEPAGER_BUILD_PSF - 325) * 3800 * 1.08 * 1.1 * (ms.homes || v.offerHomes || 1) * 1.07 + (1 - ONEPAGER_MIN_LAND_SHARE) * v.land * 1.07;
+  return ms.profit -(ONEPAGER_BUILD_PSF - 325) * 3800 * 1.20 * 1.15 * (ms.homes || v.offerHomes || 1) * 1.07 + (1 - ONEPAGER_MIN_LAND_SHARE) * v.land * 1.07;
 }
 function onePagerLink(l){
   const v = l.verdict, c = l.houseComps;
   if(!v || v.preliminary || !(v.land > 0) || !Number.isFinite(v.land) || !(v.supportableOffer > 0) || !Number.isFinite(v.supportableOffer) || l.stale || l.inFloodplain || !c || (c.comps || []).length < 3) return '';
-  const resid = v.supportableOffer - (ONEPAGER_BUILD_PSF - 325) * 3800 * 1.08 * 1.1 * (v.offerHomes || 1);
+  const resid = v.supportableOffer - (ONEPAGER_BUILD_PSF - 325) * 3800 * 1.20 * 1.15 * (v.offerHomes || 1);
   if(!(resid >= ONEPAGER_MIN_LAND_SHARE * v.land)) return '';   // NaN/Infinity-safe, same as phx-onepager.html
   if((l.valuation || {}).unreliable || !(onePagerStress(v) >= 0)) return '';   // fails closed (NaN/missing median fails `>= 0`): missing median or loses at median comp: no owner outreach (same block as phx-onepager.html)
   return `<div style="margin-bottom:4px;"><a href="phx-onepager.html?apn=${encodeURIComponent(l.apn)}" target="_blank" rel="noopener" onclick="event.stopPropagation()" style="font-weight:700;">📄 Owner one-pager</a></div>`;

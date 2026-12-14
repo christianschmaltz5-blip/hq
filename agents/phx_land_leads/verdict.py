@@ -24,7 +24,7 @@ def _parse_num(value):
     except (ValueError, TypeError):
         return 0
 
-A = dict(sf=HOUSE_COMP_POLICY["planSf"], hard=(275, 325), soft=0.08, site=65_000, fin=0.07, sell=0.03, close=0.01, cont=0.10, hold=20_000,
+A = dict(sf=HOUSE_COMP_POLICY["planSf"], hard=(275, 325), soft=0.20, site=65_000, fin=0.07, sell=0.03, close=0.01, cont=0.15, hold=20_000,
          adu=dict(n=0, sf=800, hard=350, site=15_000, value=0),
          split_cost=25_000, haircut=0.8, min_lot=14_375, usable=0.85, good=0.10, maybe=0.05,
          splits=False)   # ONE house per lot by default; --splits opts in to pricing lot splits (also changes assumptionsVersion)

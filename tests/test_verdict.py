@@ -57,7 +57,7 @@ class EconomicsTests(unittest.TestCase):
 
     def test_underwrite_matches_split_fixture_and_signed_offer(self):
         parcel = lead()
-        with patch.object(verdict, "_esri_query") as network, patch.dict(verdict.A, close=0, cont=0, hold=0, site=10_000, splits=True):   # the fixture predates the screen costs
+        with patch.object(verdict, "_esri_query") as network, patch.dict(verdict.A, soft=0.08, close=0, cont=0, hold=0, site=10_000, splits=True):   # the fixture predates the screen costs
             result = verdict.underwrite(parcel, fetch_comps=False)
         network.assert_not_called()
         self.assertEqual(result["strategy"], "4 homes")
@@ -72,9 +72,12 @@ class EconomicsTests(unittest.TestCase):
 
     def test_screen_costs_flip_the_thin_deal(self):
         # Same parcel with closing, 10% contingency, $20k hold and $65k site work: -$34,362 build/land loss plus 45k demo x 1.07.
-        with patch.object(verdict, "_esri_query"):
+        with patch.object(verdict, "_esri_query"), patch.dict(verdict.A, soft=0.08, cont=0.10):   # fixture hand-checked at the old 8% soft / 10% contingency
             result = verdict.underwrite(lead(), fetch_comps=False)
         self.assertEqual((result["strategy"], result["label"], result["profit"]), ("1 custom home", "Pass", -82512))
+
+    def test_default_soft_and_contingency_are_luxury(self):
+        self.assertEqual((verdict.A["soft"], verdict.A["cont"]), (0.20, 0.15))
 
     def test_terrain_risk_points_from_slope(self):
         self.assertEqual([verdict.terrain_risk({"esl": {"slopePct": x}}) for x in (None, 9.9, 10, 14.9, 15, 24.3)], [0, 0, 1, 1, 2, 2])
@@ -287,14 +290,14 @@ class ResidualLandTests(unittest.TestCase):
         self.assertEqual(v["areaLandRef"], 2359141)   # reference only; never priced
         self.assertEqual((v["hillsideSitePerLot"], v["usableAcres"], v["needsCivil"]), (100_000, 1.81, True))
         # residual = finished*(1-sell-target)/(1+fin) - C - hold, /(1+close), with hard $325, site 65k + 100k hillside
-        c = (325 * 3800 * 1.08 + 165_000) * 1.10
+        c = (325 * 3800 * 1.20 + 165_000) * 1.15
         self.assertAlmostEqual(v["residualLand"], (726 * 3800 * (1 - .03 - .10) / 1.07 - c - 20_000) / 1.01, delta=1)
-        self.assertEqual((v["residualLand"], v["supportableOffer"]), (568769, 568769))
+        self.assertEqual((v["residualLand"], v["supportableOffer"]), (325828, 325828))
         self.assertGreater(v["profit"], 0)                       # not the old -$1.54M on a $2.36M guess
-        self.assertEqual(v["medianStress"]["residualLand"], 210851)
+        self.assertEqual(v["medianStress"]["residualLand"], -32090)   # (609*3800*.87/1.07 - 1,894,050 - 20,000)/1.01
         verdict.rescore(l := {"signalScore": 61, "verdict": v})
         self.assertTrue(v["stressFlips"])                         # median-psf stress flips Pass: risk flag only, base ratio vs capped area average sets the score
-        self.assertEqual((l["compsScore"], l["score"]), (23, 23))  # avg ratio 0.571 on the curve; owner signals add nothing
+        self.assertEqual((l["compsScore"], l["score"]), (6, 6))  # avg ratio 0.215 = (325,828/682,754 + -32,090/682,754)/2 on the curve; owner signals add nothing
 
     def test_hillside_cost_from_stored_slope(self):
         self.assertEqual([verdict.hillside_site({"esl": dict(slopePct=s)}) for s in (5, 12, 17, 22, 30)], [0, 25_000, 60_000, 100_000, 150_000])
@@ -466,7 +469,7 @@ class LotSplitSwitchTests(unittest.TestCase):
                 parcel = {**lead(), "landSf": case["lead"]["landSf"], "currentZoning": case["lead"]["currentZoning"]}
                 parcel["houseComps"] = {**parcel["houseComps"], "psf": case["lead"]["psf"]}
                 parcel["valuation"] = {"mostLikelyValue": case["lead"]["land"]}
-                with patch.dict(verdict.A, close=0, cont=0, hold=0, site=10_000, hard=(275, 325), splits=mode == "on"), \
+                with patch.dict(verdict.A, soft=0.08, close=0, cont=0, hold=0, site=10_000, hard=(275, 325), splits=mode == "on"), \
                         patch.dict(verdict.OVERRIDES, clear=True):
                     result = verdict.underwrite(parcel, fetch_comps=False)
                 want = case["expected"][mode]
