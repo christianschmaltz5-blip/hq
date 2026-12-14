@@ -3147,7 +3147,9 @@ function fillDocs(){
   docsP.then(d => spans.forEach(s => {
     const x = d[s.dataset.apn]; if(!x){ return; }
     const a = (u, t) => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>` : '';
-    s.innerHTML = '· ' + [a(x.plat, 'recorded plat' + (x.mcr ? ' (MCR ' + esc(x.mcr) + ')' : '')), a(x.deed, 'last deed'), a(x.maps, 'parcel map')].filter(Boolean).join(' · ') + (x.plat ? '' : ' <span title="No recorded subdivision plat on file: unplatted or metes-and-bounds parcel. Order a boundary survey.">(no plat on file)</span>');
+    const so = x.soil, rocky = so && ((so.bedrockIn != null && so.bedrockIn <= 40) || so.rockPct >= 15);
+    const soilHtml = so ? ` · <span title="USDA mapped soil unit at the lot centroid: a screening summary, not a geotech report. Shallow bedrock or rock outcrop usually means rock excavation / blasting and higher site costs; order a geotechnical report before an offer. Soil map: ${esc(x.soilMap || '')}" style="${rocky ? 'color:#b03a3a;font-weight:600;' : ''}">Soil: ${esc(so.name)}${so.bedrockIn != null ? ' · bedrock as shallow as ' + so.bedrockIn + ' in' : ''}${so.rockPct ? ' · ' + so.rockPct + '% rock outcrop' : ''}${rocky ? ' ⚠ rock excavation likely' : ''} (<a href="${esc(x.soilMap || '#')}" target="_blank" rel="noopener">federal soil map</a>)</span>` : '';
+    s.innerHTML = '· ' + [a(x.plat, 'recorded plat' + (x.mcr ? ' (MCR ' + esc(x.mcr) + ')' : '')), a(x.deed, 'last deed'), a(x.maps, 'parcel map')].filter(Boolean).join(' · ') + (x.plat ? '' : ' <span title="No recorded subdivision plat on file: unplatted or metes-and-bounds parcel. Order a boundary survey.">(no plat on file)</span>') + soilHtml;
   }));
 }
 new MutationObserver(fillDocs).observe(document.documentElement, { childList: true, subtree: true });
