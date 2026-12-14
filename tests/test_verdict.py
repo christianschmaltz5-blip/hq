@@ -76,6 +76,17 @@ class EconomicsTests(unittest.TestCase):
             result = verdict.underwrite(lead(), fetch_comps=False)
         self.assertEqual((result["strategy"], result["label"], result["profit"]), ("1 custom home", "Pass", -82512))
 
+    def test_luxury_scenarios_hand_checked(self):
+        # $600/sf: (600*3800*1.2 + 65000)*1.15 + 20000 = 3,238,500 before land; needPsf clears a 10% margin after 3% selling and 7% financing.
+        with patch.object(verdict, "_esri_query"):
+            l = verdict.underwrite(lead(), fetch_comps=False)
+        s = {x["hardPsf"]: x for x in l["luxury"]}
+        self.assertEqual(list(s), [450, 600, 750])
+        self.assertGreater(s[450]["profit"], s[600]["profit"])
+        self.assertGreater(s[600]["profit"], s[750]["profit"])
+        cost = ((600 * 3800 * 1.2 + 65_000 + l["hillsideSitePerLot"]) * 1.15 + l["land"] * 1.01 + 20_000 + 45_000) * 1.07   # + the fixture parcel's 45k demolition
+        self.assertAlmostEqual(s[600]["needPsf"], cost / (3800 * (1 - .03 - .10)), delta=2)
+
     def test_default_soft_and_contingency_are_luxury(self):
         self.assertEqual((verdict.A["soft"], verdict.A["cont"]), (0.20, 0.15))
 

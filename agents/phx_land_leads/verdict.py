@@ -24,7 +24,7 @@ def _parse_num(value):
     except (ValueError, TypeError):
         return 0
 
-A = dict(sf=HOUSE_COMP_POLICY["planSf"], hard=(275, 325), soft=0.20, site=65_000, fin=0.07, sell=0.03, close=0.01, cont=0.15, hold=20_000,
+A = dict(sf=HOUSE_COMP_POLICY["planSf"], hard=(275, 325), luxury_hard=(450, 600, 750), soft=0.20, site=65_000, fin=0.07, sell=0.03, close=0.01, cont=0.15, hold=20_000,
          adu=dict(n=0, sf=800, hard=350, site=15_000, value=0),
          split_cost=25_000, haircut=0.8, min_lot=14_375, usable=0.85, good=0.10, maybe=0.05,
          splits=False)   # ONE house per lot by default; --splits opts in to pricing lot splits (also changes assumptionsVersion)
@@ -359,6 +359,12 @@ def underwrite(l, *, fetch_comps=True, overrides=None, area_per_acre=None):
             label = verdict_label(best["profit"], best["margin"], cheap["margin"], risk)
             if (not l.get("currentZoning") or not land_ok) and label == "Good":
                 label = "Maybe"
+    # Luxury cost scenarios (info only: label and score stay on the spec screen). One custom home; needPsf = sale $/sf that clears the target margin at this land price.
+    luxury = []
+    for h in A["luxury_hard"]:
+        e = home_econ(inputs(1, h))
+        need = -home_econ(inputs(1, h, 0))["profit"] / (A["sf"] * (1 - A["sell"] - A["good"]))
+        luxury.append(dict(hardPsf=h, profit=round(e["profit"]), marginPct=round(e["margin"] * 100, 1), needPsf=round(need), maxLand=round(supportable_land(inputs(1, h), A["good"]))))
     m = best["margin"]
     offer, offer_n = max(((supportable_land(inputs(n, A["hard"][1]), A["good"]), n)
                          for n in sorted({1, n_split})), key=lambda item: item[0])
@@ -373,7 +379,7 @@ def underwrite(l, *, fetch_comps=True, overrides=None, area_per_acre=None):
                 strategy=f"{best['n']} homes" if best["n"] > 1 else "1 custom home", land=round(land),
                 finished=round(best["finished"]), profit=round(best["profit"]), marginPct=round(m * 100), marginPctAt275=round(cheap["margin"] * 100),
                 profitAt275=round(cheap["profit"]), usableShare=round(usable_share(l), 3), needsCivil=needs_civil(l),
-                landPerBuildableAcre=round(land / (l["landAcres"] * usable_share(l))) if l.get("landAcres") and usable_share(l) < 1 else None, salePsf=hc["psf"], risk=risk, medianStress=stress, capacityConfirmed=False,
+                landPerBuildableAcre=round(land / (l["landAcres"] * usable_share(l))) if l.get("landAcres") and usable_share(l) < 1 else None, salePsf=hc["psf"], risk=risk, medianStress=stress, luxury=luxury, capacityConfirmed=False,
                 supportableOffer=round(offer), offerHomes=offer_n, offerTargetMargin=A["good"], offerHardPsf=A["hard"][1],
                 compSource=hc["source"], compSourceUrl=hc["sourceUrl"], compRetrievedAt=hc["retrievedAt"],
                 compFellBack=fallback, compError=hc["error"], compFallbackReason=hc["fallbackReason"],
