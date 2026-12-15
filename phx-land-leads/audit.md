@@ -1,5 +1,5 @@
 # Land-leads nightly audit
-2026-12-14 - 747 leads, top 10 below
+2026-12-15 - 752 leads, top 10 below
 
 | Score | Lot | Label | Risk | Flags |
 |---|---|---|---|---|
@@ -14,4 +14,4 @@
 | 20 | 27124 N 102Nd St | Pass | Low | clean |
 | 20 | 11223 E Paradise Ln | Maybe | Medium | clean |
 
-Assessed-to-market factor: using 1.4; recent vacant sales imply 1.36 (n=99) - ok
+Assessed-to-market factor: using 1.4; recent vacant sales imply 1.34 (n=98) - ok
