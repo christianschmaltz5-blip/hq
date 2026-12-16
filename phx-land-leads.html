@@ -1340,7 +1340,7 @@ function renderOutreachTracker(){
   const t = document.getElementById('otTable'); if(!t) return;
   const min = Number(document.getElementById('otMinScore').value) || 0, show = document.getElementById('otShow').value;
   const m = { phone: otLoad('phone'), email: otLoad('email'), letter: otLoad('letter') };
-  const all = (D.leads || []).filter(l => !l.stale && !isDiscarded(l.apn) && (l.score || 0) >= min).sort((a, b) => (b.score || 0) - (a.score || 0));
+  const all = (D.leads || []).filter(l => !l.stale && !isDiscarded(l.apn) && (l.score || 0) >= min).sort((a, b) => !!b.verdict - !!a.verdict || (b.score || 0) - (a.score || 0));
   const any = l => m.phone[l.apn] || m.email[l.apn] || m.letter[l.apn];
   const rows = all.filter(l => show === 'all' || (show === 'none' && !any(l)) || (show === 'any' && any(l)) || (show === 'noletter' && !m.letter[l.apn]) || (show === 'nophone' && !m.phone[l.apn]) || (show === 'noemail' && !m.email[l.apn]));
   window._otRows = rows;
@@ -2673,6 +2673,7 @@ function openLeadScenario(apn){
   if(calc) calc.scrollIntoView({behavior:'smooth', block:'start'});
 }
 
+const byRank = (a, b) => !!b.verdict - !!a.verdict || b.score - a.score;   // leads with no verdict (no nearby sales) carry a neutral score: they go after every scored lead
 function applyFilters(){
   const type = document.getElementById('typeFilter').value;
   const landUse = document.getElementById('landUseFilter').value;
@@ -2684,7 +2685,7 @@ function applyFilters(){
   // Shared filters (search/value/flood/hot) apply to both the list and both
   // maps. Type only narrows the LIST -- the two maps always show their own
   // category side by side, that's the whole point of having two of them.
-  let base = (D.leads || []).filter(l => !isDiscarded(l.apn)).sort((a, b) => b.score - a.score);
+  let base = (D.leads || []).filter(l => !isDiscarded(l.apn)).sort(byRank);
   if(q) base = base.filter(l => (l.address||'').toLowerCase().includes(q) || (l.ownerName||'').toLowerCase().includes(q) || String(l.apn||'').toLowerCase().includes(q));
   if(document.getElementById('estateOnly').checked) base = base.filter(l => l.ownership?.isEstateOwner);
   if(hideFlood) base = base.filter(l => !l.inFloodplain);

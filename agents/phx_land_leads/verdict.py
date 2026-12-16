@@ -463,7 +463,7 @@ def recalculate_data(data, *, cached=False):
     for lead in data["leads"]:
         lead["verdict"] = underwrite(lead, fetch_comps=not cached, area_per_acre=areas)
         rescore(lead)
-    data["leads"].sort(key=lambda l: -l["score"])
+    data["leads"].sort(key=lambda l: (not l.get("verdict"), -l["score"]))   # no-verdict leads (neutral score) after every scored lead
     stamp_owner_clusters(data["leads"])
     data["lotSplits"] = A["splits"]   # the page refuses stored verdicts whose mode differs from its switch
     data["assumptionsVersion"] = hashlib.sha1(json.dumps(A, sort_keys=True).encode()).hexdigest()[:8]   # changes whenever the cost assumptions do
