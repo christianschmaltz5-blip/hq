@@ -302,6 +302,7 @@
         <div id="leads-list"><div class="pv-note">Loading leads…</div><div class="sk" style="height:46px;margin-bottom:8px"></div><div class="sk" style="height:46px;margin-bottom:8px"></div><div class="sk" style="height:46px;margin-bottom:8px"></div></div>
       </div>
 
+      <div style="margin:0 0 8px;font-size:12.5px;"><label>Score band on maps: <select id="mapBand" onchange="drawMaps(false)"><option value="">All scores</option><option value="90">90-100</option><option value="80">80-90</option><option value="70">70-80</option><option value="60">60-70</option><option value="50">50-60</option><option value="40">40-50</option><option value="30">30-40</option><option value="20">20-30</option><option value="10">10-20</option><option value="0">0-10</option></select></label></div>
       <div class="map-pair" id="maps">
         <div class="card">
           <div class="card-head"><h2>Vacant Land Map</h2>
@@ -367,6 +368,14 @@
         </div>
         <div class="card-sub" id="tp-summary" style="margin:6px 0;"></div>
         <div style="overflow-x:auto;"><table class="comps-table" id="tp-table"></table></div>
+      </div>
+
+      <div class="card" id="closest-card" style="border:2px solid #8f6418; background:#fffdf5;">
+        <div class="card-head">
+          <h2>🎯 Closest to working</h2>
+          <span class="card-sub">Leads the screen marks <b>Pass</b>, ranked by how near they are to penciling. <b>Land must cost</b> = the most the numbers support, as a share of the market land price (100% = works at asking). A lead at 62% would work if you could buy it for about 38% less. Uses the screen defaults (20% soft, 15% contingency), not the calculator. Not an appraisal.</span>
+        </div>
+        <div style="overflow-x:auto;"><table class="comps-table" id="closest-table"></table></div>
       </div>
 
       <div class="card" id="max-offer" style="border:2px solid #3f7a57; background:#f6fbf8;">
@@ -926,14 +935,14 @@ function persistCalc(idx){
   const summary = calcSummary(st); st.calcV = 2;
   try{ const d = loadCalcs(); d[l.apn] = { st, summary, at: new Date().toLocaleDateString() }; localStorage.setItem('leadCalcs', JSON.stringify(d)); }catch(e){}
   const b = document.getElementById('calcbadge-' + idx); if(b){ b.style.display = ''; b.textContent = '💾 ' + summary; }
-  renderRuns(); drawMaps(true); renderTopProfit();
+  renderRuns(); drawMaps(true); renderTopProfit(); renderClosest();
 }
 function resetCalc(idx){
   const l = currentLeads[idx]; if(!l) return;
   try{ const d = loadCalcs(); delete d[l.apn]; localStorage.setItem('leadCalcs', JSON.stringify(d)); }catch(e){}
   delete calcStates[idx]; initCalc(idx, l);
   const b = document.getElementById('calcbadge-' + idx); if(b) b.style.display = 'none';
-  renderRuns(); drawMaps(true); renderTopProfit();
+  renderRuns(); drawMaps(true); renderTopProfit(); renderClosest();
 }
 
 function calcStateFor(lead){
@@ -3234,6 +3243,13 @@ function renderTopProfit(){
       <td><b style="color:${r.p.profit > 0 ? '#2f6b47' : '#b03a3a'};">${m(r.p.profit)}</b>${r.mid ? `<div style="font-size:10.5px;color:var(--text-faint);">at median $${r.mp}/sf: ${m(r.mid.profit)}</div>` : ''}</td><td>${(r.p.margin * 100).toFixed(0)}%</td><td>${r.p.risk}</td><td style="color:${r.hi.profit > 0 ? '#2f6b47' : '#b03a3a'};">${m(r.hi.profit)}</td><td style="color:${r.lo.profit > 0 ? '#2f6b47' : '#b03a3a'};">${m(r.lo.profit)}</td><td>${salesCell(r.l)}</td><td>${r.sig.join(', ') || '—'}</td><td><b>${m(r.p.adj)}</b></td></tr>`).join('')}</tbody>`;
 }
 
+function renderClosest(){
+  const rows = (D.leads || []).filter(l => !l.stale && l.parcelStatus === 'vacant' && l.verdict && l.verdict.label === 'Pass' && l.verdict.residualRatio != null && !isDiscarded(l.apn) && !isContacted(l.apn))
+    .sort((a, b) => b.verdict.residualRatio - a.verdict.residualRatio).slice(0, 25);
+  document.getElementById('closest-table').innerHTML = '<thead><tr><th>#</th><th>Address</th><th>Land must cost</th><th>Market land price</th><th>Most the numbers support</th><th>Profit at market land</th><th>Margin</th></tr></thead><tbody>'
+    + rows.map((l, i) => { const v = l.verdict; return `<tr><td>${i + 1}</td><td>${esc(l.address.split('  ')[0])}${v.landVerified ? '' : ' <span class="reason-chip">preliminary land</span>'}${l.inFloodplain ? ' <span class="reason-chip">⚠ mapped floodplain</span>' : ''}</td><td><b>${Math.round(v.residualRatio * 100)}%</b> of market</td><td>${money(v.land)}</td><td>${money(v.residualLand)}</td><td style="color:#b03a3a;">${money(v.profit)}</td><td>${v.marginPct}%</td></tr>`; }).join('') + '</tbody>';
+}
+
 // ── Intake, value engineering, builder quotes ────────────────────────────
 function zoneRead(l){
   const z = (l.currentZoning || '').toUpperCase();
@@ -3462,7 +3478,7 @@ renderMaxOffer();
   ['moSplitCost','moSplitHaircut','moMinLot'].forEach(id => el(id).addEventListener('input', () => { calc(); renderTopProfit(); renderBids(); if(typeof refreshProfitLines === 'function') refreshProfitLines(); }));
   calc();
 })();
-renderTopProfit();
+renderTopProfit(); renderClosest();
 requestAnimationFrame(() => setTimeout(() => (window.requestIdleCallback || (f => setTimeout(f, 800)))(() => reelHero(), { timeout: 4000 }), 0));   // 3D hero card mounts after first paint, not in the load task
 renderBids();
 renderRuns();
@@ -3609,7 +3625,9 @@ function drawMaps(keepView, tries = 0){  // keepView: recolor only, don't jump t
   if(!mapData) return;
   mapKeepView = !!keepView;
   if(tries < 5 && ['vacantMap', 'teardownMap'].some(id => document.getElementById(id).offsetParent && !document.getElementById(id).offsetHeight)) setTimeout(() => drawMaps(keepView, tries + 1), 150);   // visible but not laid out yet
-  [[vacantMapInst, 'vacantMap', mapData.vacant], [teardownMapInst, 'teardownMap', mapData.teardown]].forEach(([m, id, l]) => {
+  const band = document.getElementById('mapBand').value, lo = band === '' ? null : +band, inBand = l => lo === null || (l.score >= lo && (l.score < lo + 10 || lo === 90));
+  [[vacantMapInst, 'vacantMap', mapData.vacant], [teardownMapInst, 'teardownMap', mapData.teardown]].forEach(([m, id, all]) => {
+    const l = all.filter(inBand);
     try{ if(m && document.getElementById(id).offsetHeight) renderMapInstance(m, l); }catch(e){ console.error('map draw failed', e); }  // a map failure must not stop the rest of the page
   });
 }
