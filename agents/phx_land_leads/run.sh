@@ -38,9 +38,10 @@ python3 agents/phx_land_leads/track.py || echo "track.py failed, continuing"
 python3 agents/phx_land_leads/make_slim.py || echo "make_slim.py failed, continuing (page just skips the early list preview)"   # slim.js = list-preview index for fast first paint
 python3 agents/phx_land_leads/docs.py || echo "docs.py failed, continuing (page just omits the plat/deed links)"   # recorded plat/deed links per lead -> docs.json
 python3 agents/phx_land_leads/audit.py | tee /tmp/hq-phx-land-audit.txt || true   # nightly top-10 self-check -> phx-land-leads/audit.md
+python3 agents/phx_land_leads/strip_owners.py && node agents/phx_land_leads/encrypt_owners.mjs || { echo "owner strip FAILED, not publishing"; notify "Owner-info strip FAILED, nothing pushed. See $LOG"; exit 1; }   # owner names/addresses never go into the public repo
 git add phx-land-leads/slope phx-land-leads/site 2>/dev/null   # new per-lead files (untracked dirs); never fail the job
-if ! git diff --quiet -- phx-land-leads/audit.md phx-land-leads/data.js phx-land-leads/slim.js phx-land-leads/history.jsonl phx-land-leads/docs.json || ! git diff --cached --quiet -- phx-land-leads/slope phx-land-leads/site || [ -n "$(git ls-files -o --exclude-standard phx-land-leads/history.jsonl)" ]; then
-  git add phx-land-leads/audit.md phx-land-leads/data.js phx-land-leads/slim.js phx-land-leads/history.jsonl phx-land-leads/docs.json agents/phx_land_leads/esl_cache.json
+if ! git diff --quiet -- phx-land-leads/audit.md phx-land-leads/data.js phx-land-leads/slim.js phx-land-leads/history.jsonl phx-land-leads/docs.json phx-land-leads/owners.enc.json || ! git diff --cached --quiet -- phx-land-leads/slope phx-land-leads/site || [ -n "$(git ls-files -o --exclude-standard phx-land-leads/history.jsonl)" ]; then
+  git add phx-land-leads/audit.md phx-land-leads/data.js phx-land-leads/slim.js phx-land-leads/history.jsonl phx-land-leads/docs.json phx-land-leads/owners.enc.json agents/phx_land_leads/esl_cache.json
   git commit -m "phx-land-leads: daily pull $(date +%Y-%m-%d)"
   git push || notify "Pull OK but git push FAILED — dashboard not updated"
 fi

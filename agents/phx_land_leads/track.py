@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Daily outcome tracker: snapshot every shown lead, flag ones whose owner/sale date changed
 since the last snapshot ("someone got there first"). Backtest source: phx-land-leads/history.jsonl."""
+import hashlib
 import json, re
 from datetime import date
 from pathlib import Path
@@ -18,9 +19,9 @@ def track():
     # Carried-over (stale) leads were not observed today: don't snapshot them, so their last real observation date stays.
     live = [l for l in d["leads"] if not l.get("stale") and l["apn"] not in done]
     snap = [{"date": today, "apn": l["apn"], "score": l["score"], "saleDate": l.get("saleDate"),
-             "owner": l.get("ownerName")} for l in live]
+             "owner": hashlib.sha1((l.get("ownerName") or "").encode()).hexdigest()[:10] if l.get("ownerName") else None} for l in live]   # hashed: no names in the public repo
     events = [{"date": today, "event": "changed", "apn": s["apn"], "address": l["address"].split("  ")[0],
-               "scoreWas": prev[s["apn"]]["score"], "ownerWas": prev[s["apn"]]["owner"], "ownerNow": s["owner"]}
+               "scoreWas": prev[s["apn"]]["score"], "ownerChanged": True}
               for s, l in zip(snap, live) if s["apn"] in prev
               and (s["saleDate"], s["owner"]) != (prev[s["apn"]]["saleDate"], prev[s["apn"]]["owner"])
               and prev[s["apn"]].get("saleDate") is not None]  # old snapshots lacked saleDate -> skip

@@ -3539,6 +3539,25 @@ async function syncContacts(){
   }catch(e){}
 }
 syncContacts();
+// Owner names and mailing addresses are not in the public data.js: owners.enc.json is decrypted here with the same passphrase as the contacts, then merged into the leads.
+async function syncOwners(){
+  try{
+    const r = await fetch('phx-land-leads/owners.enc.json', { cache: 'no-cache' }); if(!r.ok) return;
+    const j = await r.json();
+    for(let tries = 0; tries < 3; tries++){
+      const pass = localStorage.getItem('contactsPass') || prompt('Passphrase to unlock owner names and addresses (Cancel to skip):');
+      if(!pass) return;
+      try{
+        const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: unb64(j.iv) }, await encKey(pass, unb64(j.salt)), unb64(j.ct)), owners = JSON.parse(new TextDecoder().decode(pt));
+        localStorage.setItem('contactsPass', pass);
+        D.leads.forEach(l => { const o = owners[l.apn]; if(o) Object.assign(l, o); });
+        D.leads = D.leads.filter(l => !/\b(PHOENIX CITY OF|CITY OF PHOENIX)\b/i.test(l.ownerName || ''));   // same city-owned filter as at load
+        refreshAll(); return;   // refreshAll re-runs applyFilters
+      }catch(e){ localStorage.removeItem('contactsPass'); }
+    }
+  }catch(e){}
+}
+syncOwners();
 
 // ── History ──────────────────────────────────────────────────────────────
 document.getElementById('hist-list').innerHTML = (D.history||[]).length

@@ -405,6 +405,8 @@ def comps_score(v):
 def owner_penalized(l):
     """True when ownerName looks like an owner unlikely to sell: government/utility/school/church/HOA/institution or a big builder."""
     from find_leads import BUILDER_OWNER_KEYWORDS   # lazy: find_leads imports this module
+    if l.get("ownerUnlikely"):   # owner names are stripped from the public data.js; this flag keeps the penalty
+        return True
     name = (l.get("ownerName") or "").upper()
     return bool(UNLIKELY_SELLER.search(name) or any(k in name for k in BUILDER_OWNER_KEYWORDS))
 

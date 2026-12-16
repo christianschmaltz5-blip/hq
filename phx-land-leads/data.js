@@ -594,8 +594,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17626034",
       "address": "14517 E SHADOW CANYON DR   FOUNTAIN HILLS  85268",
-      "ownerName": "HAWAII FAMILY TRUST",
-      "ownerMailAddress": "PO BOX 5156 SCOTTSDALE AZ USA 85261",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -952,8 +950,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17626038",
       "address": "14415 E SHADOW CANYON DR   FOUNTAIN HILLS  85268",
-      "ownerName": "CT BECRAFT TRUST",
-      "ownerMailAddress": "15205 E FAIRY DUSTER CT FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -1309,8 +1305,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17626018",
       "address": "14626 N DEER TRAIL CT   FOUNTAIN HILLS  85268",
-      "ownerName": "COVENEY FAMILY REVOCABLE TRUST",
-      "ownerMailAddress": "14647 E SHADOW CANYON DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -1667,8 +1661,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911145",
       "address": "",
-      "ownerName": "OUTLAW 67 LLC",
-      "ownerMailAddress": "8924 E PINNACLE PEAK RD STE G5 NO 657 SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -2029,8 +2021,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626100",
       "address": "8550 E DOG LEG DR   CAREFREE  85377",
-      "ownerName": "PARKER DANA MARTINEZ/MILHAUPT MICHAEL T",
-      "ownerMailAddress": "PO BOX 828 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -2364,8 +2354,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17626050",
       "address": "14531 E GECKO CT   FOUNTAIN HILLS  85268",
-      "ownerName": "PHILLIP J PITTS AND ELIZABETH J PITTS REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "14610 E SHADOW CANYON DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -2721,8 +2709,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626112",
       "address": "8708 E NO MORE RD   CAREFREE  85377",
-      "ownerName": "8606 DOUBLE EAGLE LLC",
-      "ownerMailAddress": "1605 MOOSE TRL FAIRBANKS AK USA 99709",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -3058,8 +3044,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626109A",
       "address": "8540 E DOUBLE EAGLE DR   CAREFREE  85377",
-      "ownerName": "KLEIN BRETT JARED/MORGAN ELIZABETH",
-      "ownerMailAddress": "6210 E BLANCHE DR SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -3394,8 +3378,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21619009Q",
       "address": "",
-      "ownerName": "1000 KAIMUKI LLC",
-      "ownerMailAddress": "1808 KANAKANUI ST 200 HONOLULU HI USA 96819",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -3730,8 +3712,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626199B",
       "address": "",
-      "ownerName": "SMITH GREGORY WARREN",
-      "ownerMailAddress": "PO BOX 5504 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -4073,8 +4053,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719980",
       "address": "14207 E WHITE WING CT   FOUNTAIN HILLS  85268",
-      "ownerName": "SIDHU DEEPINDER P",
-      "ownerMailAddress": "3724 CHATHAM RD ELLICOTT CITY MD USA 21042",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -4430,8 +4408,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626140",
       "address": "8622  CAREFREE DR   CAREFREE  85377",
-      "ownerName": "FELIX SHASKAN AND JANET W SHASKAN TRUST",
-      "ownerMailAddress": "PO BOX 5513 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -4771,8 +4747,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719978",
       "address": "14130 E WHITE WING CT   FOUNTAIN HILLS  85268",
-      "ownerName": "SLATON FAMILY TRUST",
-      "ownerMailAddress": "40225 N HICKOK TRL PHOENIX AZ USA 85086",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -5129,8 +5103,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719964",
       "address": "14217 E LA PALOMA PL   FOUNTAIN HILLS  85268",
-      "ownerName": "PENNER GREG/JEANNETT",
-      "ownerMailAddress": "520 DAIRY LN LYNDEN WA USA 98264",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -5486,8 +5458,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719951",
       "address": "16812 N MOUNTAIN PKWY   FOUNTAIN HILLS  85268",
-      "ownerName": "PROSINSKI REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "16746 N MOUNTAIN PKWY FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -5843,8 +5813,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626120",
       "address": "8735 E NO MORE RD   CAREFREE  85377",
-      "ownerName": "J&K NILSSON REVOCABLE TRUST",
-      "ownerMailAddress": "12550 S JACK TONE RD MANTECA CA USA 95336",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -6168,8 +6136,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719976",
       "address": "14154 E WHITE WING CT   FOUNTAIN HILLS  85268",
-      "ownerName": "BELLI DAVID SCOT/PAMELA J",
-      "ownerMailAddress": "14154 E WHITE WING CT FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -6524,8 +6490,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17626031",
       "address": "14520 E WAXWING CT   FOUNTAIN HILLS  85268",
-      "ownerName": "RIO BLUE LLC",
-      "ownerMailAddress": "9329 HIGHWAY 52 CHATSWORTH GA USA 30705",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -6884,8 +6848,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731955",
       "address": "15665 N WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -7245,8 +7207,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21633487",
       "address": "3052  IRONWOOD RD   CAREFREE  85377",
-      "ownerName": "DAILEY MARLIN B JR/BARBARA L",
-      "ownerMailAddress": "PO BOX 2825 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -7578,8 +7538,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719917",
       "address": "14232 E COYOTE WAY   FOUNTAIN HILLS  85268",
-      "ownerName": "MARCHAL GERALD P",
-      "ownerMailAddress": "16216 N CERRO ALTO DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -7934,8 +7892,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626135",
       "address": "8434  CAREFREE DR   CAREFREE  85377",
-      "ownerName": "HOFFMAN RONALD W/ANNA R TR",
-      "ownerMailAddress": "PO BOX 5473 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -8282,8 +8238,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776096",
       "address": "14222 E GREY OWL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "KESSARIS ANTHONY/DAWN",
-      "ownerMailAddress": "330 CONKLINTOWN RD RINGWOOD NJ USA 07456",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -8639,8 +8593,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731930",
       "address": "15622 N WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -9000,8 +8952,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719961",
       "address": "14133 E LA PALOMA PL   FOUNTAIN HILLS  85268",
-      "ownerName": "MOULDER FAMILY TRUST",
-      "ownerMailAddress": "10531 E BAHIA DR SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -9358,8 +9308,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719916",
       "address": "14310 E DESERT TORTOISE TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "STAVER MICHAEL/LAURA MULLER",
-      "ownerMailAddress": "14793 E SUMMIT DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -9714,8 +9662,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17626006",
       "address": "14815 E SHADOW CANYON DR   FOUNTAIN HILLS  85268",
-      "ownerName": "HARRIS JAMIE MICHELLE/JERROD MICHAEL",
-      "ownerMailAddress": "10826 N SKYLINE DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -10072,8 +10018,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17626005",
       "address": "14821 E SHADOW CANYON DR   FOUNTAIN HILLS  85268",
-      "ownerName": "KIFORISHIN REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "7018 61ST ST W UNIVERSITY PLACE WA USA 98467",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -10432,8 +10376,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731953",
       "address": "15641 N WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -10794,8 +10736,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626141",
       "address": "8644  CAREFREE DR   CAREFREE  85377",
-      "ownerName": "FELIX SHASKAN AND JANET W SHASKAN TRUST",
-      "ownerMailAddress": "PO BOX 5513 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -11123,8 +11063,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21633463L",
       "address": "1038  BOULDER DR   CAREFREE  85377",
-      "ownerName": "RUTHERFORD ESTATE TRUST",
-      "ownerMailAddress": "7500 E BOULDERS PKWY UNIT 74 SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -11463,8 +11401,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719954",
       "address": "16722 N MOUNTAIN PKWY   FOUNTAIN HILLS  85268",
-      "ownerName": "RCF TRUST",
-      "ownerMailAddress": "15645 E GREYSTONE DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -11820,8 +11756,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731936",
       "address": "14317 E WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -12181,8 +12115,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731925",
       "address": "15731 N WHITETAIL CT   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -12542,8 +12474,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776053",
       "address": "14036 E BIGHORN PKWY   FOUNTAIN HILLS  85268",
-      "ownerName": "HOWARD HEATHER MICHELLE",
-      "ownerMailAddress": "71 MONTGOMERY FERRY DR NE ATLANTA GA USA 30309",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -12899,8 +12829,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17626008",
       "address": "14523 N QUARTZ CT   FOUNTAIN HILLS  85268",
-      "ownerName": "UCHIDA MAJID",
-      "ownerMailAddress": "16416 N 59TH ST SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -13259,8 +13187,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719918",
       "address": "14235 E COYOTE CT   FOUNTAIN HILLS  85268",
-      "ownerName": "QUANTUM RESOURCE GROUP LP",
-      "ownerMailAddress": "1006 W ADAMS PHOENIX AZ USA 85007",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -13618,8 +13544,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17626025",
       "address": "14737 N MARIPOSA CT   FOUNTAIN HILLS  85268",
-      "ownerName": "VANTAGE RETIREMENT PLANS LLC",
-      "ownerMailAddress": "14523 E WAX WING CT FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -13976,8 +13900,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21721669",
       "address": "16004 N RINGTAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "WTR HOLDINGS LLC",
-      "ownerMailAddress": "5215 E THUNDER HAWK RD CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -14338,8 +14260,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731956",
       "address": "15735 N WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -14700,8 +14620,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719950",
       "address": "14223 E COYOTE WAY   FOUNTAIN HILLS  85268",
-      "ownerName": "YAPO FAMILY TRUST",
-      "ownerMailAddress": "14491 E CIRCLE L RANCH PL VAIL AZ USA 85641",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -15059,8 +14977,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731923",
       "address": "15754 N WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -15420,8 +15336,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776035",
       "address": "14256 E LONE WOLF TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "THIARA MANDHIR/MANJIT",
-      "ownerMailAddress": "9936 E BAHIA DR SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -15777,8 +15691,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731922",
       "address": "15814 N MOUNTAIN PKWY   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -16138,8 +16050,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731932",
       "address": "14225 E WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -16499,8 +16409,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731948",
       "address": "14412 E WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -16860,8 +16768,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731957",
       "address": "15747 N WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -17222,8 +17128,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719940",
       "address": "13923 E BIGHORN PKWY   FOUNTAIN HILLS  85268",
-      "ownerName": "CLANCY JEFFERY C",
-      "ownerMailAddress": "9342 E SANDS DR SCOTTSDALE AZ USA 852555066",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -17579,8 +17483,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731926",
       "address": "15724 N WHITETAIL CT   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -17940,8 +17842,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731937",
       "address": "14329 E WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -18301,8 +18201,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731950",
       "address": "14322 E WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -18662,8 +18560,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776104",
       "address": "14233 E GREY OWL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "SHANHOLT-KERN HOLDINGS LLC",
-      "ownerMailAddress": "11034 E ROLLING ROCK DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -19020,8 +18916,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17610188",
       "address": "16830 E TREVINO DR   FOUNTAIN HILLS  85268",
-      "ownerName": "SONTINENI VINOD/KANKANALA DILIP",
-      "ownerMailAddress": "11415 N BUFFALO DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -19368,8 +19262,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776065",
       "address": "16320 N BORREGO TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "KSM FAMILY TRUST",
-      "ownerMailAddress": "6736 AVIENDA DE LOS FOOTHILLS LAKE HAVASU CITY AZ USA 86406",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -19727,8 +19619,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776029",
       "address": "16124 N DESERT FOX PKWY   FOUNTAIN HILLS  85268",
-      "ownerName": "SHAKESPEARE STEVEN LEIGH/MARIE",
-      "ownerMailAddress": "15125 N SCOTTSDALE RD APT 641 SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -20076,8 +19966,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719941",
       "address": "13929 E BIGHORN PKWY   FOUNTAIN HILLS  85268",
-      "ownerName": "LI HOWARD/LAURIE HIGHT/YASSA SAM Y",
-      "ownerMailAddress": "8160 E BUTHERUS DR STE 3 SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -20433,8 +20321,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17610187",
       "address": "16842 E TREVINO DR   FOUNTAIN HILLS  85268",
-      "ownerName": "SPRINGER JACK/MICHELLE",
-      "ownerMailAddress": "16907 E MONTEREY DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -20781,8 +20667,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776105",
       "address": "14245 E GREY OWL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "BANTER PAUL/RENAE",
-      "ownerMailAddress": "16945 E EL LAGO BLVD UNIT 303 FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -21137,8 +21021,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731954",
       "address": "15653 N WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -21499,8 +21381,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731535",
       "address": "14050 E DIAMONDBACK CT   FOUNTAIN HILLS  85268",
-      "ownerName": "PERRI JOHN/SHANNON",
-      "ownerMailAddress": "13771 N FOUNTAIN HILLS  BLVD STE 114 PO BOX PMB 169 FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -21855,8 +21735,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731949",
       "address": "14334 E WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -22217,8 +22095,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776002",
       "address": "14327 E DESERT TORTOISE TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "BOSMA JAN",
-      "ownerMailAddress": "4295 HOUKOM CT S FARGO ND USA 58104",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -22575,8 +22451,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731938",
       "address": "14341 E WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -22937,8 +22811,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731952",
       "address": "14230 E WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -23299,8 +23171,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731940",
       "address": "14421 E WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -23661,8 +23531,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731935",
       "address": "14305 E WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -24022,8 +23890,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17609396",
       "address": "16328 E TOMBSTONE AVE   FOUNTAIN HILLS  85268",
-      "ownerName": "DARLING FAMILY LIVING TRUST",
-      "ownerMailAddress": "15730 E KIM DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -24357,8 +24223,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776030",
       "address": "14247 E LONE WOLF TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "SHANHOLT-KERN HOLDINGS LLC",
-      "ownerMailAddress": "11034 E ROLLING ROCK DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -24716,8 +24580,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776028",
       "address": "16136 N DESERT FOX PKWY   FOUNTAIN HILLS  85268",
-      "ownerName": "FIFE PORTAL 140 LLC",
-      "ownerMailAddress": "16136 N DESERT FOX PKWY FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -25074,8 +24936,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17626015",
       "address": "14619 N DEER TRAIL CT   FOUNTAIN HILLS  85268",
-      "ownerName": "MITCHELL IDOL R/JILL E",
-      "ownerMailAddress": "21 GRANDVIEW DR MACOMB IL USA 61455",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -25434,8 +25294,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731951",
       "address": "14310 E WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -25796,8 +25654,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776102",
       "address": "14207 E GREY OWL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "DESERT MOUNTAIN VOXEL TRUST",
-      "ownerMailAddress": "3722 S LAS VEGAS BLVD S UNIT 602 LAS VEGAS NV USA 89158",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -26154,8 +26010,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776012",
       "address": "14340 E DESERT TORTOISE TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "GLD EN 31 LLC",
-      "ownerMailAddress": "15436 E PALATIAL CIR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -26513,8 +26367,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719960",
       "address": "14121 E LA PALOMA PL   FOUNTAIN HILLS  85268",
-      "ownerName": "SEDMAK FAMILY TRUST",
-      "ownerMailAddress": "15308 E HIDDEN SPRINGS TRL FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -26871,8 +26723,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776094",
       "address": "14248 E GREY OWL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "KALICH JASON ANDREW",
-      "ownerMailAddress": "13439 N STONE VIEW TRL FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -27228,8 +27078,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731928",
       "address": "15714 N COLA BLANCA WAY   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -27590,8 +27438,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731924",
       "address": "15719 N WHITETAIL CT   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -27952,8 +27798,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719922",
       "address": "14210 E COYOTE WAY   FOUNTAIN HILLS  85268",
-      "ownerName": "BENJAMIN THOMAS GERSTER AND MICHELLE LYNN GERSTER TRUST",
-      "ownerMailAddress": "8663 E TURQUOISE AVE SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -28311,8 +28155,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731947",
       "address": "14424 E WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -28673,8 +28515,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731934",
       "address": "14249 E WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -29034,8 +28874,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776099",
       "address": "14138 E GREY OWL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "EVENSON OLE",
-      "ownerMailAddress": "29800 SE 32ND CIR WASHOUGAL WA USA 98671",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -29391,8 +29229,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17626014",
       "address": "14625 N DEER TRAIL CT   FOUNTAIN HILLS  85268",
-      "ownerName": "ARNOLD KEN E/CHERYL",
-      "ownerMailAddress": "15524 E PALATIAL  DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -29750,8 +29586,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17609041",
       "address": "16737 E GREENBRIER LN   FOUNTAIN HILLS  85268",
-      "ownerName": "BRANT-KEYES REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "16131 E IRONWOOD DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -30075,8 +29909,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776031",
       "address": "14235 E LONE WOLF TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "BECHERER JOHN C/TINA M",
-      "ownerMailAddress": "N62W3542 EDGEWATER DR CEDARBERG WI USA 53012",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -30434,8 +30266,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17626021",
       "address": "14635 E SHADOW CANYON DR   FOUNTAIN HILLS  85268",
-      "ownerName": "JUE TERRY L/LIN KAITY Y",
-      "ownerMailAddress": "14629 E SHADOW CANYON DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -30791,8 +30621,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607064",
       "address": "11011 N APPIAN WAY   FOUNTAIN HILLS  85268",
-      "ownerName": "MEZA MICHAEL/ALEXIS",
-      "ownerMailAddress": "2461 E JENSEN ST MESA AZ USA 85213",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -31125,8 +30953,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21721671",
       "address": "15935 N MOUNTAIN PKWY   FOUNTAIN HILLS  85268",
-      "ownerName": "WTR HOLDINGS LLC",
-      "ownerMailAddress": "5215 E THUNDER HAWK RD CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -31488,8 +31314,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626089",
       "address": "8416 E SERENE ST   CAREFREE  85377",
-      "ownerName": "JSN LIVING TRUST",
-      "ownerMailAddress": "37 TARGHEE TRL VICTOR ID USA 83455",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -31822,8 +31646,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731921",
       "address": "15952 N MOUNTAIN PKWY   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -32183,8 +32005,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719933",
       "address": "13818 E COYOTE WAY   FOUNTAIN HILLS  85268",
-      "ownerName": "HASTINGS 2012 REVOCABLE TRUST",
-      "ownerMailAddress": "17006 E NICKLAUS DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -32541,8 +32361,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731927",
       "address": "15705 N COLA BLANCA WAY   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -32903,8 +32721,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17626017",
       "address": "14620 N DEER TRAIL CT   FOUNTAIN HILLS  85268",
-      "ownerName": "TRITONE HOLDINGS LLC",
-      "ownerMailAddress": "2915 E BASELINE  RD STE 104 GILBERT AZ USA 85234",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -33264,8 +33080,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17626053",
       "address": "14628 E GECKO CT   FOUNTAIN HILLS  85268",
-      "ownerName": "ZUCARELLI FAMILY TRUST/MICHAEL PAUL ZUCARELLI GST EXEMPT TRUST",
-      "ownerMailAddress": "14618 E GECKO CT FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -33622,8 +33436,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611396",
       "address": "9424 N FIRERIDGE TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "FREDERICK PETER J",
-      "ownerMailAddress": "PO BOX 14855 SCOTTSDALE AZ USA 85267",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -33971,8 +33783,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719947",
       "address": "14107 E COYOTE WAY   FOUNTAIN HILLS  85268",
-      "ownerName": "GLD EN 64 LLC",
-      "ownerMailAddress": "3336 PONDEROSA PKWY PINETOP AZ USA 85935",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -34330,8 +34140,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731933",
       "address": "14237 E WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -34692,8 +34500,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17609520",
       "address": "16145 E TOMBSTONE AVE   FOUNTAIN HILLS  85268",
-      "ownerName": "MOORE JEFFREY",
-      "ownerMailAddress": "16135 E TOMBSTONE AVE FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -35025,8 +34831,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776044",
       "address": "16217 N DESERT FOX PKWY   FOUNTAIN HILLS  85268",
-      "ownerName": "WATSON JASON B",
-      "ownerMailAddress": "14238 N TERRITORY TRL FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -35382,8 +35186,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607933",
       "address": "11044 N INDIGO DR   FOUNTAIN HILLS  85268",
-      "ownerName": "SACHDEVA SAMEER/ARORA SHIPHALI",
-      "ownerMailAddress": "11375 E SAHUARO DR 1031 SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -35729,8 +35531,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626160",
       "address": "8509  CAREFREE DR   CAREFREE  85377",
-      "ownerName": "PLATT FAMILY REVOCABLE TRUST",
-      "ownerMailAddress": "10991 E OATMAN DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -36075,8 +35875,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21721666",
       "address": "15935 N RINGTAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "PIETRAFITTA JOSEPH J",
-      "ownerMailAddress": "14552 268TH AVE NW ZIMMERMAN MN USA 55398",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -36434,8 +36232,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719948",
       "address": "14125 E COYOTE WAY   FOUNTAIN HILLS  85268",
-      "ownerName": "LEONARD TRAVIS REVOCABLE TRUST",
-      "ownerMailAddress": "14211 E COYOTE WAY FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -36792,8 +36588,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626132",
       "address": "8517 E DOUBLE EAGLE DR   CAREFREE  85377",
-      "ownerName": "HOFFMAN LIVING TRUST",
-      "ownerMailAddress": "PO BOX 5473 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -37138,8 +36932,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719887",
       "address": "13647 N 143RD WAY   SCOTTSDALE  85259",
-      "ownerName": "SME PROPERTIES LLP",
-      "ownerMailAddress": "1400 E SOUTHERN AVE STE 400 TEMPE AZ USA 85282",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -37466,8 +37258,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607362",
       "address": "16015 E TREVINO DR   FOUNTAIN HILLS  85268",
-      "ownerName": "SALQUM AMIR",
-      "ownerMailAddress": "PO BOX 5415 GLENDALE AZ USA 85312",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -37813,8 +37603,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21623110B",
       "address": "",
-      "ownerName": "MEYER LLOYD W/DONNA L TR",
-      "ownerMailAddress": "PO BOX 3440 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -38175,8 +37963,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719882",
       "address": "14346 E DAVENPORT DR   SCOTTSDALE  85259",
-      "ownerName": "SME PROPERTIES LLP",
-      "ownerMailAddress": "1400 E SOUTHERN AVE STE 400 TEMPE AZ USA 85282",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -38503,8 +38289,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719937",
       "address": "13847 E COYOTE WAY   FOUNTAIN HILLS  85268",
-      "ownerName": "CARLSON NATE/STACEY",
-      "ownerMailAddress": "2034 PEACH DR NE SAUK RAPIDS MN USA 56379",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -38861,8 +38645,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626829",
       "address": "8528  CAREFREE DR   CAREFREE  85377",
-      "ownerName": "MARCIA A BOLEK LIVING TRUST",
-      "ownerMailAddress": "PO BOX 2775 CAVE CREEK AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -39198,8 +38980,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626136",
       "address": "8448  CAREFREE DR   CAREFREE  85377",
-      "ownerName": "HOFFMAN RONALD W/ANNA R TR",
-      "ownerMailAddress": "PO BOX 5473 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -39547,8 +39327,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611099",
       "address": "15821 E QUAIL POINT PL   FOUNTAIN HILLS  85268",
-      "ownerName": "WILLIAM AND PATRICIA NAUMANN FAMILY TRUST",
-      "ownerMailAddress": "15811 E QUAIL POINT PL FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -39896,8 +39674,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17609409",
       "address": "16436 E SAGUARO BLVD   FOUNTAIN HILLS  85268",
-      "ownerName": "BILL M BART JR AND JEAN GEGNER FAMILY TRUST",
-      "ownerMailAddress": "16426 E SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -40244,8 +40020,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21684293",
       "address": "10149 E CAVEDALE DR   SCOTTSDALE  85262",
-      "ownerName": "DIEKEN DARRYN/ELLEN",
-      "ownerMailAddress": "5003 E PICKERING RD SHELTON WA USA 98584",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -40600,8 +40374,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611047",
       "address": "9310 N POWDERHORN DR   FOUNTAIN HILLS  85268",
-      "ownerName": "PRODAN FAMILY LIVING TRUST",
-      "ownerMailAddress": "9311 N HORIZON TRL FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -40948,8 +40720,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21201215",
       "address": "22201 N LOS CABALLOS DR   SCOTTSDALE  85255",
-      "ownerName": "OSF LOS GATO 22201 LLC",
-      "ownerMailAddress": "6144 E HORSESHOE RD PARADISE VALLEY AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -41308,8 +41078,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731542",
       "address": "16121 N DIAMONDBACK TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "ELITE FOOTHILLS PROPERTIES LLC",
-      "ownerMailAddress": "5815 E PLACITA ROCOSA TUCSON AZ USA 85750",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -41666,8 +41434,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626886",
       "address": "8423 E CAREFREE DR   CAREFREE  85377",
-      "ownerName": "PLATT FAMILY REVOCABLE TRUST",
-      "ownerMailAddress": "10991 E OATMAN DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -42016,8 +41782,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21623113",
       "address": "",
-      "ownerName": "KRISTOFER AND MICHELLE RIGSBY LIVING TRUST",
-      "ownerMailAddress": "100 EASY ST 3108 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -42378,8 +42142,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21684311",
       "address": "27122 N 103RD ST   SCOTTSDALE  85262",
-      "ownerName": "KAGLE ROBERT C/MARISSA E",
-      "ownerMailAddress": "999 MOUNTAIN HOME RD WOODSIDE CA USA 94062",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -42735,8 +42497,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17618544",
       "address": "14930 E RHOADS CT   FOUNTAIN HILLS  85268",
-      "ownerName": "JER TRUST",
-      "ownerMailAddress": "14910 E RHOADS CT FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -43092,8 +42852,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17609025",
       "address": "16620 E TREVINO DR   FOUNTAIN HILLS  85268",
-      "ownerName": "TARR LLOYD A/ELAINE H TR",
-      "ownerMailAddress": "16608 TREVINO DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -43449,8 +43207,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17613474",
       "address": "16003 E TREVINO DR   FOUNTAIN HILLS  85268",
-      "ownerName": "VIDALIN DAVID",
-      "ownerMailAddress": "5755 PATRICIA BAY HIGHWAY VICTORIA BC CAN V8Y 1T4",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -43795,8 +43551,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21623109",
       "address": "",
-      "ownerName": "KRISTOFER AND MICHELLE RIGSBY LIVING TRUST",
-      "ownerMailAddress": "100 EASY ST 3108 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -44145,8 +43899,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911371",
       "address": "9119 E RED LAWRENCE DR   SCOTTSDALE  85262",
-      "ownerName": "MULLETT DONALD H/BARBARA H",
-      "ownerMailAddress": "PO BOX 560 HARTLAND WI USA 53029",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -44505,8 +44257,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731536",
       "address": "14032 E DIAMONDBACK CT   FOUNTAIN HILLS  85268",
-      "ownerName": "VOLSKY ALEXANDER",
-      "ownerMailAddress": "9416 MONTELEON CT DALLAS TX USA 75220",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -44862,8 +44612,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607272",
       "address": "16207 E EMERALD DR   FOUNTAIN HILLS  85268",
-      "ownerName": "FONTAINE JOHN",
-      "ownerMailAddress": "16217 E EMERALD DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -45220,8 +44968,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17609242",
       "address": "16245 E POWDERHORN DR   FOUNTAIN HILLS  85268",
-      "ownerName": "SURVIVORS TRUST",
-      "ownerMailAddress": "15216 N 15TH DR PHOENIX AZ USA 85023",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -45578,8 +45324,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607304",
       "address": "16234 E EMERALD DR   FOUNTAIN HILLS  85268",
-      "ownerName": "NADJMI BRUCE J/MANIJEH M TR",
-      "ownerMailAddress": "5 CHRISTOPHER DR LINCOLN RI USA 028654446",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -45937,8 +45681,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17614542",
       "address": "12269 N SUNSET VISTA DR   FOUNTAIN HILLS  85268",
-      "ownerName": "PHOTOREAL LLC",
-      "ownerMailAddress": "15622 E MUSTANG DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -46270,8 +46012,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611141",
       "address": "9811 N RED BLUFF DR   FOUNTAIN HILLS  85268",
-      "ownerName": "9811 RED BLUFF DRIVE LLC",
-      "ownerMailAddress": "475 DEERFIELD DR EAST ST PAUL MB CAN R20 0P7",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -46605,8 +46345,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17609390",
       "address": "16324 E SAGUARO BLVD   FOUNTAIN HILLS  85268",
-      "ownerName": "BROETSKY BRYAN A",
-      "ownerMailAddress": "14415 N SPRINGFIELD WAY FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -46928,8 +46666,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611135",
       "address": "16104 E SHOOTING STAR TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "EVANS LISA MARIE/ROBERT J",
-      "ownerMailAddress": "7315 E ARLINGTON RD SCOTTSDALE AZ USA 85250",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -47272,8 +47008,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611064",
       "address": "15945 E TOMBSTONE TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "TIMM POWER TRUST",
-      "ownerMailAddress": "15935 E TOMBSTONE TRL FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -47620,8 +47354,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611087",
       "address": "9835 N COPPER RIDGE TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "JANEV VALENTINE",
-      "ownerMailAddress": "4668 E PALO BREA LN CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -47956,8 +47688,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626133",
       "address": "8417 E DOGLEG DR   CAREFREE  85377",
-      "ownerName": "FRANKLIN FIRST INVESTMENTS LLC",
-      "ownerMailAddress": "20832 S TITUS ST QUEEN CREEK AZ USA 85142",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -48303,8 +48033,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17614488",
       "address": "12224 N CLOUD CREST TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "HASAN AHMER/SUMBUL",
-      "ownerMailAddress": "12224 E CLOUD CREST TRL FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -48635,8 +48363,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17609241",
       "address": "16231 E POWDERHORN DR   FOUNTAIN HILLS  85268",
-      "ownerName": "MALINOWSKA MONIKA",
-      "ownerMailAddress": "3506 E CABALLERO ST MESA AZ USA 85213",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -48992,8 +48718,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21764018",
       "address": "11223 E PARADISE LN   SCOTTSDALE  85255",
-      "ownerName": "TOOSSI MOSTAFA/SHEIKHOLISLAM MAHBOUBE",
-      "ownerMailAddress": "8126 E QUARTERHORSE TRL SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -49323,8 +49047,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956935",
       "address": "9496 E COVEY TRL   SCOTTSDALE  85262",
-      "ownerName": "STEIN LARRY A/PAMELA L",
-      "ownerMailAddress": "3130 RIVER FALLS DR NORTHBROOK IL USA 60062",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -49667,8 +49389,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17618546",
       "address": "14850 E RHOADS CT   FOUNTAIN HILLS  85268",
-      "ownerName": "RED ROCK HOLDINGS GROUP LLC",
-      "ownerMailAddress": "11035 GARLAND CIR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -50024,8 +49744,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611062",
       "address": "15925 E TOMBSTONE TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "CHEN JOHNSON/WANG GRACE",
-      "ownerMailAddress": "7928 E MERCER WAY MERCER ISLAND WA USA 98040",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -50372,8 +50090,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611130",
       "address": "16118 E STAR GAZE TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "PARDIS LLC",
-      "ownerMailAddress": "5501 N 19TH AVE UNIT 307 PHOENIX AZ USA 85015",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -50730,8 +50446,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611072",
       "address": "16152 E SAGUARO BLVD   FOUNTAIN HILLS  85268",
-      "ownerName": "MICHAEL A CRUS REVOCABLE TRUST",
-      "ownerMailAddress": "12688 S CARRAWAY LN DRAPER UT USA 84020",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -51064,8 +50778,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611131",
       "address": "16128 E STAR GAZE TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "4710 BROWN LLC",
-      "ownerMailAddress": "11035 N GARLAND CIR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -51410,8 +51122,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17609161",
       "address": "16109 E TOMBSTONE AVE   FOUNTAIN HILLS  85268",
-      "ownerName": "DURSTELER FAMILY TRUST",
-      "ownerMailAddress": "945 W ELM ST LITCHFIELD PARK AZ USA 85340",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -51759,8 +51469,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21621056",
       "address": "",
-      "ownerName": "PLATT FAMILY TRUST",
-      "ownerMailAddress": "10991 E OATMAN  DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -52116,8 +51824,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956925",
       "address": "9420 E COVEY TRL   SCOTTSDALE  85262",
-      "ownerName": "TEHRANCHI BABAK/BANIRIAH KATAYOUN",
-      "ownerMailAddress": "9030 N 48TH PL PARADISE VALLEY AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -52461,8 +52167,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21684226",
       "address": "27124 N 102ND ST   SCOTTSDALE  85262",
-      "ownerName": "ROBERT AND JOAN LEVINE IRREVOCABLE TRUST",
-      "ownerMailAddress": "27160 N 102ND ST SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -52817,8 +52521,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607906",
       "address": "16210 E SAWIK CIR   FOUNTAIN HILLS  85268",
-      "ownerName": "SCHMITT SCOTT/MARIA",
-      "ownerMailAddress": "2305 W KEATING AVE MESA AZ USA 85202",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -53176,8 +52878,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611387",
       "address": "15517 E DESERT HAWK TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "PALLA GREG F",
-      "ownerMailAddress": "7916 CORTE NOBLEZA BAKERSFIELD CA USA 93309",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -53524,8 +53224,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21623110A",
       "address": "",
-      "ownerName": "MEYER LLOYD W/DONNA L TR",
-      "ownerMailAddress": "PO BOX 3440 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -53874,8 +53572,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21201022",
       "address": "8641 E VIA DEL SOL DR   SCOTTSDALE  85255",
-      "ownerName": "BURGRAFF JOHN D/JULIE N TR",
-      "ownerMailAddress": "8705 E VIA DEL SOL DR SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -54233,8 +53929,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17615628",
       "address": "14497 E CORRINE DR   SCOTTSDALE  85259",
-      "ownerName": "JIN JIMING/TIAN WENJING",
-      "ownerMailAddress": "1280 E CANYON CREEK DR GILBERT AZ USA 85295",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -54556,8 +54250,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911476",
       "address": "9627 E RISING SUN DR   SCOTTSDALE  85262",
-      "ownerName": "PATEL KAMLESH C/DEEPA K TR",
-      "ownerMailAddress": "2801 E VAN BUREN ST PHOENIX AZ USA 85008",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -54914,8 +54606,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611051",
       "address": "9142 N HUMMINGBIRD TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "NIELSEN FLEMMING B",
-      "ownerMailAddress": "18828 N 262ND LN BUCKEYE AZ USA 85396",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -55260,8 +54950,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611067",
       "address": "16110 E TOMBSTONE AVE   FOUNTAIN HILLS  85268",
-      "ownerName": "GORDIC FAMILY REVOCABLE TRUST",
-      "ownerMailAddress": "781 N EXPLORER DR GILBERT AZ USA 85234",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -55585,8 +55273,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21621006H",
       "address": "",
-      "ownerName": "C&J BLACK FAMILY TRUST",
-      "ownerMailAddress": "PO BOX 1324 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -55922,8 +55608,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21621028",
       "address": "",
-      "ownerName": "G & J HOWE LLC",
-      "ownerMailAddress": "1200 E 4TH AVE LONGMONT CO USA 80504",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -56257,8 +55941,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17609068",
       "address": "16353 E TREVINO DR   FOUNTAIN HILLS  85268",
-      "ownerName": "BENNING JAMES M/LINDA A",
-      "ownerMailAddress": "1857 TILTON DR PITTSBURGH PA USA 15241",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -56592,8 +56274,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17615638",
       "address": "14538 E CORRINE DR   SCOTTSDALE  85259",
-      "ownerName": "HELLER LUKE/MELISSA",
-      "ownerMailAddress": "11185 N 89TH ST SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -56914,8 +56594,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21684295",
       "address": "27269 N 102ND ST   SCOTTSDALE  85262",
-      "ownerName": "JHBERK ENTERPRISES LLLP",
-      "ownerMailAddress": "27902 N 101ST ST SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -57270,8 +56948,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21684119",
       "address": "27411 N 103RD WAY   SCOTTSDALE  85262",
-      "ownerName": "JAYACHANDRAN FAMILY TRUST",
-      "ownerMailAddress": "4212 E MARLETTE AVE PARADISE VALLEY AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -57604,8 +57280,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911833",
       "address": "10498 E SCOPA TRL   SCOTTSDALE  85262",
-      "ownerName": "KNOLL BRADLEY/DIANE",
-      "ownerMailAddress": "10450 E CELESTIAL DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -57963,8 +57637,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21682048",
       "address": "10713 E WHITETHORN DR   SCOTTSDALE  85262",
-      "ownerName": "ROPE 1996 FAMILY TRUST",
-      "ownerMailAddress": "26805 HAWKHURST DR RANCHO PALOS VERDES CA USA 90275",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -58309,8 +57981,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17609159",
       "address": "16043 E TOMBSTONE AVE   FOUNTAIN HILLS  85268",
-      "ownerName": "RED MOUNTAIN TRUST",
-      "ownerMailAddress": "16053 E TOMBSTONE AVE FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -58657,8 +58327,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611389",
       "address": "15526 E DESERT HAWK TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "LI HOWARD C/LAURIE HIGHT/YASSA SAM M",
-      "ownerMailAddress": "8160 E BUTHERUS DR UNIT 3 SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -59004,8 +58672,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21633463K",
       "address": "",
-      "ownerName": "RUTHERFORD ESTATE TRUST",
-      "ownerMailAddress": "7500 E BOULDERS PKWY UNIT 74 SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -59354,8 +59020,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17615148",
       "address": "15040 E SUNBURST DR   FOUNTAIN HILLS  85268",
-      "ownerName": "SHOEMAKER RONALD L/SALLY TR",
-      "ownerMailAddress": "101 S EUDORA ST DENVER CO USA 80246",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -59688,8 +59352,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911816",
       "address": "10364 E RISING SUN DR   SCOTTSDALE  85262",
-      "ownerName": "CIAVARELLA KERNAN FAMILY LIVING TRUST",
-      "ownerMailAddress": "10382 E RISING SUN DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -60045,8 +59707,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17615631",
       "address": "14401 E CORRINE DR   SCOTTSDALE  85259",
-      "ownerName": "LUCENTI ALBERT A II/JUDYTA",
-      "ownerMailAddress": "14399 E CORRINE DR SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -60367,8 +60027,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911650",
       "address": "37733 N 94TH ST   SCOTTSDALE  85262",
-      "ownerName": "MB4 PROPERTIES LLC",
-      "ownerMailAddress": "28018 N 108TH WAY SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -60713,8 +60371,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611280",
       "address": "10109 N MCDOWELL VIEW TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "LOWE JEFF M",
-      "ownerMailAddress": "10024 N CANYON VIEW LN FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -61069,8 +60725,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21621021",
       "address": "",
-      "ownerName": "HERZOG RICHARD R/CHRISTINE H TR",
-      "ownerMailAddress": "25265 LA LOMA DR LOS ALTOS HILLS CA USA 94022",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -61403,8 +61057,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911593",
       "address": "37801 N 93RD ST   SCOTTSDALE  85262",
-      "ownerName": "EPG INVESTMENT AND DEVELOPMENT COMPANY LLC",
-      "ownerMailAddress": "3403 CLUB ESTATES DR CARMEL IN USA 46033",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -61750,8 +61402,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911504",
       "address": "38405 N 94TH WAY   SCOTTSDALE  85262",
-      "ownerName": "94TH WAY LLC",
-      "ownerMailAddress": "24401 N 97TH DR PEORIA AZ USA 85383",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -62096,8 +61746,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611425",
       "address": "9515 N DESERT WASH TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "KALLI VENKATA DINESH REDDY/GADDE SAI SRUTHI",
-      "ownerMailAddress": "12224 E BIRCHWOOD PL CHANDLER AZ USA 85249",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -62453,8 +62101,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611426",
       "address": "9503 N DESERT WASH TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "LI HOWARD C/LAURIE HIGHT/YASSA SAM M",
-      "ownerMailAddress": "8160 E BUTHERUS DR UNIT 3 SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -62810,8 +62456,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611357",
       "address": "9612 N FOOTHILL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "CHOUINARD JASON/MELISSA",
-      "ownerMailAddress": "5001 N 69TH PL PARADISE VALLEY AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -63167,8 +62811,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21607069",
       "address": "",
-      "ownerName": "BRUCE JAMES W/JUDY L",
-      "ownerMailAddress": "7162 E STEVENS RD CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -63527,8 +63169,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21619017",
       "address": "",
-      "ownerName": "SMOUSE FAMILY TRUST",
-      "ownerMailAddress": "4607 E ANDREA DR CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -63860,8 +63500,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21619049",
       "address": "",
-      "ownerName": "VILLA ROBERT G JR & SHARON ANN",
-      "ownerMailAddress": "15650 N 43RD ST PHOENIX AZ USA 85032",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -64206,8 +63844,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17615630",
       "address": "14433 E CORRINE DR   SCOTTSDALE  85259",
-      "ownerName": "STALLONE AZ FAMILY TRUST",
-      "ownerMailAddress": "15023 N 100TH PL SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -64529,8 +64165,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911497",
       "address": "9410 E RISING SUN DR   SCOTTSDALE  85262",
-      "ownerName": "ROYAL APARTMENTS INC",
-      "ownerMailAddress": "3 CHARTER OAK PL HARFORD CT USA 06106",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -64876,8 +64510,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911535",
       "address": "9467 E SUNDANCE TRL   SCOTTSDALE  85262",
-      "ownerName": "CYPRESS CREEK LLC",
-      "ownerMailAddress": "10031 E DYNAMITE BLVD STE 135 SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -65221,8 +64853,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17614543",
       "address": "12387 N CLOUD CREST TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "SCOTT C ROGERS AND BERNADETTE B ROGERS 1998 FAMILY TRUST",
-      "ownerMailAddress": "14811 N KIERLAND BLVD APT. 5069 SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -65580,8 +65210,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956920",
       "address": "9248 E COVEY TRL   SCOTTSDALE  85262",
-      "ownerName": "JD HOME BUILDERS LLC",
-      "ownerMailAddress": "33500 N NORTH VALLEY  PKWY UNIT 148 PHOENIX AZ USA 85085",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -65926,8 +65554,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911828",
       "address": "10418 E SCOPA TRL   SCOTTSDALE  85262",
-      "ownerName": "NUTTER FAMILY TRUST",
-      "ownerMailAddress": "10416 E HORIZON DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -66283,8 +65909,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960622",
       "address": "37932 N 104TH PL   SCOTTSDALE  85262",
-      "ownerName": "GUS & LORI ANDROS FAMILY TRUST",
-      "ownerMailAddress": "1203 PASEO DR SAN DIMAS CA USA 91773",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -66641,8 +66265,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911845",
       "address": "10453 E CELESTIAL DR   SCOTTSDALE  85262",
-      "ownerName": "CULBERSON-FIELD FAMILY TRUST",
-      "ownerMailAddress": "2709 CASTLE GLEN DR CASTLE ROCK CO USA 80108",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -66999,8 +66621,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911916",
       "address": "10350 E HORIZON DR   SCOTTSDALE  85262",
-      "ownerName": "EAGLE FEATHER 444 LLC",
-      "ownerMailAddress": "1532 WINGATE  DR DELWARE OH USA 43015",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -67358,8 +66978,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911918",
       "address": "10274 E HORIZON DR   SCOTTSDALE  85262",
-      "ownerName": "EAGLE FEATHERS LLC",
-      "ownerMailAddress": "693 SUNBRIDGE DR CHESTERFIELD MO USA 63017",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -67717,8 +67335,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911550",
       "address": "9254 E ANDORA HILLS DR   SCOTTSDALE  85262",
-      "ownerName": "MORTENSEN SIGNATURE HOMES OF ARIZONA LLC",
-      "ownerMailAddress": "PO BOX 132 FREEDOM WY USA 83120",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -68063,8 +67679,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21764499",
       "address": "16157 N 115TH PL   SCOTTSDALE  85255",
-      "ownerName": "LAHAYE LIZ",
-      "ownerMailAddress": "10401 E MCDOWELL MTN RANCH RD UNIT A2-225 SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -68395,8 +68009,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911515",
       "address": "38380 N 95TH WAY   SCOTTSDALE  85262",
-      "ownerName": "CLASSIC PROPERTIES XVI LLC",
-      "ownerMailAddress": "PO BOX 25709 MEMPHIS TN USA 38625",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -68753,8 +68365,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911538",
       "address": "9539 E SUNDANCE TRL   SCOTTSDALE  85262",
-      "ownerName": "BECK BRIAN/COURTNEY",
-      "ownerMailAddress": "5735 FARNSWORTH  CT TALLAHASSEE FL USA 32312",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -69110,8 +68720,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956921",
       "address": "9288 E COVEY TRL   SCOTTSDALE  85262",
-      "ownerName": "SFARCIOC DAVID",
-      "ownerMailAddress": "24351 N 97TH DR PEORIA AZ USA 85383",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -69456,8 +69064,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21684123",
       "address": "27195 N 103RD WAY   SCOTTSDALE  85262",
-      "ownerName": "GREGORY ROBERT/PAMELA ANN",
-      "ownerMailAddress": "5850 CAIRNBRAE LN SW ROCHESTER MN USA 55902",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -69814,8 +69420,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17618540",
       "address": "13360 N SUNRIDGE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "VERAMONTE LAND HOLDINGS LLLP",
-      "ownerMailAddress": "8518 W DEER VALLEY RD STE 100 PEORIA AZ USA 85382",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -70170,8 +69774,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611129",
       "address": "16108 E STAR GAZE TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "NGUYEN FAMILY TRUST",
-      "ownerMailAddress": "14667 E CORRINE DR SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -70516,8 +70118,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611083",
       "address": "9916 N COPPER RIDGE TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "FARROH STEVEN WALTER/KARIN ANN",
-      "ownerMailAddress": "16039 E SUMMIT VIEW DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -70851,8 +70451,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911543",
       "address": "9362 E ANDORA HILLS DR   SCOTTSDALE  85262",
-      "ownerName": "GEUPEL JOHN S/PAULA J",
-      "ownerMailAddress": "PO BOX 2561 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -71197,8 +70795,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911575",
       "address": "9183 E ANDORA HILLS DR   SCOTTSDALE  85262",
-      "ownerName": "KLEIMAN DANIEL J/JOY",
-      "ownerMailAddress": "9195 E ANDORA HILLS DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -71542,8 +71138,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911572",
       "address": "9198 E SKY LINE DR   SCOTTSDALE  85262",
-      "ownerName": "MARK HANCOCK DEVELOPMENT CORPORATION",
-      "ownerMailAddress": "6607 N SCOTTSDALE RD STE H100 SCOTTSDALE AZ USA 852504400",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -71887,8 +71481,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611121",
       "address": "9817 N ROCK RIDGE TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "LI HOWARD/LAURIE HIGHT/YASSA SAM M",
-      "ownerMailAddress": "8160 E BUTHERUS DR STE 3 SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -72220,8 +71812,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611183",
       "address": "9619 N FOUR PEAKS WAY   FOUNTAIN HILLS  85268",
-      "ownerName": "HORIZON ESTATES LLC",
-      "ownerMailAddress": "7377 DOUBLETREE RANCH RD STE A-170 SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -72569,8 +72159,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21201200",
       "address": "8014 E VIA DE LUNA DR   SCOTTSDALE  85255",
-      "ownerName": "SCHMIDT FAMILY TRUST",
-      "ownerMailAddress": "19933 N 77TH AVE GLENDALE AZ USA 85308",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -72928,8 +72516,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911830",
       "address": "10462 E SCOPA TRL   SCOTTSDALE  85262",
-      "ownerName": "JEFFREY A KOHEN REVOCABLE TRUST/DEBRA J KOHEN REVOCABLE TRUST",
-      "ownerMailAddress": "332 OAK RIDGE  DR VADNAIS HEIGHTS MN USA 55127",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -73286,8 +72872,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17614496",
       "address": "14808 E PARADISE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "B AND F ANSARI FAMILY REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "10859 E FEATHERSONG LN SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -73621,8 +73205,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21702437",
       "address": "10868 E QUARTZ ROCK RD   SCOTTSDALE  85255",
-      "ownerName": "DESERT TROON HOLDINGS LLC",
-      "ownerMailAddress": "7669 W PINNACLE PEAK STE 250 SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -73981,8 +73563,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911849",
       "address": "10321 E JOY RANCH RD   SCOTTSDALE  85262",
-      "ownerName": "SHERMAN GARY E/KRISTY C",
-      "ownerMailAddress": "9586 COPLEY DR INDIANAPOLIS IN USA 46260",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -74338,8 +73918,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911588",
       "address": "9375 E ANDORA HILLS DR   SCOTTSDALE  85262",
-      "ownerName": "MORTENSEN SIGNATURE HOMES OF AZ LLC",
-      "ownerMailAddress": "PO BOX 132 FREEDOM WY USA 83120",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -74684,8 +74262,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956919",
       "address": "9291 E COVEY TRL   SCOTTSDALE  85262",
-      "ownerName": "PRESTON TIMOTHY J",
-      "ownerMailAddress": "329 LIBERTY HILL RD BEDFORD NH USA 03110",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -75029,8 +74605,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911863",
       "address": "10153 E JOY RANCH RD   SCOTTSDALE  85262",
-      "ownerName": "EVE TZE LIVING TRUST",
-      "ownerMailAddress": "2344 E GELDING DR PHOENIX AZ USA 85022",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -75391,8 +74965,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17615151",
       "address": "12551 N SIERRA DEL SOL    FOUNTAIN HILLS  85268",
-      "ownerName": "FORT ROBERT T TR",
-      "ownerMailAddress": "7931 E CORONADO RD SCOTTSDALE AZ USA 85257",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -75737,8 +75309,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17617733",
       "address": "15260 N CASTILLO DR   FOUNTAIN HILLS  85268",
-      "ownerName": "SCHRIOCK WILLIAM/BONNIE",
-      "ownerMailAddress": "1259 34TH AVE SW MINOT ND USA 58701",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -76095,8 +75665,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17621474",
       "address": "16058 N CERRO ALTO DR   FOUNTAIN HILLS  85268",
-      "ownerName": "MARCACCI NANCY H",
-      "ownerMailAddress": "16072 N CERRO ALTO DR FOUNTAIN HILLS AZ USA 852684073",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -76452,8 +76020,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17617620",
       "address": "15624 N CERRO ALTO DR   FOUNTAIN HILLS  85268",
-      "ownerName": "KOLB MARK/PAMELA",
-      "ownerMailAddress": "15638 N CERRO ALTO DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -76808,8 +76374,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611289",
       "address": "10008 N CANYON VIEW LN   FOUNTAIN HILLS  85268",
-      "ownerName": "LYNN M HOGHAUG TRUST",
-      "ownerMailAddress": "PO BOX 160 DEVILS LAKE ND USA 58301",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -77142,8 +76706,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611109",
       "address": "9130 N LAVA BLUFF TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "SEKIGUCHI HIROSHI/HIRONO",
-      "ownerMailAddress": "9066 E BUTHERUS DR SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -77490,8 +77052,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611282",
       "address": "10039 N MCDOWELL VIEW TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "C4 CONSTRUCTION GROUP LLC",
-      "ownerMailAddress": "3024 E COTTON LN GILBERT AZ USA 85234",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -77824,8 +77384,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21623070A",
       "address": "",
-      "ownerName": "ANDREW HOLDINGS LLC",
-      "ownerMailAddress": "4082 MARINA LAGOON DR LAUGHLIN NV USA 89029",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -78183,8 +77741,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911390",
       "address": "8925 E LARRY HUGHES DR   SCOTTSDALE  85262",
-      "ownerName": "ROBERTSON C WILLIAM TR",
-      "ownerMailAddress": "276 BROWNING CT WHEATON IL USA 60187",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -78543,8 +78099,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21617032",
       "address": "42023 N 72ND ST   CAVE CREEK  85331",
-      "ownerName": "PND PROPERTIES LLC",
-      "ownerMailAddress": "452 BITTERROOT DR FLORENCE MT USA 59833",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -78893,8 +78447,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21764504",
       "address": "16260 N 115TH PL   SCOTTSDALE  85255",
-      "ownerName": "RONALD J LEGERE AND NANCY L LEGERE FAMILY TR",
-      "ownerMailAddress": "16265 N 115TH PL SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -79225,8 +78777,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21682053",
       "address": "10585 E GREYTHORN DR   SCOTTSDALE  85262",
-      "ownerName": "AUSLANDER ROBERT",
-      "ownerMailAddress": "41 KNOLLWOOD DR LIVINGSTON NJ USA 07039",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -79582,8 +79132,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21682098",
       "address": "10734 E HEDGEHOG PL   SCOTTSDALE  85262",
-      "ownerName": "10734 E HEDGEHOG PLACE LLC",
-      "ownerMailAddress": "7141 E RANCHO VISTA DR UNIT 5005 SCOTTSDALE AZ USA 85251",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -79939,8 +79487,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21959084",
       "address": "9642 E LARRY HUGHES DR   SCOTTSDALE  85262",
-      "ownerName": "RAZWICK JULIE M",
-      "ownerMailAddress": "2384 NE GREENS CROSSING RD RADMONS WA USA 98053",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -80296,8 +79842,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21684290",
       "address": "10101 E CAVEDALE DR   SCOTTSDALE  85262",
-      "ownerName": "CAVEDALE INVESTMENTS LLC",
-      "ownerMailAddress": "24660 N 125TH ST SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -80652,8 +80196,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960623",
       "address": "37918 N 104TH PL   SCOTTSDALE  85262",
-      "ownerName": "NOVA MIRABEL LLC",
-      "ownerMailAddress": "7835 E GELDING DR STE E SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -81011,8 +80553,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956471",
       "address": "9950 E GROUNDCHERRY LN   SCOTTSDALE  85262",
-      "ownerName": "HELM JAY/FAYENELLE",
-      "ownerMailAddress": "2641 S COLUMBIA PL TULSA OK USA 74114",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -81345,8 +80885,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911821",
       "address": "10407 E HORIZON DR   SCOTTSDALE  85262",
-      "ownerName": "RUKAVINA JOSO/MARIA",
-      "ownerMailAddress": "8844 N PARKSIDE ST MORTON GROVE IL USA 60053",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -81703,8 +81241,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611049",
       "address": "9224 N POWDERHORN DR   FOUNTAIN HILLS  85268",
-      "ownerName": "FOUNTAINMOONS LLC",
-      "ownerMailAddress": "PO BOX 4572 WALLINGFORD CT USA 06492",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -82052,8 +81588,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21652017",
       "address": "8002 E LONE MOUNTAIN RD   SCOTTSDALE  85266",
-      "ownerName": "HAUNG STEPHEN C/LYDIA J",
-      "ownerMailAddress": "1235 PATTON WY SAN MARINO CA USA 91108",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -82405,8 +81939,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21762728",
       "address": "9810 E THOMPSON PEAK PKWY  808 SCOTTSDALE  85255",
-      "ownerName": "KRIZEK SURVIVORS TRUST",
-      "ownerMailAddress": "1815 WEDGEWOOD DR E ELM GROVE WI USA 53122",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -82703,8 +82235,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21762730",
       "address": "9810 E THOMPSON PEAK PKWY  810 SCOTTSDALE  85255",
-      "ownerName": "KRIZEK SURVIVORS TRUST",
-      "ownerMailAddress": "1815 WEDGEWOOD DR E ELM GROVE WI USA 53122",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -83001,8 +82531,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21764505",
       "address": "11546 E MIRASOL CIR   SCOTTSDALE  85255",
-      "ownerName": "ZIRKLE WILLIAM M",
-      "ownerMailAddress": "352 HJARRISON RD SELAH WA USA 98942",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -83333,8 +82861,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21764515",
       "address": "11505 E PENSTAMIN DR   SCOTTSDALE  85255",
-      "ownerName": "ROBERT L CASTLE 1998 FAMILY TRUST",
-      "ownerMailAddress": "57 SHAW DR WAYLAND MA USA 01778",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -83666,8 +83192,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21682094",
       "address": "10626 E HEDGEHOG PL   SCOTTSDALE  85262",
-      "ownerName": "NORTH TROON LOT 10 LLC",
-      "ownerMailAddress": "13101 E GOLD DUST AVE SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -84024,8 +83548,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911896",
       "address": "10166 E RISING SUN DR   SCOTTSDALE  85262",
-      "ownerName": "ROBERT AND NANCY MARTIN REVOCABLE TRUST",
-      "ownerMailAddress": "10184 E RISING SUN DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -84384,8 +83906,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21201171",
       "address": "8002 E VISTA BONITA DR   SCOTTSDALE  85255",
-      "ownerName": "E INVESTMENT PROPERTIES INC",
-      "ownerMailAddress": "10645 N  TATUM BLVD STE 200-649 PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -84744,8 +84264,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911862",
       "address": "10165 E JOY RANCH RD   SCOTTSDALE  85262",
-      "ownerName": "390 E JOY RANCH LLC",
-      "ownerMailAddress": "28826 N 91ST AVE PEORIA AZ USA 85383",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -85105,8 +84623,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17613332",
       "address": "15843 E BURRO DR   FOUNTAIN HILLS  85268",
-      "ownerName": "SMITH JAMES D/ANGI M",
-      "ownerMailAddress": "18226 N 65TH AVE GLENDALE AZ USA 85308",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -85453,8 +84969,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611190",
       "address": "9630 N HIDDEN CANYON CT   FOUNTAIN HILLS  85268",
-      "ownerName": "YONO MICHAEL/VERONICA",
-      "ownerMailAddress": "9630 N HIDDEN CANYON CT FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -85799,8 +85313,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17617564",
       "address": "14971 E ZAPATA DR   FOUNTAIN HILLS  85268",
-      "ownerName": "DUMAS FAMILY TRUST",
-      "ownerMailAddress": "11606 N 109TH ST SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -86160,8 +85672,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611333",
       "address": "15320 E HIDDEN SPRINGS TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "OCHOA GABRIEL",
-      "ownerMailAddress": "PO BOX 5785 GOODYEAR AZ USA 85338",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -86509,8 +86019,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21621006G",
       "address": "",
-      "ownerName": "C&J BLACK FAMILY TRUST",
-      "ownerMailAddress": "PO BOX 1324 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -86863,8 +86371,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21621060",
       "address": "",
-      "ownerName": "WAGENER-WHITCOMB REVOCABLE TRUST",
-      "ownerMailAddress": "8419 E WELSH TRL SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -87222,8 +86728,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911693",
       "address": "10126 E SUNDANCE TRL   SCOTTSDALE  85262",
-      "ownerName": "MORTENSEN SIGNATURE HOMES OF ARIZONA LLC",
-      "ownerMailAddress": "PO BOX 132 FREEDOM WY USA 83120",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -87574,8 +87078,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911910",
       "address": "10251 E RISING SUN DR   SCOTTSDALE  85262",
-      "ownerName": "MEINERS MARK J/DEBRA C",
-      "ownerMailAddress": "693 SUNBRIDGE DR CHESTERFIELD MO USA 63017",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -87933,8 +87435,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947732",
       "address": "9857 E HONEY MESQUITE DR   SCOTTSDALE  85262",
-      "ownerName": "SAGUARO FOREST I LP",
-      "ownerMailAddress": "PO BOX 91458 DEN HAAG  NLD 2509 EB",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -88294,8 +87794,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21684298",
       "address": "27340 N 102ND ST   SCOTTSDALE  85262",
-      "ownerName": "DONNA A MCALISTER 2011 DECLARATION OF TRUST",
-      "ownerMailAddress": "201 REBER ST 3 WHEATON IL USA 60187",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -88651,8 +88149,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21679181",
       "address": "11662 E FOUR PEAKS RD   SCOTTSDALE  85262",
-      "ownerName": "SCHEVEN DAVID TR/AUDREY L TR",
-      "ownerMailAddress": "26890 N 116TH WY SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -89010,8 +88506,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21634189",
       "address": "8169 E TECOLOTE CIR   SCOTTSDALE  85266",
-      "ownerName": "RITCHIE GLEN/JENNIFER",
-      "ownerMailAddress": "209-185 VICTORY SHIP WAY NORTH VANCOUVER BC CAN V7L 0G2",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -89355,8 +88849,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960637",
       "address": "37410 N 104TH PL   SCOTTSDALE  85262",
-      "ownerName": "MORTENSEN SIGNATURE HOMES OF ARIZONA LLC",
-      "ownerMailAddress": "PO BOX 132 FREEDOM WY USA 831200132",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -89713,8 +89205,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17526001B",
       "address": "11640 N SCOTTSDALE RD   SCOTTSDALE  85254",
-      "ownerName": "QUAN JIMMY TR",
-      "ownerMailAddress": "2929 E TURNEY AVE PHOENIX AZ USA 85016",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -90016,8 +89506,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17613854",
       "address": "10820 N BUFFALO DR   FOUNTAIN HILLS  85268",
-      "ownerName": "HENG ROMONY/WONG YATES",
-      "ownerMailAddress": "PO BOX 37 HUMBOLDT AZ USA 863290037",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -90374,8 +89862,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17617562",
       "address": "14995 E ZAPATA DR   FOUNTAIN HILLS  85268",
-      "ownerName": "ROBINSON JIM R/MYRNA A/RY RICHARD",
-      "ownerMailAddress": "8939 E MESCAL ST SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -90734,8 +90220,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611107",
       "address": "9015 N LAVA BLUFF TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MIKAL L OTTEN TRUST",
-      "ownerMailAddress": "9151 E HARVARD AVE DENVER CO USA 80231",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -91092,8 +90576,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911125",
       "address": "",
-      "ownerName": "TRUST OF ROLAND L AHMANN",
-      "ownerMailAddress": "5410 W PERSHING AVE GLENDALE AZ USA 85304",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -91450,8 +90932,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21619015A",
       "address": "",
-      "ownerName": "HAYDEN CARLO",
-      "ownerMailAddress": "33519 N 25TH  DR PHOENIX AZ USA 85085",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -91784,8 +91264,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21647365",
       "address": "8082 E DOVE VALLEY RD   SCOTTSDALE  85266",
-      "ownerName": "RENDER JAMES D",
-      "ownerMailAddress": "1335 TONKAWA RD WAYZATA MN USA 55391",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -92130,8 +91608,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911470",
       "address": "9724 E RISING SUN DR   SCOTTSDALE  85262",
-      "ownerName": "CORRIGAN GLENDA KENNEDY",
-      "ownerMailAddress": "6509 BISCAYNE BLVD EDINA MN USA 55436",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -92488,8 +91964,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947707",
       "address": "41344 N 96TH ST   SCOTTSDALE  85262",
-      "ownerName": "RARDEB LIMITED PARTNERSHIP",
-      "ownerMailAddress": "111 STONE ZACK LANE CLARKSBURG ON CAN N0H 1J0",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -92848,8 +92322,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21649984B",
       "address": "33265 N 82ND ST   SCOTTSDALE  85266",
-      "ownerName": "LEMON DROP REVOCABLE TRUST",
-      "ownerMailAddress": "8201 E SMOKEHOUSE TRL SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -93193,8 +92665,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947906",
       "address": "41151 N 95TH ST   SCOTTSDALE  85262",
-      "ownerName": "PLATT FAMILY REVOCABLE TRUST",
-      "ownerMailAddress": "10991 E OATMAN DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -93550,8 +93020,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21647004H",
       "address": "",
-      "ownerName": "CAMMARATA MICHAEL/JESSICA",
-      "ownerMailAddress": "5818 E BRAMBLE BERRY LN CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -93909,8 +93377,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911834",
       "address": "10495 E SCOPA TRL   SCOTTSDALE  85262",
-      "ownerName": "BARTON MARY LOUISE STEVENS",
-      "ownerMailAddress": "3790 NORTHOME RD WAYZATA MN USA 55391",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -94268,8 +93734,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21647994",
       "address": "33345 N 81ST ST   SCOTTSDALE  85266",
-      "ownerName": "AZ23L LLC",
-      "ownerMailAddress": "26880 ALISO VIEJO PKWY STE 200 ALISO VIEJO CA USA 92656",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -94619,8 +94083,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21647993",
       "address": "33397 N 81ST ST   SCOTTSDALE  85266",
-      "ownerName": "AZ23L LLC",
-      "ownerMailAddress": "26880 ALISO VIEJO PKWY STE 200 ALISO VIEJO CA USA 92656",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -94970,8 +94432,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21648436",
       "address": "7777 E SUNFLOWER CT   SCOTTSDALE  85266",
-      "ownerName": "STEVEN C HALSTEDT TRUST",
-      "ownerMailAddress": "8822 RIDGELINE BLVD STE 250 HIGHLANDS RANCH CO USA 80129",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -95295,8 +94755,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21648985",
       "address": "8325 E HIGH POINT DR   SCOTTSDALE  85266",
-      "ownerName": "SUN MAV LIVING TRUST",
-      "ownerMailAddress": "8334 E TUMBLEWEED DR SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -95628,8 +95086,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17513195",
       "address": "8710 E SUNNYSIDE DR   SCOTTSDALE  85260",
-      "ownerName": "MATEU CORINA LIGIA",
-      "ownerMailAddress": "9823 E JENAN DR SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -95918,8 +95374,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21647995",
       "address": "33205 N 81ST ST   SCOTTSDALE  85266",
-      "ownerName": "AZ23L LLC",
-      "ownerMailAddress": "26880 ALISO VIEJO PKWY STE 200 ALISO VIEJO CA USA 92656",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -96269,8 +95723,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731030A",
       "address": "10005 N 132ND ST   SCOTTSDALE  85259",
-      "ownerName": "CIRCLE M TRUST",
-      "ownerMailAddress": "10001 N 132ND ST SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -96593,8 +96045,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21682088",
       "address": "10703 E HEDGEHOG PL   SCOTTSDALE  85262",
-      "ownerName": "CLEMENS GARY C/BAIBA M CLEMENS REV TRUST",
-      "ownerMailAddress": "436 FISHING CREEK VALLEY RD HARRISBURG PA USA 17112",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -96952,8 +96402,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21652088",
       "address": "33301 N VANISHING TRL   SCOTTSDALE  85266",
-      "ownerName": "WHISPER ROCK ESTATES LLC",
-      "ownerMailAddress": "7377 E DOUBLETREE RANCH RD SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -97303,8 +96751,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21647362A",
       "address": "8048 E DOVE VALLEY RD   SCOTTSDALE  85266",
-      "ownerName": "HAMILTON-BROCK FAMILY TRUST",
-      "ownerMailAddress": "31512 N 59TH ST CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -97649,8 +97095,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21652096",
       "address": "33194 N VANISHING TRL   SCOTTSDALE  85266",
-      "ownerName": "WHISPER ROCK ESTATES LLC",
-      "ownerMailAddress": "7377 E DOUBLETREE RANCH RD STE 100 SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -97999,8 +97443,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21652075",
       "address": "33240 N SOLSTICE WAY   SCOTTSDALE  85266",
-      "ownerName": "BEMACA LLC",
-      "ownerMailAddress": "33251 N SOLSTICE WAY SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -98332,8 +97774,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947582",
       "address": "42061 N 103RD WAY   SCOTTSDALE  85262",
-      "ownerName": "VALERIE AND MARK KENNEDY TRUST",
-      "ownerMailAddress": "42093 N 103RD WAY SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -98678,8 +98118,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21648437",
       "address": "7809 E SUNFLOWER CT   SCOTTSDALE  85266",
-      "ownerName": "SIDNEY G CLARK AND CHARLOTTE D CLARK TRUST",
-      "ownerMailAddress": "3810 S WELLER AVE APT 426 SPRINGFIELD MO USA 65804",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -99002,8 +98440,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17524040",
       "address": "11430 N 68TH ST   SCOTTSDALE  85254",
-      "ownerName": "DDI PROPERTIES LLC",
-      "ownerMailAddress": "26752 COUNTY RD 9.1 IDALIA CO USA 80735",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -99348,8 +98784,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21702414",
       "address": "25881 N 107TH WAY   SCOTTSDALE  85255",
-      "ownerName": "STREIFF TODD B/HORNADAY-STREIFF CATHY J",
-      "ownerMailAddress": "22000 N 97TH ST SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -99707,8 +99141,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21726993",
       "address": "9810 E JENAN DR   SCOTTSDALE  85260",
-      "ownerName": "DDF DEVELOPMENT LLC",
-      "ownerMailAddress": "11990 N 120TH PL SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -100030,8 +99462,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17621095A",
       "address": "15055 E ASPEN DR   FOUNTAIN HILLS  85268",
-      "ownerName": "BROCKBANK MARIA/YEVTUSHENKO IGOR",
-      "ownerMailAddress": "28714 N 53RD ST CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -100387,8 +99817,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611188",
       "address": "9606 N HIDDEN CANYON CT   FOUNTAIN HILLS  85268",
-      "ownerName": "LEUNG-LIN KERI/LIN XI BIN",
-      "ownerMailAddress": "14204 STATE ROUTE 9 SE SNOHOMISH WA USA 98296",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -100735,8 +100163,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17613973",
       "address": "15628 E PALATIAL DR   FOUNTAIN HILLS  85268",
-      "ownerName": "EMMENEGGER CHARLES/LAURA",
-      "ownerMailAddress": "15614 E PALATIAL DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -101092,8 +100518,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17613333",
       "address": "15901 E BURRO DR   FOUNTAIN HILLS  85268",
-      "ownerName": "SWEETOW LISA GREEN",
-      "ownerMailAddress": "1602B RANDOLPH AVE SE HUNTSVILLE AL USA 35801",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -101441,8 +100865,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611182",
       "address": "9631 N FOUR PEAKS WAY   FOUNTAIN HILLS  85268",
-      "ownerName": "CG LLC",
-      "ownerMailAddress": "15012 E VERMILLION DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -101766,8 +101188,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611435",
       "address": "9115 N FIRERIDGE TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "CHANG JONG HO/SUNNY TR",
-      "ownerMailAddress": "1146 N CENTRAL AVE UNIT 226 GLENDALE CA USA 91202",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -102124,8 +101544,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611291",
       "address": "10040 N CANYON VIEW LN   FOUNTAIN HILLS  85268",
-      "ownerName": "CALBEN HOLDINGS LLC",
-      "ownerMailAddress": "2500 W COUNTY RD STE 11 BURNSVILLE MN USA 55337",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -102459,8 +101877,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611279",
       "address": "10125 N MCDOWELL VIEW TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "FOCUS HOLDINGS LLC",
-      "ownerMailAddress": "65 MACOMBS PL F MOUNT CLEMENS MI USA 48043",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -102794,8 +102210,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20218018C",
       "address": "44318 N SPUR CROSS RD   CAVE CREEK  85331",
-      "ownerName": "STEPHEN AND LORI GREENBERG FAMILY REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "34522 N SCOTTSDALE RD STE 120-453 SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -103153,8 +102567,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21147119G",
       "address": "5534 E EL SENDERO DR   CAVE CREEK  85331",
-      "ownerName": "DONALD E TEVINI SEPARATE REVOCABLE TRUST",
-      "ownerMailAddress": "PO BOX 4443 CAVE CREEK AZ USA 85327",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -103511,8 +102923,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113219",
       "address": "",
-      "ownerName": "WISE JOEY E",
-      "ownerMailAddress": "PO BOX 4885 CAVE CREEK AZ USA 85327",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -103844,8 +103254,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21607033",
       "address": "",
-      "ownerName": "PATTI PIERCE TRUST",
-      "ownerMailAddress": "PO BOX 2026 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -104179,8 +103587,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20218029E",
       "address": "44482 N COTTONWOOD CANYON RD   CAVE CREEK  85331",
-      "ownerName": "NAGEL KERRY J/BOUROS GICA",
-      "ownerMailAddress": "8085 E VILLA CASSANDRA DR SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -104527,8 +103933,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21732018E",
       "address": "10420 N 124TH ST   SCOTTSDALE  85259",
-      "ownerName": "BIDAR SAEED",
-      "ownerMailAddress": "10420 N 124TH ST SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -104861,8 +104265,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911466",
       "address": "38575 N 97TH WAY   SCOTTSDALE  85262",
-      "ownerName": "KITCHEN MICHAEL L",
-      "ownerMailAddress": "6234 E CHOLLA LN PARADISE VALLEY AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -105219,8 +104621,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21959099",
       "address": "9792 E MADERA DR   SCOTTSDALE  85262",
-      "ownerName": "ANGELS TRUST",
-      "ownerMailAddress": "161 WHITE PINE CANYON RD PARK CITY UT USA 84060",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -105579,8 +104979,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947963",
       "address": "10256 E RELIC ROCK RD   SCOTTSDALE  85262",
-      "ownerName": "SHANBROM-KRABBE REVOCABLE LIVING TRUST 2",
-      "ownerMailAddress": "41407 N 102ND PL SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -105924,8 +105322,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911850",
       "address": "10309 E JOY RANCH RD   SCOTTSDALE  85262",
-      "ownerName": "CRAWFORD RICHARD A/SHARON L",
-      "ownerMailAddress": "2432 S CLAYTON  ST DENVER CO USA 80210",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -106283,8 +105679,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21726004N",
       "address": "11826 N 98TH ST   SCOTTSDALE  85260",
-      "ownerName": "SOHOME ARIZONA INC",
-      "ownerMailAddress": "8175 E EVANS DR UNIT 14515 SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -106606,8 +106000,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731039D",
       "address": "9857 N 128TH ST   SCOTTSDALE  85259",
-      "ownerName": "MA SERENITE LLC",
-      "ownerMailAddress": "9811 N 131ST PL SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -106928,8 +106320,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21231976",
       "address": "8737 E OVERLOOK DR   SCOTTSDALE  85255",
-      "ownerName": "GH RESORT HOLDINGS LLC",
-      "ownerMailAddress": "7377 E DOUBLETREE RANCH RD STE 100 SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -107288,8 +106678,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21959148B",
       "address": "41767 N 99TH PL   SCOTTSDALE  85262",
-      "ownerName": "TWO TEE LLC",
-      "ownerMailAddress": "39825 N 107TH PL SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -107645,8 +107033,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731023D",
       "address": "",
-      "ownerName": "KHALID IRFAN MD",
-      "ownerMailAddress": "9950 E CACTUS RD SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -107955,8 +107341,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960230",
       "address": "37353 N 105TH PL   SCOTTSDALE  85262",
-      "ownerName": "BIG FIVE TRUST",
-      "ownerMailAddress": "38110 N 104TH PL SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -108314,8 +107698,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21652106",
       "address": "33243 N NORTHSTAR CIR   SCOTTSDALE  85266",
-      "ownerName": "SLAUGHTER FAMILY TRUST",
-      "ownerMailAddress": "8324 E SANDS DR SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -108660,8 +108042,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947709",
       "address": "41398 N 96TH ST   SCOTTSDALE  85262",
-      "ownerName": "RARDEB LIMITED PARTNERSHIP",
-      "ownerMailAddress": "111 STONE ZACK LANE CLARKSBURG ON CAN N0H 1J0",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -109021,8 +108401,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21732640",
       "address": "12733 E COCHISE DR   SCOTTSDALE  85259",
-      "ownerName": "GOLD MOUNTAIN LLC",
-      "ownerMailAddress": "522 PROVIDENCE DR CASTLE ROCK CO USA 80108",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -109349,8 +108727,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21732641",
       "address": "12755 E COCHISE DR   SCOTTSDALE  85259",
-      "ownerName": "GOLD MOUNTAIN LLC",
-      "ownerMailAddress": "522 PROVIDENCE DR CASTLE ROCK CO USA 80108",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -109677,8 +109053,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21647306",
       "address": "8377 E GRANITE PASS RD   SCOTTSDALE  85266",
-      "ownerName": "PETERSON WILLIAM L",
-      "ownerMailAddress": "3917 N POST ST SPOKANE WA USA 99205",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -110022,8 +109396,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947737",
       "address": "9712 E HONEY MESQUITE DR   SCOTTSDALE  85262",
-      "ownerName": "PAUL NEWLAND REVOCABLE TRUST",
-      "ownerMailAddress": "14 SOUTH  LN ENGLEWOOD CO USA 80113",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -110380,8 +109752,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21651310",
       "address": "33145 N 82ND ST   SCOTTSDALE  85266",
-      "ownerName": "33145 N 82ND LLC",
-      "ownerMailAddress": "9872 E WINCHCOMB DR SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -110726,8 +110096,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21768376D",
       "address": "",
-      "ownerName": "VALCREST HOLDINGS LLC",
-      "ownerMailAddress": "9811 E BELL RD STE 105 SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -111036,8 +110404,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21648726",
       "address": "7938 E SOARING EAGLE WAY   SCOTTSDALE  85266",
-      "ownerName": "MURPHY DANIEL D/KATHLEEN M",
-      "ownerMailAddress": "10869 N SCOTTSDALE RD STE 103 PMB 331 SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -111380,8 +110746,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21203242",
       "address": "24410 N 84TH ST   SCOTTSDALE  85255",
-      "ownerName": "BULLA ROBERT B TR",
-      "ownerMailAddress": "10801 E HAPPY VALLEY RD STE 57 SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -111738,8 +111102,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21957113",
       "address": "10827 E PROSPECT POINT DR   SCOTTSDALE  85262",
-      "ownerName": "MORTENSEN SIGNATURE HOMES OF ARIZONA LLC",
-      "ownerMailAddress": "PO BOX 132 FREEDOM WY USA 83120",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -112086,8 +111448,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17613470",
       "address": "15909 E TREVINO DR   FOUNTAIN HILLS  85268",
-      "ownerName": "CHAUHAN RAVINDER SINGH/KAUR HARMANPREET",
-      "ownerMailAddress": "4363 E MESQUITE ST GILBERT AZ USA 85296",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -112420,8 +111780,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128250",
       "address": "34951 N SOPHORA DR   CAVE CREEK  85331",
-      "ownerName": "ROLANDO LAWRENCE/JENNIFER",
-      "ownerMailAddress": "PO BOX 5486 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -112765,8 +112123,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21623026",
       "address": "",
-      "ownerName": "STRIEGEL JOHN E/CLARY MARYANN",
-      "ownerMailAddress": "1508 42ND ST SACRAMENTO CA USA 95819",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -113113,8 +112469,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128288",
       "address": "",
-      "ownerName": "WHITTIER FAMILY TRUST",
-      "ownerMailAddress": "4807 E BARWICK DR CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -113436,8 +112790,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128043",
       "address": "",
-      "ownerName": "FAUL FAMILY TRUST",
-      "ownerMailAddress": "5806 E CALLE MARITA CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -113769,8 +113121,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128096",
       "address": "35020 N SUNSET TRL   CAVE CREEK  85331",
-      "ownerName": "CRANE JOHN H JR TR",
-      "ownerMailAddress": "PO BOX 2573 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -114103,8 +113453,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128364",
       "address": "35318 N CANYON CREEK CT   CAVE CREEK  85331",
-      "ownerName": "GATTRELL ALLAN/IBA HIROKO",
-      "ownerMailAddress": "1930 W TANYA TRL DESERT HILLS AZ USA 85086",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -114437,8 +113785,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16766023",
       "address": "4613 E SHANGRI LA RD   PHOENIX  85028",
-      "ownerName": "AZ KIRK PROPERTY LLC",
-      "ownerMailAddress": "1140 BIMINI LN RIVIERA BEACH FL USA 33404",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -114755,7 +114101,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-29",
       "lastSeen": "2026-12-16"
@@ -114763,8 +114108,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16766025",
       "address": "4602 E DESERT COVE AVE   PHOENIX  85028",
-      "ownerName": "GEORGE LAWRENCE J & BEVERLY A",
-      "ownerMailAddress": "4602 E DESERT COVE AVE PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -115083,8 +114426,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16766021",
       "address": "4637 E SHANGRI LA RD   PHOENIX  85028",
-      "ownerName": "HOLT LIVING TRUST",
-      "ownerMailAddress": "4637 E SHANGRI LA RD PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -115403,8 +114744,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16772019",
       "address": "4545 E MERCER LN   PHOENIX  85028",
-      "ownerName": "68 ESTATE TRUST",
-      "ownerMailAddress": "4545 E MERCER LN PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -115729,8 +115068,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21616021B",
       "address": "42236 N SIERRA VISTA RD   CAVE CREEK  85331",
-      "ownerName": "SPARKS JOE P & PAMELA L",
-      "ownerMailAddress": "7503 FIRST ST SCOTTSDALE AZ USA 85251",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -116053,8 +115390,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21679013L",
       "address": "27600 N 120TH ST   SCOTTSDALE  85262",
-      "ownerName": "RADER JAY/SHERRY L",
-      "ownerMailAddress": "161 CARLY CIR MEDFORD OR USA 97504",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -116413,8 +115748,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21624001F",
       "address": "7741 E HORIZON DR   CAREFREE  85377",
-      "ownerName": "BIVONA NEIL J/HOERMAN-BIVONA GAIL N",
-      "ownerMailAddress": "19 CEDAR DR MASSAPEQUA NY USA 11758",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -116705,8 +116038,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947797",
       "address": "9993 E REFLECTING MOUNTAIN WAY   SCOTTSDALE  85262",
-      "ownerName": "LUTZ FAMILY TRUST",
-      "ownerMailAddress": "9986 E SIENNA HILLS DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -117062,8 +116393,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21964110",
       "address": "42004 N CHIRICAHUA PASS   SCOTTSDALE  85262",
-      "ownerName": "SF295 LLC",
-      "ownerMailAddress": "42004 N CHIRICAHUA PASS SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -117419,8 +116748,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947780",
       "address": "9842 E STERLING RIDGE RD   SCOTTSDALE  85262",
-      "ownerName": "HOVEY DAVID C/EILEEN S TR",
-      "ownerMailAddress": "1085 SHERIDAN RD WINNETKA IL USA 60093",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -117777,8 +117104,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21913195",
       "address": "11505 E SALERO DR   SCOTTSDALE  85262",
-      "ownerName": "KESSLER MARTIN E",
-      "ownerMailAddress": "REBHUSSTRASSE 26 ZUMIKON  CHE 8126",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -118136,8 +117461,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947642",
       "address": "9990 E CHIRICAHUA PASS   SCOTTSDALE  85262",
-      "ownerName": "PLATT FAMILY REVOCABLE TRUST",
-      "ownerMailAddress": "10991 E OATMAN DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -118496,8 +117819,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21762022",
       "address": "9290 E THOMPSON PEAK PKWY  401 SCOTTSDALE  85255",
-      "ownerName": "SSKKP DC RANCH 401 LLC",
-      "ownerMailAddress": "2222 W PARKSIDE LN STE 124 PHOENIX AZ USA 85027",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -118789,8 +118110,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911631",
       "address": "37565 N 92ND PL   SCOTTSDALE  85262",
-      "ownerName": "WERTH PAMELA H",
-      "ownerMailAddress": "10540 E RANCH GATE RD SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -119133,8 +118452,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21755141",
       "address": "11087 E TROON MOUNTAIN DR   SCOTTSDALE  85255",
-      "ownerName": "KRISTINE E SUNTRUP QUALIFIED PERSONAL RESIDENCE TRUST/CRAIG M SUNTRUP QUALIFIED PERSONAL RESIDENCE T",
-      "ownerMailAddress": "13387 POINTE CONWAY DR SAINT LOUIS MO USA 63141",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -119470,8 +118787,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911634",
       "address": "37650 N 93RD ST   SCOTTSDALE  85262",
-      "ownerName": "WINTHROP FAMILY 1999 TRUST",
-      "ownerMailAddress": "37600 N 93RD ST SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -119815,8 +119130,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947913",
       "address": "41045 N 94TH ST   SCOTTSDALE  85262",
-      "ownerName": "HUISH PROPERTIES LLC",
-      "ownerMailAddress": "7511 GREENWOOD AVE N STE 325 SEATTLE WA USA 98103",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -120168,8 +119481,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21755172",
       "address": "11355 E YEARLING RD   SCOTTSDALE  85255",
-      "ownerName": "1810 W BONANZA DR LLC",
-      "ownerMailAddress": "1609 W MOLLY LN PHOENIX AZ USA 85085",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -120514,8 +119825,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21913198",
       "address": "11469 E SALERO DR   SCOTTSDALE  85262",
-      "ownerName": "MORTENSEN SIGNATURE HOMES OF ARIZONA LLC",
-      "ownerMailAddress": "PO BOX 132 FREEDOM WY USA 83120",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -120875,8 +120184,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17536038",
       "address": "7129 E GARY RD   SCOTTSDALE  85254",
-      "ownerName": "UNTHANK DONALD J/MARY A TR",
-      "ownerMailAddress": "6320 E REDFIELD SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -121166,8 +120473,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21764062",
       "address": "15847 N 115TH WAY   SCOTTSDALE  85255",
-      "ownerName": "DWORKIN LONNIE J/BLAIR",
-      "ownerMailAddress": "15029 N THOMPSON PEAK PKWY SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -121497,8 +120802,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776004",
       "address": "14421 E DESERT TORTOISE TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "DESERT TORTOISE 23 LLC/RAMA LAND 1 LLC",
-      "ownerMailAddress": "822 W RAWHIDE AVE GILBERT AZ USA 85233",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -121855,8 +121158,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776005",
       "address": "14433 E DESERT TORTOISE TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "GAMBINO FRANK/VITINA",
-      "ownerMailAddress": "30 TOURNAMENT DR N HAWTHORN WOODS IL USA 60047",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -122213,8 +121514,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776006",
       "address": "14445 E DESERT TORTOISE TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "DOMRES ROGER W",
-      "ownerMailAddress": "2003 HARBOR DR BISMARCK ND USA 58504",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -122570,8 +121869,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611331",
       "address": "10235 N FIRE CANYON    FOUNTAIN HILLS  85268",
-      "ownerName": "PRAEDIUM LLC",
-      "ownerMailAddress": "10305 N FIRE CANYON FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -122922,8 +122219,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16766026",
       "address": "4614 E DESERT COVE AVE   PHOENIX  85028",
-      "ownerName": "JERRY FAN AND LEI BAO LIVING TRUST",
-      "ownerMailAddress": "2940 BALMORAL RD MOUNTAIN BROOK AL USA 35223",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -123237,7 +122532,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-29",
       "lastSeen": "2026-12-16"
@@ -123245,8 +122539,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16766007",
       "address": "4613 E CHOLLA ST   PHOENIX  85028",
-      "ownerName": "ROBINS GRAHAM/CANDACE",
-      "ownerMailAddress": "398 SHALLOW SHORE RD BELLINGHAM WA USA 98229",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -123570,8 +122862,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16766010",
       "address": "4614 E SHANGRI LA RD   PHOENIX  85028",
-      "ownerName": "MILLER PAMELA J TR",
-      "ownerMailAddress": "4614 E SHANGRI LA RD PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -123890,8 +123180,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16766020",
       "address": "4701 E SHANGRI LA RD   PHOENIX  85028",
-      "ownerName": "KILEN UNDERSTAHL TRUST",
-      "ownerMailAddress": "4701 E SHANGRI LA RD PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -124210,8 +123498,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16766029",
       "address": "4702 E DESERT COVE AVE   PHOENIX  85028",
-      "ownerName": "R G AND M N TRUST",
-      "ownerMailAddress": "4702 E DESERT COVE AVE PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -124530,8 +123816,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16766003",
       "address": "4713 E CHOLLA ST   PHOENIX  85028",
-      "ownerName": "EDGERTON LIVING TRUST",
-      "ownerMailAddress": "4713 E CHOLLA ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -124850,8 +124134,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16766006",
       "address": "4625 E CHOLLA ST   PHOENIX  85028",
-      "ownerName": "HAYES TRUST",
-      "ownerMailAddress": "4625 E CHOLLA ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -125170,8 +124452,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16773008",
       "address": "4613 E DESERT COVE AVE   PHOENIX  85028",
-      "ownerName": "HELEN W MORGAN REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "4613 E DESERT COVE AVE PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -125491,8 +124771,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16812001H",
       "address": "4126 E VIA ESTRELLA    PHOENIX  85028",
-      "ownerName": "LAGERBLADE R MARK/CHRIS R",
-      "ownerMailAddress": "4126 E VIA ESTRELLA PHOENIX AZ USA 85023",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -125827,8 +125105,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16766022",
       "address": "4625 E SHANGRI LA RD   PHOENIX  85028",
-      "ownerName": "BOHNSACK BRIAN LEE/MARIE P TR",
-      "ownerMailAddress": "4625 E SHANGRI LA RD PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -126147,8 +125423,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16766011",
       "address": "4626 E SHANGRI LA RD   PHOENIX  85028",
-      "ownerName": "BAIN DIANE R",
-      "ownerMailAddress": "4626 E SHANGRI LA RD PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -126466,8 +125740,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16766009",
       "address": "4602 E SHANGRI LA RD   PHOENIX  85028",
-      "ownerName": "KULLUKIAN DANIEL V/LARA D",
-      "ownerMailAddress": "4602 E SHANGRI LA RD PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -126785,8 +126057,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21706012G",
       "address": "9815 E MARIPOSA GRANDE DR   SCOTTSDALE  85255",
-      "ownerName": "WRIGHT JESSE S/ELLEN MARIE",
-      "ownerMailAddress": "851 N 143RD CT OMAHA NE USA 68154",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -127119,8 +126389,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21732036E",
       "address": "12501 E COCHISE AVE   SCOTTSDALE  85259",
-      "ownerName": "MICHELE LOPOPOLO TESTAMENTARY TR/LOPOPOLO A",
-      "ownerMailAddress": "238 VAN SICKLEN ST BROOKLYN NY USA 11223",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -127431,8 +126699,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21116006A",
       "address": "36611 N 52ND ST   CAVE CREEK  85331",
-      "ownerName": "KIMBLE KENNETH P/MOLLY J",
-      "ownerMailAddress": "7171 N FORK RD SE SNOQUALMIE WA USA 98065",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -127743,8 +127009,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21616026B",
       "address": "6744 E JOEDAD TER   CAVE CREEK  85331",
-      "ownerName": "SPARKS JOE P & PAMELA L",
-      "ownerMailAddress": "7503 FIRST ST SCOTTSDALE AZ USA 85251",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -128068,8 +127332,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20217005",
       "address": "7708 E FLEMING SPRINGS RD   CAVE CREEK  85331",
-      "ownerName": "BORAK KEVIN W/YVONNE M",
-      "ownerMailAddress": "33214 N 12TH ST PHOENIX AZ USA 85085",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -128427,8 +127689,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21665248",
       "address": "8300 E DIXILETA DR  222 SCOTTSDALE  85266",
-      "ownerName": "SIGNATURE REAL ESTATE LLC",
-      "ownerMailAddress": "8300 E DIXILETA DR UNIT 222 SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -128719,8 +127979,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21707390",
       "address": "9369 E ADOBE DR   SCOTTSDALE  85255",
-      "ownerName": "GEORGOULIS STEPHEN W/LESLIE D TR",
-      "ownerMailAddress": "7647 E GOLD DUST AVE SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -129055,8 +128313,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947576",
       "address": "41864 N 103RD WAY   SCOTTSDALE  85262",
-      "ownerName": "WILKERSON BRIAN/JONI",
-      "ownerMailAddress": "10715 E TAMARISK WAY SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -129403,8 +128659,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21684110",
       "address": "27192 N 98TH WAY   SCOTTSDALE  85262",
-      "ownerName": "SPECTER SHANIN/TRACEY",
-      "ownerMailAddress": "1525 LOCUST ST 19TH FL PHILA PA USA 19102",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -129767,8 +129021,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947532",
       "address": "42328 N 105TH ST   SCOTTSDALE  85262",
-      "ownerName": "SELENE H GREENBAUM REVOCABLE TRUST",
-      "ownerMailAddress": "42286 N 105TH ST SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -130115,8 +129367,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947572",
       "address": "41622 N STONE CUTTER DR   SCOTTSDALE  85262",
-      "ownerName": "MEAGHER ENERGY COMPANY LLC",
-      "ownerMailAddress": "PO BOX 4782 ENGLEWOOD CO USA 80155",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -130475,8 +129725,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21913201",
       "address": "11421 E SALERO DR   SCOTTSDALE  85262",
-      "ownerName": "FREED LIVING TRUST",
-      "ownerMailAddress": "11433 E SALERO DR SCOTTSDALE AZ USA 85262-3810",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -130834,8 +130082,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21673046",
       "address": "29037 N 106TH WAY   SCOTTSDALE  85262",
-      "ownerName": "DOROTHY METZGER LIVING TRUST",
-      "ownerMailAddress": "11638 N 40TH PL PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -131193,8 +130439,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947202",
       "address": "11073 E TAMARISK WAY   SCOTTSDALE  85262",
-      "ownerName": "MORTENSEN SIGNATURE HOMES OF ARIZONA LLC",
-      "ownerMailAddress": "PO BOX 132 FREEDOM WY USA 83120",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -131553,8 +130797,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21665267",
       "address": "8300 E DIXILETA DR  241 SCOTTSDALE  85266",
-      "ownerName": "ERICKSON JOHN/ROXANE/JOANNE",
-      "ownerMailAddress": "2820 E TRACY LN UNIT 3 PHOENIX AZ USA 85032",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -131836,8 +131078,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960628",
       "address": "37626 N 104TH PL   SCOTTSDALE  85262",
-      "ownerName": "CINDY-SUZANNE HESSELROTH LIVING TRUST",
-      "ownerMailAddress": "37626 N 104TH PL SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -132195,8 +131435,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21708169",
       "address": "20764 N 103RD PL   SCOTTSDALE  85255",
-      "ownerName": "DEVELO GROUP LLC",
-      "ownerMailAddress": "1204 SUNCAST LN STE 4 EL DORADO HILLS CA USA 95762",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -132554,8 +131792,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911848",
       "address": "10333 E JOY RANCH RD   SCOTTSDALE  85262",
-      "ownerName": "BRENT AND MARGARET DONAHOO JOINT REVOCABLE TRUST",
-      "ownerMailAddress": "10389 E CELESTIAL DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -132913,8 +132149,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947984",
       "address": "41102 N 95TH ST   SCOTTSDALE  85262",
-      "ownerName": "WENDORF ALAN W/SUZANNE M",
-      "ownerMailAddress": "293 E ARBORETUM CIR WHEATON IL USA 60189",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -133261,8 +132495,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947563",
       "address": "41660 N 102ND WAY   SCOTTSDALE  85262",
-      "ownerName": "BRIEDEN KAREN E TR",
-      "ownerMailAddress": "700 N RIVERSIDE AVE ST CLAIR MI USA 48079",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -133620,8 +132852,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947457",
       "address": "42086 N 107TH PL   SCOTTSDALE  85262",
-      "ownerName": "SILVERMAN-LADGE COMMUNITY PROPERTY TRUST",
-      "ownerMailAddress": "10267 E OLD TRAIL RD SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -133943,8 +133173,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956324",
       "address": "10594 E PALO BREA DR   SCOTTSDALE  85262",
-      "ownerName": "DOUGLAS J WOODS GST TRUST",
-      "ownerMailAddress": "10602 E PALO BREA DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -134294,8 +133522,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21732037G",
       "address": "12549 E COCHISE DR   SCOTTSDALE  85259",
-      "ownerName": "12549 COCHISE LLC",
-      "ownerMailAddress": "15 MAREMMA LN LADERA RANCH CA USA 92694",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -134618,8 +133844,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911858",
       "address": "10213 E JOY RANCH RD   SCOTTSDALE  85262",
-      "ownerName": "ROSENBLEDT PIE TRUST",
-      "ownerMailAddress": "10 SANTA GINA CT HILLSBOROUGH CA USA 94010",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -134979,8 +134203,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947914",
       "address": "40949 N 94TH ST   SCOTTSDALE  85262",
-      "ownerName": "HUISH PROPERTIES LLC",
-      "ownerMailAddress": "7511 GREENWOOD AVE N STE 325 SEATTLE WA USA 98103",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -135333,8 +134555,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956130",
       "address": "10685 E PALO BREA DR   SCOTTSDALE  85262",
-      "ownerName": "ART47 LLC",
-      "ownerMailAddress": "10705 E PALO BREA DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -135683,8 +134903,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956423",
       "address": "40853 N 108TH WAY   SCOTTSDALE  85262",
-      "ownerName": "FREEMAN DAVID/STEWART-FREEMAN JANE ELLEN",
-      "ownerMailAddress": "40815 N 108TH WAY SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -136041,8 +135259,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947368",
       "address": "41987 N 109TH PL   SCOTTSDALE  85262",
-      "ownerName": "RW15 TRUST",
-      "ownerMailAddress": "10999 E MARIOLA WAY SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -136389,8 +135605,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17617579",
       "address": "15633 E EAGLE VIEW CT   FOUNTAIN HILLS  85268",
-      "ownerName": "AXLUND FAMILY LIVING TRUST",
-      "ownerMailAddress": "13235 N VERDE RIVER DR STE 1 PMB 394 FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -136724,8 +135938,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113218",
       "address": "",
-      "ownerName": "SNIATYNSKY KEVIN/KELLY",
-      "ownerMailAddress": "1632 PENNY LN BARTLETT IL USA 60103",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -137058,8 +136270,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128186C",
       "address": "",
-      "ownerName": "CRAIG D HARRISON REVOCABLE TRUST",
-      "ownerMailAddress": "PO BOX 399 TIMNATH CO USA 80547",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -137383,8 +136593,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128158",
       "address": "35032 N EL SENDERO RD   CAVE CREEK  85331",
-      "ownerName": "BREGMAN DAVID I",
-      "ownerMailAddress": "4702 E RANCHO LAREDO DR CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -137715,8 +136923,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128112",
       "address": "35023 N CHINO LN   CAVE CREEK  85331",
-      "ownerName": "ELIZABETH H SCHMIDT REVOCABLE TRUST",
-      "ownerMailAddress": "107 HILLSHIRE DR INVERNESS IL USA 60010",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -138049,8 +137255,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626165",
       "address": "8315  CAREFREE DR   CAREFREE  85377",
-      "ownerName": "PLATT FAMILY REVOCABLE TRUST",
-      "ownerMailAddress": "10991 E OATMAN DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -138399,8 +137603,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21623023",
       "address": "38201 N RISING SUN RD   CAREFREE  85377",
-      "ownerName": "RANDY T KOHLTFARBER AND JOSETTE KOHLTFARBER REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "36444 S US HWY 85 LOT 6 BUCKEYE AZ USA 85326",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -138762,8 +137964,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16773022",
       "address": "4637 E CLINTON ST   PHOENIX  85028",
-      "ownerName": "FASSETT FAMILY LIVING TRUST",
-      "ownerMailAddress": "4637 E CLINTON ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -139090,8 +138290,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16773025",
       "address": "4601 E CLINTON ST   PHOENIX  85028",
-      "ownerName": "EISWERTH DAVID J/KAREN S",
-      "ownerMailAddress": "4601 E CLINTON ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -139417,8 +138615,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16766024",
       "address": "4601 E SHANGRI LA RD   PHOENIX  85028",
-      "ownerName": "TUNG FAMILY TRUST",
-      "ownerMailAddress": "4601 E SHANGRI LA RD PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -139737,8 +138933,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16773006",
       "address": "4637 E DESERT COVE AVE   PHOENIX  85028",
-      "ownerName": "BRIMHALL BRET A/JILL P",
-      "ownerMailAddress": "4637 E DESERT COVE AVE PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -140057,8 +139251,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16772008",
       "address": "4549 E BECKER LN   PHOENIX  85028",
-      "ownerName": "ROSINSKI MARY ELLEN",
-      "ownerMailAddress": "4549 E BECKER LN PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -140417,8 +139609,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16772009",
       "address": "4544 E BECKER LN   PHOENIX  85028",
-      "ownerName": "COMUS LOUIS F JR & PATRICIA A",
-      "ownerMailAddress": "4544 E BECKER LN PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -140765,8 +139955,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16772017",
       "address": "4525 E MERCER LN   PHOENIX  85028",
-      "ownerName": "PIRMANN ROBERT J/LAURIE E",
-      "ownerMailAddress": "4525 E MERCER LN PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -141091,8 +140279,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16772018",
       "address": "4535 E MERCER LN   PHOENIX  85028",
-      "ownerName": "UP SQUIRREL LIVING TRUST",
-      "ownerMailAddress": "4535 E MERCER LN PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -141417,8 +140603,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16772016",
       "address": "4515 E MERCER LN   PHOENIX  85028",
-      "ownerName": "BRADLEY T ROWLAND AND LINDA D ROWLAND LIVING TRUST",
-      "ownerMailAddress": "4515 E MERCER LN PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -141743,8 +140927,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16766013",
       "address": "4702 E SHANGRI LA RD   PHOENIX  85028",
-      "ownerName": "CHRISTOFARO GLEN S/JEWETT CONSTANCE M",
-      "ownerMailAddress": "7445 E EAGLE CREST DR UNIT 1094 MESA AZ USA 85207",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -142063,8 +141245,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16773005A",
       "address": "4701 E DESERT COVE AVE   PHOENIX  85028",
-      "ownerName": "GILL VEENU/SINGH RANJET",
-      "ownerMailAddress": "5422 MURIEL ST SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -142383,8 +141563,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16773007",
       "address": "4625 E DESERT COVE AVE   PHOENIX  85028",
-      "ownerName": "MUSACCHIA LISA A",
-      "ownerMailAddress": "4625 E DESERT COVE AVE PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -142703,8 +141881,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911353",
       "address": "38444 N CHARLES B MACDONALD RD   SCOTTSDALE  85262",
-      "ownerName": "PETTEE HAROLD F III",
-      "ownerMailAddress": "906 MOUND AVE SOUTH PASADENA CA USA 91030",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -143063,8 +142239,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21620021D",
       "address": "7835 E CRISSCROSS WAY   CAVE CREEK  85331",
-      "ownerName": "PENN HEATHER/KURT",
-      "ownerMailAddress": "8101 E CAREFREE DR UNIT 5390 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -143397,8 +142571,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21651308",
       "address": "8538 E EAGLE FEATHER RD   SCOTTSDALE  85266",
-      "ownerName": "CENFIN LLC",
-      "ownerMailAddress": "141 W JACKSON BLVD STE 500 CHICAGO IL USA 60604",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -143747,8 +142919,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956373",
       "address": "10995 E FORTUNA DR   SCOTTSDALE  85262",
-      "ownerName": "NELSON MARINA ALEX/MICHAEL W",
-      "ownerMailAddress": "10995 E FORTUNA DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -144079,8 +143249,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21913062",
       "address": "41556 N 112TH PL   SCOTTSDALE  85262",
-      "ownerName": "LORAND SPYERS-DURAN 2012 REVOCABLE TRUST",
-      "ownerMailAddress": "N68W29690 HARTLING RD HARTLAND WI USA 53029",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -144440,8 +143608,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947678",
       "address": "41917 N 101ST PL   SCOTTSDALE  85262",
-      "ownerName": "D427 LLC",
-      "ownerMailAddress": "5001 JOHNSON RD LINCOLN NE USA 68516",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -144789,8 +143955,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21647339",
       "address": "8466 E NIGHTINGALE STAR DR   SCOTTSDALE  85266",
-      "ownerName": "JACK EUGENE GIANNINI TRUST",
-      "ownerMailAddress": "22386 N FOXTAIL DR KILDEER IL USA 60047",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -145113,8 +144277,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21647340",
       "address": "8434 E NIGHTINGALE STAR DR   SCOTTSDALE  85266",
-      "ownerName": "GIANNINI JACK M/GINA",
-      "ownerMailAddress": "22386 N FOXTAIL DR KILDEER IL USA 60047",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -145437,8 +144599,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21673629",
       "address": "10590 E MARK LN   SCOTTSDALE  85262",
-      "ownerName": "FLYING JB TRUST",
-      "ownerMailAddress": "255 MOULTON LOOP JACKSON WY USA 83001",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -145795,8 +144955,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17413007E",
       "address": "6351 N CATTLE TRACK RD   SCOTTSDALE  85250",
-      "ownerName": "GONZALES BARNEY J",
-      "ownerMailAddress": "6349 N CATTLETRACK RD SCOTTSDALE AZ USA 85250",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -146151,8 +145309,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21913072",
       "address": "11284 E MARIOLA WAY   SCOTTSDALE  85262",
-      "ownerName": "RAPP VAN E",
-      "ownerMailAddress": "10111 RIVERSTONE DR PARKER CO USA 80134",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -146502,8 +145658,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21959096",
       "address": "9720 E MADERA DR   SCOTTSDALE  85262",
-      "ownerName": "JOHN AND DEANNA HATHAWAY FAMILY TRUST",
-      "ownerMailAddress": "9744 E MADERA DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -146861,8 +146015,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21913153",
       "address": "11348 E APACHE VISTAS DR   SCOTTSDALE  85262",
-      "ownerName": "SO CHOUDETH/SONN ARYA",
-      "ownerMailAddress": "6623 W KRISTAL WY GLENDALE AZ USA 85308",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -147221,8 +146373,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21913130",
       "address": "11229 E MESQUITE DR   SCOTTSDALE  85262",
-      "ownerName": "PLATT FAMILY REVOCABLE TRUST",
-      "ownerMailAddress": "10991 E OATMAN DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -147581,8 +146731,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21726968",
       "address": "9985 E CHARTER OAK RD   SCOTTSDALE  85260",
-      "ownerName": "DBC TRUST",
-      "ownerMailAddress": "9979 E CHARTER OAK RD SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -147903,8 +147051,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21729960B",
       "address": "12183 N 98TH ST   SCOTTSDALE  85260",
-      "ownerName": "ANDERSON STEPHEN/VERONICA",
-      "ownerMailAddress": "9845 E CACTUS RD SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -148224,8 +147370,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956215",
       "address": "10848 E PROSPECT POINT DR   SCOTTSDALE  85262",
-      "ownerName": "ZBURLEA LUCIAN/LIDIA",
-      "ownerMailAddress": "10848 E PROSPECT POINT DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -148570,8 +147714,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21762085",
       "address": "9290 E THOMPSON PEAK PKWY  464 SCOTTSDALE  85255",
-      "ownerName": "COYLE 2022 IRREVOCABLE TRUST",
-      "ownerMailAddress": "7475 E GAINEY RANCH RD UNIT 15 SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -148853,8 +147995,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947159",
       "address": "11096 E MARIOLA WAY   SCOTTSDALE  85262",
-      "ownerName": "LEWIS LAURA A",
-      "ownerMailAddress": "11096 E MARIOLA WAY SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -149202,8 +148342,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947917",
       "address": "40806 N 94TH ST   SCOTTSDALE  85262",
-      "ownerName": "JUDY A JONES TRUST",
-      "ownerMailAddress": "8 CEDAR CHINE ASHEVILLE NC USA 288033048",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -149551,8 +148689,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956389",
       "address": "41504 N 109TH PL   SCOTTSDALE  85262",
-      "ownerName": "DESERT VIEW CONTRACTORS LLC/SFARCIOC IOAN/CRISTINA",
-      "ownerMailAddress": "9533 W JJ RANCH RD PEORIA AZ USA 85383",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -149897,8 +149033,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21913086",
       "address": "11351 E HONEY MESQUITE DR   SCOTTSDALE  85262",
-      "ownerName": "BORKAN CHARLES J/CARLA A TR",
-      "ownerMailAddress": "41690 N 113TH PL SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -150256,8 +149390,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21913053",
       "address": "11217 E MARIOLA WAY   SCOTTSDALE  85262",
-      "ownerName": "DAVID A KOCH REVOCABLE TRUST/BARBARA G KOCH R",
-      "ownerMailAddress": "505 N HIGHWAY 169 STE 595 PLYMOUTH MN USA 55441",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -150608,8 +149740,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947365",
       "address": "11011 E FALLING STAR DR   SCOTTSDALE  85262",
-      "ownerName": "RANEE JACOBUS 2012 SP LIFE ACCESS REM GST TR",
-      "ownerMailAddress": "8622 FRENCH CURV EDEN PRAIRIE MN USA 55347",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -150968,8 +150098,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21913056",
       "address": "41836 N 112TH PL   SCOTTSDALE  85262",
-      "ownerName": "JOHN F EDWARDS JR TRUST/EDWARDS CARLA",
-      "ownerMailAddress": "8633 EDWARDS RD GENESEO IL USA 61254",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -151328,8 +150456,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17614546",
       "address": "12048 N EAGLE RIDGE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "HILLTOP 66 LLC",
-      "ownerMailAddress": "11111 N SCOTTSDALE RD STE 205M SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -151662,8 +150788,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956598",
       "address": "10157 E VENADO TRL   SCOTTSDALE  85262",
-      "ownerName": "HOFFMAN FAMILY 2020 TRUST",
-      "ownerMailAddress": "120 ALEXANDER MCGREGOR RD PAWTUCKET RI USA 028613714",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -152021,8 +151145,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21762087",
       "address": "9290 E THOMPSON PEAK PKWY  466 SCOTTSDALE  85255",
-      "ownerName": "WADE MICHAEL",
-      "ownerMailAddress": "22620 N LA SENDA DR SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -152304,8 +151426,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21913156",
       "address": "11384 E APACHE VISTAS DR   SCOTTSDALE  85262",
-      "ownerName": "MAIKAI AINA HOLDINGS LLC/FUND I LUMPTUR LLC",
-      "ownerMailAddress": "4009 E DESERT CREST  DR PARADISE VALLEY AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -152664,8 +151784,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21702285",
       "address": "26505 N 108TH WAY   SCOTTSDALE  85255",
-      "ownerName": "BARBA JULIE",
-      "ownerMailAddress": "26525 N 108TH WAY SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -153022,8 +152140,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947497",
       "address": "10855 E FALLING STAR DR   SCOTTSDALE  85262",
-      "ownerName": "KATHRYN S CAWMAN 2011 OPRT/CAWMAN GEORGE W JR",
-      "ownerMailAddress": "2485 PARKWOOD DR GREEN BAY WI USA 54304",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -153356,8 +152472,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21147027A",
       "address": "",
-      "ownerName": "SC FULLERTON PROPERTIES LLC",
-      "ownerMailAddress": "10850 WILSHIRE BLVD STE 1250 LOS ANGELES CA USA 90024",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -153720,8 +152834,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20708524A",
       "address": "3434 W THUNDERBIRD RD   PHOENIX  85053",
-      "ownerName": "FRANCIS & SONS I LLC",
-      "ownerMailAddress": "16414 N 91ST ST STE 102 SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -154036,7 +153148,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-20",
       "lastSeen": "2026-12-16"
@@ -154044,8 +153155,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20325527",
       "address": "2413 W ESPARTERO WAY   PHOENIX  85086",
-      "ownerName": "WHISTLE STOP PROPERTIES LLC/T & E PROPERTIES LLC",
-      "ownerMailAddress": "105 LYNDALE ST GLENDIVE MT USA 59330",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -154397,7 +153506,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-12-16"
@@ -154405,8 +153513,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21309001S",
       "address": "2112 E QUAIL AVE   PHOENIX  85024",
-      "ownerName": "MIDWEST ROOTS LLC",
-      "ownerMailAddress": "27224 N 65TH PL SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -154746,7 +153852,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-12-16"
@@ -154754,8 +153859,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20325678",
       "address": "2547 W PRAIANO WAY   PHOENIX  85086",
-      "ownerName": "HOBACK CLINTON L",
-      "ownerMailAddress": "9668 S GRANDVIEW DR TEMPE AZ USA 85284",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -155114,8 +154217,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20816428",
       "address": "14822 N 15TH DR   PHOENIX  85023",
-      "ownerName": "OLAUGHLIN RICHARD JR/MARILYN",
-      "ownerMailAddress": "1 HIDDEN LAKE DR NORTH BRUNSWICK NJ USA 08902",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -155475,8 +154576,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20325681",
       "address": "2517 W PRAIANO WAY   PHOENIX  85086",
-      "ownerName": "MADISON TRUST COMPANY",
-      "ownerMailAddress": "33550 N DOVE LAKES DR CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -155828,7 +154927,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-16"
@@ -155836,8 +154934,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20325687",
       "address": "36011 N 24TH AVE   PHOENIX  85086",
-      "ownerName": "JOY FAMILY TRUST",
-      "ownerMailAddress": "38710 N NATIONAL TRL ANTHEM AZ USA 85086",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -156189,7 +155285,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-12-16"
@@ -156197,8 +155292,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20325688",
       "address": "36021 N 24TH AVE   PHOENIX  85086",
-      "ownerName": "SBH SUGAR PINE LLC",
-      "ownerMailAddress": "10122 W WESTWIND DR PEORIA AZ USA 85383",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -156550,7 +155643,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16"
@@ -156558,8 +155650,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20816007H",
       "address": "1972 W THUNDERBIRD RD  190 PHOENIX  85023",
-      "ownerName": "ACTION TREE LOW INCOME HOUSING ALLIANCE INC",
-      "ownerMailAddress": "1271 ACACIA  AVE SACRAMENTO CA USA 95815",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -156620,7 +155710,7 @@ window.PHX_LAND_LEADS = {
         "9 other vacant lots within 0.2 mi \u2014 pocket that could assemble",
         "owner's mailing address is out of state (absentee)",
         "held in a trust/estate/LLC \u2014 often more open to an offer",
-        "owner unlikely to sell (government/utility/school/church/HOA/builder/institution): ACTION TREE LOW INCOME HOUSING ALLIANCE INC (-25 pts)"
+        "owner unlikely to sell (government/utility/school/church/HOA/builder/institution): this owner (-25 pts)"
       ],
       "comps": [],
       "valuation": null,
@@ -156846,16 +155936,14 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-16",
+      "ownerUnlikely": true
     },
     {
       "apn": "21150014F",
       "address": "38405 N 17TH AVE   PHOENIX  85086",
-      "ownerName": "CARTS REVOCABLE TRUST",
-      "ownerMailAddress": "11144 W COCO PL LITTLETON CO USA 80127",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -157205,7 +156293,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-12-16"
@@ -157213,8 +156300,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16619002A",
       "address": "1834 E SYLVIA ST   PHOENIX  85022",
-      "ownerName": "SAPO PROPERTIES L L C",
-      "ownerMailAddress": "23863 N 73RD LN PEORIA AZ USA 85383",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -157523,7 +156608,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-12-16"
@@ -157531,8 +156615,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "15901284",
       "address": "13226 N 14TH WAY   PHOENIX  85022",
-      "ownerName": "SHENANDOAH RANGE LLC",
-      "ownerMailAddress": "10769 N 104TH PL SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -157841,7 +156923,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-12-16"
@@ -157849,8 +156930,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16643079",
       "address": "13638 N 18TH ST   PHOENIX  85022",
-      "ownerName": "MOUNTAIN OF SALVATION LLC",
-      "ownerMailAddress": "7255 W GOLDEN  LN PEORIA AZ USA 85345",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -158202,7 +157281,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-12-16"
@@ -158210,8 +157288,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20413001R",
       "address": "31200 N 22ND AVE   PHOENIX  85085",
-      "ownerName": "IRMGARD INVESTMENTS LLC",
-      "ownerMailAddress": "9089 N 82ND ST SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -158565,7 +157641,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-16"
@@ -158573,8 +157648,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20715022C",
       "address": "3845 W PARADISE LN   PHOENIX  85053",
-      "ownerName": "EARL DEAN KENNEDY FAMILY TRUST",
-      "ownerMailAddress": "5146 E PINCHOT PHOENIX AZ USA 85017",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -158879,7 +157952,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-16"
@@ -158887,8 +157959,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20816005S",
       "address": "14422 N 15TH DR   PHOENIX  85023",
-      "ownerName": "JAYACHANDRAN FAMILY TRUST",
-      "ownerMailAddress": "4212 E MARLETTE AVE PARADISE VALLEY AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -159233,7 +158303,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-16"
@@ -159241,8 +158310,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20604021E",
       "address": "22434 N 30TH AVE   PHOENIX  85027",
-      "ownerName": "VL FAMILY LP",
-      "ownerMailAddress": "1631 E SHARON DR PHOENIX AZ USA 85022",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -159595,7 +158662,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-20",
       "lastSeen": "2026-12-16"
@@ -159603,8 +158669,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16627018F",
       "address": "11610 N 25TH PL   PHOENIX  85028",
-      "ownerName": "MULVILLE MARY ELLEN",
-      "ownerMailAddress": "6116 S MONITOR AVE CHICAGO IL USA 60638",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -159937,8 +159001,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "15901318",
       "address": "1415 E VOLTAIRE AVE   PHOENIX  85022",
-      "ownerName": "J D GREENBAND LIV TR/D L GREENBAND LIV TR",
-      "ownerMailAddress": "4525 S 2300 E 200 HOLLADAY UT USA 84117",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -160253,8 +159315,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20325536",
       "address": "35755 N VIA TRAMONTO    PHOENIX  85086",
-      "ownerName": "BOYER RONALD C/PATTIE R TR",
-      "ownerMailAddress": "6090 W FORT RANCH RD FLAGSTAFF AZ USA 86001",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -160614,8 +159674,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16608196",
       "address": "13620 N 26TH PL   PHOENIX  85032",
-      "ownerName": "DACH PROPERTIES LLC",
-      "ownerMailAddress": "6741 E MILTON DR CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -160968,7 +160026,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-12-16"
@@ -160976,8 +160033,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21454006",
       "address": "2717 E FRIESS DR   PHOENIX  85032",
-      "ownerName": "ARANKI MERAI Y/MAYSOUN TR",
-      "ownerMailAddress": "4332 E BARWICK DR CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -161335,8 +160390,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20816269",
       "address": "14258 W PORT AU PRINCE LN   PHOENIX  85023",
-      "ownerName": "PAHUJA RAJENDRA/SAUBHAGYA TR",
-      "ownerMailAddress": "7559 W FIREBIRD DR GLENDALE AZ USA 85308",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -161696,8 +160749,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21124072C",
       "address": "33420 N 7TH ST   PHOENIX  85085",
-      "ownerName": "LE-HO LIVING TRUST",
-      "ownerMailAddress": "304 W 19TH ST LA CENTER WA USA 98629",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -162045,7 +161096,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-12-16"
@@ -162053,8 +161103,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16610050",
       "address": "13402 N 21ST PL   PHOENIX  85022",
-      "ownerName": "PARS COMMERCIAL HOLDINGS LLC",
-      "ownerMailAddress": "7904 E CHAPARRAL STE A110-439 SCOTTSDALE AZ USA 85250",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -162405,7 +161453,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-20",
       "lastSeen": "2026-12-16"
@@ -162413,8 +161460,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20323019P",
       "address": "3306 W RAMBLING RD   PHOENIX  85086",
-      "ownerName": "MORITZ PROPERTIES II LLC",
-      "ownerMailAddress": "5722 W ACOMA DR GLENDALE AZ USA 85306",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -162762,7 +161807,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-16"
@@ -162770,8 +161814,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20325619",
       "address": "35808 N 27TH AVE   PHOENIX  85086",
-      "ownerName": "YAMAGUCHI FAMILY LIVING TRUST",
-      "ownerMailAddress": "236 EAGLE LN SEDONA AZ USA 86336",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -163124,7 +162166,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16"
@@ -163132,8 +162173,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20325646",
       "address": "2610 W ESPARTERO WAY   PHOENIX  85086",
-      "ownerName": "RAKKAR FAMILY PROTECTION TRUST",
-      "ownerMailAddress": "26202 N 47TH DR GLENDALE AZ USA 85310",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -163486,7 +162525,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16"
@@ -163494,8 +162532,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20325680",
       "address": "2527 W PRAIANO WAY   PHOENIX  85086",
-      "ownerName": "GROZA BUDA REVOCABLE TRUST",
-      "ownerMailAddress": "2527 W PRAIANO WAY PHOENIX AZ USA 85086",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -163853,8 +162889,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20325689",
       "address": "36031 N 24TH AVE   PHOENIX  85086",
-      "ownerName": "CHARLES FAMILY TRUST",
-      "ownerMailAddress": "36031 N 24TH AVE PHOENIX AZ USA 85086",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -164213,8 +163247,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20325699",
       "address": "2506 W PRAIANO WAY   PHOENIX  85086",
-      "ownerName": "RTE GROUP LLC",
-      "ownerMailAddress": "7147 W SOFTWIND DR PEORIA AZ USA 85383",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -164567,7 +163599,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16"
@@ -164575,8 +163606,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20816431",
       "address": "1539 W SAINT MORITZ LN   PHOENIX  85023",
-      "ownerName": "BUTTERMORE/BIRK TRUST",
-      "ownerMailAddress": "20637 N 40TH DR GLENDALE AZ USA 85308",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -164915,7 +163944,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-20",
       "lastSeen": "2026-12-16"
@@ -164923,8 +163951,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21012013L",
       "address": "26509 N 9TH AVE   PHOENIX  85085",
-      "ownerName": "P & L FAMILY LIVING TRUST",
-      "ownerMailAddress": "913 W JOMAX RD PHOENIX AZ USA 85085",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -165277,7 +164303,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16"
@@ -165285,8 +164310,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21014036E",
       "address": "303 E JOMAX RD   PHOENIX  85085",
-      "ownerName": "MCCLENAGHAN FAMILY TRUST",
-      "ownerMailAddress": "303 E JOMAX RD PHOENIX AZ USA 85085",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -165646,8 +164669,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21324002",
       "address": "1310 E UNION HILLS DR   PHOENIX  85024",
-      "ownerName": "STONE MOUNTAIN PROPERTY OWNER LLC",
-      "ownerMailAddress": "17470 N PACESETTER WAY SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -165976,7 +164997,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16",
@@ -165988,8 +165008,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21326007C",
       "address": "2244 E BEHREND DR   PHOENIX  85024",
-      "ownerName": "C U L INCORPORATED",
-      "ownerMailAddress": "7280 E CAMINO SANTO SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -166328,7 +165346,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-19",
       "lastSeen": "2026-12-16"
@@ -166336,8 +165353,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21324013B",
       "address": "1423 E ROSEMONTE DR   PHOENIX  85024",
-      "ownerName": "STONE MOUNTAIN PROPERTY OWNER LLC",
-      "ownerMailAddress": "17470 N PACESETTER WAY SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -166666,7 +165681,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16",
@@ -166678,8 +165692,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21454004",
       "address": "13820 N 28TH ST   PHOENIX  85032",
-      "ownerName": "A J GILMAN IRREVOCABLE TRUST III/GILMAN SUSAN R",
-      "ownerMailAddress": "6250 N 40TH PL PARADISE VALLEY AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -167030,7 +166042,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-07",
       "lastSeen": "2026-12-16"
@@ -167038,8 +166049,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21454007",
       "address": "2703 E FRIESS DR   PHOENIX  85032",
-      "ownerName": "EN & AM LLC",
-      "ownerMailAddress": "PO BOX 5331 SCOTTSDALE AZ USA 85261",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -167378,7 +166387,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-12-16"
@@ -167386,8 +166394,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21454022",
       "address": "14211 N 27TH PL   PHOENIX  85032",
-      "ownerName": "MICHAEL J TING REVOCABLE TRUST",
-      "ownerMailAddress": "4702 W ELECTRA LN GLENDALE AZ USA 85310",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -167738,7 +166744,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-12-16"
@@ -167746,8 +166751,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21454043",
       "address": "14242 N 26TH PL   PHOENIX  85032",
-      "ownerName": "ZIEGLER LIVING TRUST",
-      "ownerMailAddress": "PO BOX 6589 SCOTTSDALE AZ USA 85261",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -168100,7 +167103,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16"
@@ -168108,8 +167110,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20413001S",
       "address": "31200 N 22ND AVE   PHOENIX  85085",
-      "ownerName": "SIMPATICO 8 SONORAN DESERT OWNER LLC",
-      "ownerMailAddress": "17470 N PACESETTER WAY SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -168462,7 +167462,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16"
@@ -168470,8 +167469,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16603004E",
       "address": "13225 N 34TH ST   PHOENIX  85032",
-      "ownerName": "FEDZIN ENTERPRISES LLC",
-      "ownerMailAddress": "PO BOX 7426 SURPRISE AZ USA 85374",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -168824,7 +167821,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16"
@@ -168832,8 +167828,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21408031C",
       "address": "2211 E ANGELA DR   PHOENIX  85022",
-      "ownerName": "29TH AVENUE HOLDINGS LLC",
-      "ownerMailAddress": "34522 N SCOTTSDALE RD STE 120-408 SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -169150,7 +168144,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16"
@@ -169158,8 +168151,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21455975",
       "address": "14352 N 30TH WAY   PHOENIX  85032",
-      "ownerName": "WINCHCOMB 8 LLC",
-      "ownerMailAddress": "6607 N SCOTTSDALE RD SUITE H100 SCOTTSDALE AZ USA 85250",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -169476,7 +168467,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16",
@@ -169488,8 +168478,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21455973",
       "address": "14344 N 30TH WAY   PHOENIX  85032",
-      "ownerName": "WINCHCOMB 8 LLC",
-      "ownerMailAddress": "6607 N SCOTTSDALE RD SUITE H100 SCOTTSDALE AZ USA 85250",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -169806,7 +168794,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16",
@@ -169818,8 +168805,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21455974",
       "address": "14348 N 30TH WAY   PHOENIX  85032",
-      "ownerName": "WINCHCOMB 8 LLC",
-      "ownerMailAddress": "6607 N SCOTTSDALE RD SUITE H100 SCOTTSDALE AZ USA 85250",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -170136,7 +169121,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16",
@@ -170148,8 +169132,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21455979",
       "address": "14349 N 30TH WAY   PHOENIX  85032",
-      "ownerName": "WINCHCOMB 8 LLC",
-      "ownerMailAddress": "6607 N SCOTTSDALE RD SUITE H100 SCOTTSDALE AZ USA 85250",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -170466,7 +169448,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16",
@@ -170478,8 +169459,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21455980",
       "address": "14345 N 30TH WAY   PHOENIX  85032",
-      "ownerName": "WINCHCOMB 8 LLC",
-      "ownerMailAddress": "6607 N SCOTTSDALE RD SUITE H100 SCOTTSDALE AZ USA 85250",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -170796,7 +169775,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16",
@@ -170808,8 +169786,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21455978",
       "address": "14353 N 30TH WAY   PHOENIX  85032",
-      "ownerName": "WINCHCOMB 8 LLC",
-      "ownerMailAddress": "6607 N SCOTTSDALE RD SUITE H100 SCOTTSDALE AZ USA 85250",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -171126,7 +170102,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16",
@@ -171138,8 +170113,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21455976",
       "address": "14356 N 30TH WAY   PHOENIX  85032",
-      "ownerName": "WINCHCOMB 8 LLC",
-      "ownerMailAddress": "6607 N SCOTTSDALE RD SUITE H100 SCOTTSDALE AZ USA 85250",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -171456,7 +170429,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16",
@@ -171468,8 +170440,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21455977",
       "address": "14357 N 30TH WAY   PHOENIX  85032",
-      "ownerName": "WINCHCOMB 8 LLC",
-      "ownerMailAddress": "6607 N SCOTTSDALE RD SUITE H100 SCOTTSDALE AZ USA 85250",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -171786,7 +170756,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16",
@@ -171798,8 +170767,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21399006C",
       "address": "1690 E BEARDSLEY RD   PHOENIX  85024",
-      "ownerName": "HELMS PAULA/HALL SHAWN",
-      "ownerMailAddress": "10033 LAKE DR MECOSTA MI USA 49332",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -172134,8 +171101,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16610001",
       "address": "2005 E SHARON DR   PHOENIX  85022",
-      "ownerName": "COMPLETE PROPERTY SOLUTIONS LLC",
-      "ownerMailAddress": "1631 E SHARON DR PHOENIX AZ USA 85022",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -172486,7 +171451,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-20",
       "lastSeen": "2026-12-16"
@@ -172494,8 +171458,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16617002X",
       "address": "12644 N 18TH ST   PHOENIX  85022",
-      "ownerName": "HOPEFULL ONE LLC",
-      "ownerMailAddress": "2509 E BARBED WIRE PASS PHOENIX AZ USA 85024",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -172837,7 +171799,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-20",
       "lastSeen": "2026-12-16"
@@ -172845,8 +171806,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16618039",
       "address": "1734 E THUNDERBIRD RD   PHOENIX  85022",
-      "ownerName": "EAGLE CREST ASSOC",
-      "ownerMailAddress": "2813 E CAMELBACK RD 410 PHOENIX AZ USA 85016",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -172907,7 +171866,7 @@ window.PHX_LAND_LEADS = {
         "held in a trust/estate/LLC \u2014 often more open to an offer",
         "held 41+ years \u2014 likely low or no debt on the land",
         "comps value ~+61% vs assessed, rank 169/531 (+10 pts)",
-        "owner unlikely to sell (government/utility/school/church/HOA/builder/institution): EAGLE CREST ASSOC (-25 pts)"
+        "owner unlikely to sell (government/utility/school/church/HOA/builder/institution): this owner (-25 pts)"
       ],
       "comps": [
         {
@@ -173188,16 +172147,14 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-16",
+      "ownerUnlikely": true
     },
     {
       "apn": "20325685",
       "address": "2413 W PRAIANO WAY   PHOENIX  85086",
-      "ownerName": "JOY RAYMOND F JR",
-      "ownerMailAddress": "38710 N NATIONAL TRL ANTHEM AZ USA 85086",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -173555,8 +172512,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20816438",
       "address": "15026 N 15TH DR   PHOENIX  85023",
-      "ownerName": "WALSH EMMETT/THOMAS",
-      "ownerMailAddress": "28236 N 68TH ST CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -173890,8 +172845,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21411894",
       "address": "18055 N 14TH PL   PHOENIX  85022",
-      "ownerName": "NUNEZ-RODRIGUEZ LIVING TRUST/PRATS GISELIA",
-      "ownerMailAddress": "3015 E GELDING DR PHOENIX AZ USA 85032",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -174242,7 +173195,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16"
@@ -174250,8 +173202,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21411917",
       "address": "18249 N 13TH PL   PHOENIX  85022",
-      "ownerName": "INDER JIT VERMA REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "32009 N 16TH AVE PHOENIX AZ USA 85085",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -174602,7 +173552,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16",
@@ -174614,8 +173563,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21411918",
       "address": "18241 N 13TH PL   PHOENIX  85022",
-      "ownerName": "INDER JIT VERMA REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "32009 N 16TH AVE PHOENIX AZ USA 85085",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -174966,7 +173913,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16",
@@ -174978,8 +173924,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21454005",
       "address": "13834 N 28TH ST   PHOENIX  85032",
-      "ownerName": "SHS-SS INVESTMENTS LLC",
-      "ownerMailAddress": "5730 ECHO CANYON DR PHOENIX AZ USA 85018",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -175330,7 +174274,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-07",
       "lastSeen": "2026-12-16"
@@ -175338,8 +174281,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21454042",
       "address": "14241 N 26TH PL   PHOENIX  85032",
-      "ownerName": "GERARD W AND DARLA K SCHNEIDER TRUST",
-      "ownerMailAddress": "2114 E LAWRENCE RD PHOENIX AZ USA 85016",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -175690,7 +174631,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-12-16"
@@ -175698,8 +174638,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21434036C",
       "address": "13701 N 37TH ST   PHOENIX  85032",
-      "ownerName": "BILL AND LINDA BURROWS TRUST",
-      "ownerMailAddress": "14406 N 26TH PL PHOENIX AZ USA 85032",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -176016,7 +174954,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16"
@@ -176024,8 +174961,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20325350",
       "address": "35102 N 25TH AVE   PHOENIX  85086",
-      "ownerName": "TRUONG MUOI/LA MANDA VAN",
-      "ownerMailAddress": "17368 VIA MELINA SAN LORENZO CA USA 94580",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -176358,8 +175293,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20325645",
       "address": "35810 N 26TH AVE   PHOENIX  85086",
-      "ownerName": "LOERA JESUS/JACQUELINE AYERIN",
-      "ownerMailAddress": "1040 CRESTMONT LN KYLE TX USA 78640",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -176718,8 +175651,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21447850",
       "address": "13047 N 17TH PL   PHOENIX  85022",
-      "ownerName": "DADIREDDY KALYAN C/PRIYADARSHINI",
-      "ownerMailAddress": "12009 SW 30TH AVE GAINESVILLE FL USA 32608",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -177042,8 +175973,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20816427",
       "address": "14802 N 15TH DR   PHOENIX  85023",
-      "ownerName": "OLAUGHLIN RICHARD LAWRENCE JR",
-      "ownerMailAddress": "45 CYPRESS LN WEST CREEK NJ USA 08092",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -177402,8 +176331,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21215879",
       "address": "2330 E CHARLENE PL   PHOENIX  85024",
-      "ownerName": "WILSON PRESTON JON/KELLY ANN",
-      "ownerMailAddress": "2648 FALCON RIDGE WAY LEHI UT USA 84043",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -177763,8 +176690,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16619010",
       "address": "1919 E LARKSPUR DR   PHOENIX  85022",
-      "ownerName": "ORTIZ ISMAEL",
-      "ownerMailAddress": "7173 N 51ST AVE UNIT A GLENDALE AZ USA 85301",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -178083,8 +177008,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20325684",
       "address": "2423 W PRAIANO WAY   PHOENIX  85086",
-      "ownerName": "MURDAUGH RUSSELL R",
-      "ownerMailAddress": "2507 W PRAIANO WAY PHOENIX AZ USA 85086",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -178442,8 +177365,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21308006H",
       "address": "20619 N 20TH ST   PHOENIX  85024",
-      "ownerName": "BELL CLARENCE WAYNE/CATHERINE W",
-      "ownerMailAddress": "7077 E WILDCAT DR SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -178802,8 +177723,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20323016F",
       "address": "37017 N 33RD AVE   PHOENIX  85086",
-      "ownerName": "MICHAEL AND GINA WARNER TRUST",
-      "ownerMailAddress": "PO BOX 291 FERNDALE CA USA 95536",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -179150,7 +178069,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-07",
       "lastSeen": "2026-12-16"
@@ -179158,8 +178076,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21013007",
       "address": "25804 N 5TH AVE   PHOENIX  85085",
-      "ownerName": "DAVID AND DANA CRUZ JOINT REVOCABLE TRUST",
-      "ownerMailAddress": "3852 N CLARK WOLVERINE RD PALMER AK USA 99645",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -179460,7 +178376,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16"
@@ -179468,8 +178383,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21150017E",
       "address": "1729 W TANYA TRL   PHOENIX  85086",
-      "ownerName": "SMITH EILEEN JOYCE ESTATE OF",
-      "ownerMailAddress": "1729 W TANYA RD PHOENIX AZ USA 850867311",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -179793,7 +178706,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16"
@@ -179801,8 +178713,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21153007C",
       "address": "35007 N 7TH AVE   PHOENIX  85086",
-      "ownerName": "WILLIAM L KING REVOCABLE TRUST/MANKIN JOHN W/CINDY/MYERS RICK/KAREN/ETAL",
-      "ownerMailAddress": "190 N MAIN ST SHERIDAN WY USA 82801",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -180149,7 +179059,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16"
@@ -180157,8 +179066,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21153013G",
       "address": "35012 N 3RD AVE   PHOENIX  85086",
-      "ownerName": "PREMIER DESERT HILLS HOLDINGS LLC",
-      "ownerMailAddress": "1931 CORDOVA RD STE 220 FORT LAUDERDALE FL USA 33316",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -180505,7 +179412,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16"
@@ -180513,8 +179419,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21174118C",
       "address": "33315 N 10TH ST   PHOENIX  85085",
-      "ownerName": "SCOTT A AND KAREN L MCLEOD LIVING TRUST",
-      "ownerMailAddress": "PO BOX 870570 WASILLA AK USA 99687",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -180861,7 +179765,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-12-16"
@@ -180869,8 +179772,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21174107N",
       "address": "1222 E OLD  W  PHOENIX  85085",
-      "ownerName": "STEPHEN SILLER TUNNEL TO TOWERS FOUNDATION",
-      "ownerMailAddress": "2361 HYLAN BLVD STATEN ISLAND NY USA 10306",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -181217,7 +180118,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-12-16"
@@ -181225,8 +180125,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21169170",
       "address": "1730 E NEW RIVER RD   PHOENIX  85086",
-      "ownerName": "KEEGANS KEEP LLC",
-      "ownerMailAddress": "798 COUNTY ROAD 217 DURANGO CO USA 81303",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -181576,7 +180474,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16"
@@ -181584,8 +180481,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21169189D",
       "address": "1722 E LONG RIFLE RD   PHOENIX  85086",
-      "ownerName": "PETITT FAMILY REVOCABLE TRUST",
-      "ownerMailAddress": "23053 63RD ST E BUCKLEY WA USA 98321",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -181934,7 +180829,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16"
@@ -181942,8 +180836,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21169189C",
       "address": "1682 E LONG RIFLE RD   PHOENIX  85086",
-      "ownerName": "KURT A WILSON LIVING TRUST",
-      "ownerMailAddress": "23053 63RD ST E BUCKLEY WA USA 98321",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -182293,7 +181185,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-16"
@@ -182301,8 +181192,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16610029",
       "address": "13408 N 22ND ST   PHOENIX  85022",
-      "ownerName": "GREEN JAMES E/GREENE ROBERT W W/GARY P",
-      "ownerMailAddress": "13407 N CAVE CREEK RD PHOENIX AZ USA 85022",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -182625,8 +181514,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16643010",
       "address": "1718 E CAMINO DEL SANTO    PHOENIX  85022",
-      "ownerName": "PETERSON CRAIG",
-      "ownerMailAddress": "1718 E CAMINO DEL SANTO PHOENIX AZ USA 85022",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -182949,8 +181836,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16641032",
       "address": "13410 N 18TH PL   PHOENIX  85022",
-      "ownerName": "HILL CLEVE/CAROL",
-      "ownerMailAddress": "13409 N 18TH PL PHOENIX AZ USA 85022",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -183273,8 +182158,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20325608",
       "address": "2307 W VILLA CASANDRA DR   PHOENIX  85086",
-      "ownerName": "SARBOLANDI KAMRAN/LUPE C",
-      "ownerMailAddress": "17448 N 33RD LN PHOENIX AZ USA 85053",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -183607,8 +182490,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20604428",
       "address": "22227 N 31ST AVE   PHOENIX  85027",
-      "ownerName": "SAKTHIVEL MADHUSUDHANAN",
-      "ownerMailAddress": "17017 N 12TH ST 1037 PHOENIX AZ USA 85022",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -183967,8 +182848,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20715022D",
       "address": "3830 W MONTE CRISTO AVE   PHOENIX  85053",
-      "ownerName": "LARSON ANITA L/THOMAS J E/RICH TR/HENSLEY K S",
-      "ownerMailAddress": "5146 E PINCHOT PHOENIX AZ USA 85018",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -184227,8 +183106,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16773023",
       "address": "4625 E CLINTON ST   PHOENIX  85028",
-      "ownerName": "4625 E CLINTON ST LLC",
-      "ownerMailAddress": "9450 SW GEMINI DR PMB BEAVERTON OR USA 97008",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -184480,7 +183357,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 0,
       "ownerPenalty": 0,
       "peakScore": 54,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-29",
       "lastSeen": "2026-12-16"
@@ -184488,8 +183364,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501018",
       "address": "10311 N 37TH ST   PHOENIX  85028",
-      "ownerName": "ADAM MATTHEW J",
-      "ownerMailAddress": "2916 HIGHWAY 1 NE IOWA CITY IA USA 522407766",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -184762,8 +183636,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501037B",
       "address": "3701 E VIA ESTRELLA    PHOENIX  85028",
-      "ownerName": "STOBS CONSTANCE W TR",
-      "ownerMailAddress": "3701 E VIA ESTRELLA PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -185061,8 +183933,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501015A",
       "address": "10342 N 38TH ST   PHOENIX  85028",
-      "ownerName": "DIANE FOGELL REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "3820 W HAPPY VALLEY RD STE 141 PMB 168 GLENDALE AZ USA 85310",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -185323,7 +184193,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 0,
       "ownerPenalty": 0,
       "peakScore": 38,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-29",
       "lastSeen": "2026-12-16"
@@ -185331,8 +184200,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501022B",
       "address": "10235 N 36TH ST   PHOENIX  85028",
-      "ownerName": "KKH REVOCABLE TRUST",
-      "ownerMailAddress": "10235 N 36TH ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -185612,8 +184479,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501040C",
       "address": "9810 N 37TH ST   PHOENIX  85028",
-      "ownerName": "MARTIN FAMILY TRUST",
-      "ownerMailAddress": "9810 N 37TH ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -185893,8 +184758,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501005",
       "address": "10412 N 37TH ST   PHOENIX  85028",
-      "ownerName": "SMITH WAYNE A/MELINDA S",
-      "ownerMailAddress": "10412 N 37TH ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -186161,8 +185024,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501008B",
       "address": "10446 N 38TH ST   PHOENIX  85028",
-      "ownerName": "WHEELER RICHARD K/JANET E TR",
-      "ownerMailAddress": "10446 N 38TH ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -186429,8 +185290,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501025F",
       "address": "10021 N 36TH ST   PHOENIX  85028",
-      "ownerName": "CAUGHLIN JENNIFER L",
-      "ownerMailAddress": "10021 N 36TH ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -186709,8 +185568,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16512130A",
       "address": "2425 E HATCHER RD   PHOENIX  85028",
-      "ownerName": "LEADER FAMILY TRUST UNDER TRUST AGREEMENT DAT",
-      "ownerMailAddress": "2425 E HATCHER RD PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -187002,8 +185859,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501024",
       "address": "10006 N 37TH ST   PHOENIX  85028",
-      "ownerName": "DEBORAH H HILTON TRUST/CLANCY TRUST",
-      "ownerMailAddress": "9808 N 39TH ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -187275,7 +186130,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 0,
       "ownerPenalty": 0,
       "peakScore": 20,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-29",
       "lastSeen": "2026-12-16"
@@ -187283,8 +186137,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501009",
       "address": "3801 E SHEA BLVD   PHOENIX  85028",
-      "ownerName": "3801 SHEA LLC",
-      "ownerMailAddress": "3801 E SHEA BLVD PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -187551,8 +186403,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501025D",
       "address": "10031 N 36TH ST   PHOENIX  85028",
-      "ownerName": "RHODA WILLIAMS ALEXANDER LIVING TRUST",
-      "ownerMailAddress": "10031 N 36TH ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -187831,8 +186681,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501014A",
       "address": "10240 N 39TH ST   PHOENIX  85028",
-      "ownerName": "KATHLEEN M O DONNELL REVOCABLE TRUST",
-      "ownerMailAddress": "10240 N 39TH ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -188099,8 +186947,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501023A",
       "address": "10220 N 37TH ST   PHOENIX  85028",
-      "ownerName": "IMAGING RE II LLC",
-      "ownerMailAddress": "10220 N 37TH ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -188367,8 +187213,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16768051",
       "address": "11226 N 43RD ST   PHOENIX  85028",
-      "ownerName": "MEAD FAMILY TRUST",
-      "ownerMailAddress": "11226 N 43RD ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -188626,8 +187470,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501012B",
       "address": "10403 N 38TH ST   PHOENIX  85028",
-      "ownerName": "AUNALL LLC",
-      "ownerMailAddress": "116 E COUNTRY GABLES DR PHOENIX AZ USA 85022",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -188914,7 +187756,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 0,
       "ownerPenalty": 0,
       "peakScore": 50,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-29",
       "lastSeen": "2026-12-16"
@@ -188922,8 +187763,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16848052A",
       "address": "4425 E HORSESHOE RD   PHOENIX  85028",
-      "ownerName": "EPLEY WILLIAM C & ANN L",
-      "ownerMailAddress": "4425 E HORSESHOE DR PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -189190,8 +188029,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16608195",
       "address": "13630 N 26TH PL   PHOENIX  85032",
-      "ownerName": "LOFANO MICHAEL D/PATRICIA A TR",
-      "ownerMailAddress": "13630 N 26TH PL PHOENIX AZ USA 85032",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -189484,8 +188321,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16640298J",
       "address": "1802 E LARKSPUR DR   PHOENIX  85022",
-      "ownerName": "DAKE DONALD EUGENE TR",
-      "ownerMailAddress": "1802 E LARKSPUR DR PHOENIX ARIZONA 85022 PHOENIX AZ USA 85022",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -189777,8 +188612,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501023B",
       "address": "10221 N 36TH ST   PHOENIX  85028",
-      "ownerName": "XHANARI KLENTIN",
-      "ownerMailAddress": "10221 N 36TH ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -190057,8 +188890,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501008A",
       "address": "10424 N 38TH ST   PHOENIX  85028",
-      "ownerName": "HYSONG CHARLES C/ANNA SUE",
-      "ownerMailAddress": "10321 W CALLE DE EDENS PHOENIX AZ USA 85037",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -190325,8 +189156,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16772006",
       "address": "4519 E BECKER LN   PHOENIX  85028",
-      "ownerName": "AFSA FAMILY TRUST",
-      "ownerMailAddress": "4519 E BECKER LN PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -190618,8 +189447,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21168037F",
       "address": "36832 N 12TH ST   PHOENIX  85086",
-      "ownerName": "BJ NASH TRUST",
-      "ownerMailAddress": "1535 N HORNE  UNIT 48 MESA AZ USA 85203",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -190902,7 +189729,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 0,
       "ownerPenalty": 0,
       "peakScore": 0,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-16"
@@ -190910,8 +189736,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501053B",
       "address": "10207 N 39TH ST   PHOENIX  85028",
-      "ownerName": "MUTSCHLER INVESTMENT CO",
-      "ownerMailAddress": "56306 N VULTURE MINE RD WICKENBURG AZ USA 85390",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -191168,7 +189992,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 0,
       "ownerPenalty": 0,
       "peakScore": 44,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-29",
       "lastSeen": "2026-12-16"
@@ -191176,8 +189999,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501015B",
       "address": "10332 N 38TH ST   PHOENIX  85028",
-      "ownerName": "MARSHALL IRREVOCABLE HOMESTEAD TRUST",
-      "ownerMailAddress": "245 E GARY CIR MESA AZ USA 85201",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -191434,7 +190255,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 0,
       "ownerPenalty": 0,
       "peakScore": 2,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-16"
@@ -191442,8 +190262,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16647008",
       "address": "2909 E DESERT COVE AVE   PHOENIX  85028",
-      "ownerName": "GREGG GLADSTONE",
-      "ownerMailAddress": "PO BOX 9861 SCOTTSDALE AZ USA 85252",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -191736,8 +190554,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501006C",
       "address": "10404 N 38TH ST   PHOENIX  85028",
-      "ownerName": "PASTRICK BRETT",
-      "ownerMailAddress": "10404 N 38TH ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -192034,8 +190850,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16768028",
       "address": "4251 E SHANGRI LA RD   PHOENIX  85028",
-      "ownerName": "LEFFLER ALBERT I/KATHLEEN A TR",
-      "ownerMailAddress": "4251 E SHANGRI LA RD PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -192292,8 +191106,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16515002",
       "address": "3830 E MALAPAI DR   PHOENIX  85028",
-      "ownerName": "CAMPBELL DEBRA LYNN",
-      "ownerMailAddress": "175 RIVERSIDE DR 1E NEW YORK NY USA 10024",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -192557,8 +191369,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501034",
       "address": "3821 E VIA ESTRELLA    PHOENIX  85028",
-      "ownerName": "STEPHEN M AND CHERYL E CORTRIGHT TRUST",
-      "ownerMailAddress": "3821 E VIA ESTRELLA RD PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -192815,7 +191625,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 0,
       "ownerPenalty": 0,
       "peakScore": 2,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-16"
@@ -192823,8 +191632,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16881022",
       "address": "8621 N STARLING LN   PHOENIX  85028",
-      "ownerName": "8621 AZ MANAGEMENT LLC",
-      "ownerMailAddress": "5029 CLARICE DR HAMBURG NY USA 14075",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -193081,7 +191888,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 0,
       "ownerPenalty": 0,
       "peakScore": 48,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-29",
       "lastSeen": "2026-12-16"
@@ -193089,8 +191895,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16768054",
       "address": "4326 E YUCCA ST   PHOENIX  85028",
-      "ownerName": "VALENTINE LIVING TRUST/WOZNIAK LIVING TRUST",
-      "ownerMailAddress": "4326 E YUCCA ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -193347,8 +192151,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501014B",
       "address": "10241 N 38TH ST   PHOENIX  85028",
-      "ownerName": "PREUDHOMME MARK P/KRISTEE",
-      "ownerMailAddress": "10241 N 38TH ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -193614,8 +192416,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16515028",
       "address": "3637 E MOUNTAIN VIEW RD   PHOENIX  85028",
-      "ownerName": "DAUGS HEROLD D/SUSAN M",
-      "ownerMailAddress": "3637 E MOUNTAIN VIEW RD PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -193907,8 +192707,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16772011",
       "address": "4520 E BECKER LN   PHOENIX  85028",
-      "ownerName": "CRITTER BEAR PARSONS TRUST",
-      "ownerMailAddress": "4520 E BECKER LN PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -194187,8 +192985,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21168079",
       "address": "36412 N 10TH ST   PHOENIX  85086",
-      "ownerName": "WEAVER KRISTI A/SHELDON FLORENCE R ESTATE OF",
-      "ownerMailAddress": "1153 STATE ROUTE 122 SILVER CREEK WA USA 98585",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -194470,7 +193266,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 0,
       "ownerPenalty": 0,
       "peakScore": 20,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-18",
       "lastSeen": "2026-12-16"
@@ -194478,8 +193273,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16637007A",
       "address": "11216 N 36TH ST   PHOENIX  85028",
-      "ownerName": "FELSINGER JAMES R/MARTHANNA B TR",
-      "ownerMailAddress": "11216 N 36TH ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -194772,8 +193565,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16637017B",
       "address": "3438 E SHANGRI LA RD   PHOENIX  85028",
-      "ownerName": "SIMON ROBERT P/MARY S TR",
-      "ownerMailAddress": "3438 E SHANGRI LA RD PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -195066,8 +193857,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16882003",
       "address": "8618 N CARDINAL DR   PHOENIX  85028",
-      "ownerName": "LUKE SOPHIA/LEE IRIS",
-      "ownerMailAddress": "5250 MARGUERITE ST VANCOUVER BC CAN V6M 3K2",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -195330,8 +194119,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501051E",
       "address": "10241 N 39TH ST   PHOENIX  85028",
-      "ownerName": "DLR REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "10241 N 39TH ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -195623,8 +194410,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16848028",
       "address": "8811 N 47TH PL   PHOENIX  85028",
-      "ownerName": "4 HARTS TRUST",
-      "ownerMailAddress": "8811 N 47TH PL PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -195882,8 +194667,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501001B",
       "address": "10421 N 36TH ST   PHOENIX  85028",
-      "ownerName": "MORIARITY EDWARD M/HENNY J TR",
-      "ownerMailAddress": "10421 N 36TH ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -196149,8 +194932,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16515016V",
       "address": "9606 N 37TH ST   PHOENIX  85028",
-      "ownerName": "CISCO-JET LLC",
-      "ownerMailAddress": "7114 E STETSON DR STE 350 SCOTTSDALE AZ USA 852513245",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -196422,7 +195203,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 0,
       "ownerPenalty": 0,
       "peakScore": 19,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-29",
       "lastSeen": "2026-12-16"
@@ -196430,8 +195210,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501040E",
       "address": "3602 E MOUNTAIN VIEW RD   PHOENIX  85028",
-      "ownerName": "DARROCH BRUCE ROBERT/BARBARA JANE",
-      "ownerMailAddress": "3602 E MOUNTAIN VW PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -196709,8 +195487,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16815016",
       "address": "4710 E FANFOL DR   PHOENIX  85028",
-      "ownerName": "DONNA R WILLIAMS REVOCABLE TRUST",
-      "ownerMailAddress": "PO BOX 8049 OCEAN ISLE BEACH NC USA 28469",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -196994,7 +195770,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 0,
       "ownerPenalty": 0,
       "peakScore": 0,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-16"
@@ -197002,8 +195777,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16501020A",
       "address": "10202 N 37TH ST   PHOENIX  85028",
-      "ownerName": "ETZKORN ROBERT J/AMY B TR",
-      "ownerMailAddress": "10202 N 37TH ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -197269,8 +196042,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16637005A",
       "address": "11047 N 35TH ST   PHOENIX  85028",
-      "ownerName": "STEPHENS FAMILY TRUST",
-      "ownerMailAddress": "11047 N 35TH ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -197563,8 +196334,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17614400",
       "address": "14346 E DANCING BEARS CT   FOUNTAIN HILLS  85268",
-      "ownerName": "HESELTON KEVIN L",
-      "ownerMailAddress": "465 GAGE LN NOVATO CA USA 94947",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -197897,8 +196666,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607093",
       "address": "10806 N CHERRY HILLS CT   FOUNTAIN HILLS  85268",
-      "ownerName": "KIRK A HARR LIVING TRUST",
-      "ownerMailAddress": "16824 E AVENUE OF THE FOUNTAINS UNIT 23 FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -198247,8 +197014,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611193",
       "address": "9716 N HIDDEN CANYON CT   FOUNTAIN HILLS  85268",
-      "ownerName": "RICHARDSON LOWRY MARY",
-      "ownerMailAddress": "6740 S OGLESBY AVE 5 CHICAGO IL USA 60649",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -198596,8 +197361,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17615166",
       "address": "12220 N PRESIDIO CT   FOUNTAIN HILLS  85268",
-      "ownerName": "KUBAC GEORGE/CINDY L",
-      "ownerMailAddress": "1811 CALHOUN ST KLAMATH FALLS OR USA 976011513",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -198922,8 +197685,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17616794",
       "address": "15433 E SYCAMORE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "BURN WALTER BRADLEY",
-      "ownerMailAddress": "1291 OLD MILL LN ELK GROVE VILLAG IL USA 60007",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -199249,8 +198010,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20218043D",
       "address": "6435 E CAVALRY RD   CAVE CREEK  85331",
-      "ownerName": "RITTER BRIAN K/BRANDI",
-      "ownerMailAddress": "133 EDGEWATER DR CRYSTAL LAKE IL USA 60014",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -199572,8 +198331,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20218001Z",
       "address": "45043 N COTTONWOOD CANYON RD   CAVE CREEK  85331",
-      "ownerName": "MAXWELL DANIEL",
-      "ownerMailAddress": "2223 E ROSE GARDEN LOOP PHOENIX AZ USA 85024",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -199920,8 +198677,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20218057B",
       "address": "43230 N SIERRA VISTA RD   CAVE CREEK  85331",
-      "ownerName": "DOWDS CATHERINE/CHRISTOPHER",
-      "ownerMailAddress": "20704 N 90TH PL UNIT 1032 SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -200244,8 +198999,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21705009C",
       "address": "9414 E MARIPOSA GRANDE DR   SCOTTSDALE  85255",
-      "ownerName": "CACTUS RANCH PROPERTIES LLC",
-      "ownerMailAddress": "PO BOX 4460 CHICAGO IL USA 60680",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -200569,8 +199322,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21703007G",
       "address": "9760 E HAPPY VALLEY RD   SCOTTSDALE  85255",
-      "ownerName": "JABAMONI CONNEL TR/JABAMONI REENA TR",
-      "ownerMailAddress": "106 S UNIVERSITY BLVD UNIT 17 DENVER CO USA 80209",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -200893,8 +199644,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21732012E",
       "address": "12660 E COCHISE DR   SCOTTSDALE  85259",
-      "ownerName": "HAMDAN ISMAIL/NAHEEL",
-      "ownerMailAddress": "3202 W ROOSEVELT PHOENIX AZ USA 85009",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -201217,8 +199966,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731050C",
       "address": "13358 E MOUNTAIN VIEW RD   SCOTTSDALE  85259",
-      "ownerName": "GENERALBAU SPA AG",
-      "ownerMailAddress": "VIA ROEN 53   ITA",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -201540,8 +200287,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21734024A",
       "address": "9999 N 108TH ST   SCOTTSDALE  85259",
-      "ownerName": "MANDALE RAHUL B/DEEPA R",
-      "ownerMailAddress": "3636 E SALTSAGE DR PHOENIX AZ USA 85048",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -201863,8 +200608,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21101044A",
       "address": "41041 N OLD STAGE RD   CAVE CREEK  85331",
-      "ownerName": "SABA PHILLIP Z JR/GRAEME KIMBERLIE A TR",
-      "ownerMailAddress": "130 E ENCANTO DR TEMPE AZ USA 85281",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -202211,8 +200954,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21107009F",
       "address": "3916 N SPUR CROSS RD   CAVE CREEK  85331",
-      "ownerName": "TMW PROPERTIES LLC",
-      "ownerMailAddress": "2025 S 371ST AVE TONOPAH AZ USA 85354",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -202577,8 +201318,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21107011E",
       "address": "6001 E MESQUITE RD   CAVE CREEK  85331",
-      "ownerName": "PETERSON DONALD A/MINTALU E TR",
-      "ownerMailAddress": "PO BOX 25 CAVE CREEK AZ USA 85327",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -202911,8 +201650,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21107011N",
       "address": "6115 E MESQUITE RD   CAVE CREEK  85331",
-      "ownerName": "BOWERS JUDITH LORRAINE",
-      "ownerMailAddress": "902 S FARMER AVE TEMPE AZ USA 85281",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -203270,8 +202007,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21117004Z",
       "address": "5366 E RANCHO MANANA BLVD   CAVE CREEK  85331",
-      "ownerName": "LINDA D SCHWARTZ REVOCABLE TRUST",
-      "ownerMailAddress": "2424 GREENWOOD CT GLENVIEW IL USA 60026",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -203630,8 +202365,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113020E",
       "address": "37712 N LINDA DR   CAVE CREEK  85331",
-      "ownerName": "MCFADYEN MURRAY EDMUND/SEYMOUR WENDY LEE",
-      "ownerMailAddress": "5605 37 STREET LLOYDMINSTER AB CAN T9V 1Z2",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -203968,8 +202701,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21145108",
       "address": "6205 E WILDCAT DR   CAVE CREEK  85331",
-      "ownerName": "CONN RAYMOND J JR/TRACY D TR",
-      "ownerMailAddress": "30914 N 63RD ST CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -204279,8 +203010,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21144069",
       "address": "6133 E MORNING VISTA LN   CAVE CREEK  85331",
-      "ownerName": "BROWN RANDAL FLOYD/CAROLYN SUE  TR",
-      "ownerMailAddress": "6131 E MORNING VISTA LN CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -204591,8 +203320,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21144120A",
       "address": "5807 E DIXILETA DR   CAVE CREEK  85331",
-      "ownerName": "FERNANDEZ PHILIP J/JEANNE D TR",
-      "ownerMailAddress": "3338 E WELDON AVE PHOENIX AZ USA 850185714",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -204904,8 +203631,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128127",
       "address": "6336 E APPLEGATE WAY   CAVE CREEK  85331",
-      "ownerName": "CALVER CAPITAL LTD",
-      "ownerMailAddress": "736 BOCCE CT PALM BEACH GARDENS FL USA 33410",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -205264,8 +203989,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21159061C",
       "address": "40624 N OLD STAGE RD   CAVE CREEK  85331",
-      "ownerName": "ROJEWSKI GORDON WILLIAM/ELIZABETH KATHRYN",
-      "ownerMailAddress": "3635 TRAILS END CT BRIGHTON MI USA 48114",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -205622,8 +204345,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21164007U",
       "address": "40850 N 32ND ST   CAVE CREEK  85331",
-      "ownerName": "PULITO JAMES P",
-      "ownerMailAddress": "1407 E DUNLAP AVE 2 PHOENIX AZ USA 85020",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -205947,8 +204668,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21212002J",
       "address": "4240 E RED BIRD RD   CAVE CREEK  85331",
-      "ownerName": "PANAGIOTOGLOU SOPHIA/ETAL",
-      "ownerMailAddress": "1018 E CAVALIER DR PHOENIX AZ USA 85014",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -206273,8 +204992,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21210104B",
       "address": "6918 E MONTERRA WAY   SCOTTSDALE  85266",
-      "ownerName": "DIMMICK LARRY",
-      "ownerMailAddress": "6928 MONTERRA WY CAVE CREEK AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -206607,8 +205324,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21211064",
       "address": "29038 N 60TH ST   SCOTTSDALE  85266",
-      "ownerName": "SIXTY DYNAMITE SOUTH",
-      "ownerMailAddress": "10869 N SCOTTSDALE RD SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -206965,8 +205680,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21179002E",
       "address": "40717 N 60TH ST   CAVE CREEK  85331",
-      "ownerName": "TURNER DOUGLAS CHARLES/MILLS ALEXIS LAINIE",
-      "ownerMailAddress": "8377 MCIVOR LAKE RD CAMPBELL RIVER BC CAN V9H 1P1",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -207289,8 +206002,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21212002T",
       "address": "4231 E QUAIL TRACK DR   CAVE CREEK  85331",
-      "ownerName": "DUCRAY FAMILY TRUST",
-      "ownerMailAddress": "174-31 ROAD GRAND JUNCTION CO USA 81503",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -207616,8 +206327,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21221046A",
       "address": "28000 N 79TH ST   SCOTTSDALE  85266",
-      "ownerName": "FREDERICK GEORGE C/KATHLEEN J",
-      "ownerMailAddress": "7807 E OVERLIN WAY SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -207940,8 +206649,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21222009",
       "address": "7736 E REDBIRD RD   SCOTTSDALE  85266",
-      "ownerName": "NELSSEN MARGARET ELIZABETH TR",
-      "ownerMailAddress": "PO BOX 6165 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -208253,8 +206960,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21936017Q",
       "address": "33009 N 142ND PL   SCOTTSDALE  85262",
-      "ownerName": "PETERSON THOMAS P",
-      "ownerMailAddress": "28895 PETERSON PATH PEQUOT LAKES MN USA 56472",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -208611,8 +207316,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21936018V",
       "address": "13940 E SMOKEHOUSE TRL   SCOTTSDALE  85262",
-      "ownerName": "MLB REVOCABLE TRUST",
-      "ownerMailAddress": "8995 CAMINO DEL AVION GRANITE BAY CA USA 95746",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -208946,8 +207649,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21936020J",
       "address": "14009 E RED RANGE WAY   SCOTTSDALE  85262",
-      "ownerName": "FLORES JULISSA LARA",
-      "ownerMailAddress": "544 E SOUTHERN UNIT 236 MESA AZ USA 85206",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -209305,8 +208006,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21936019M",
       "address": "33225 N 138TH ST   SCOTTSDALE  85262",
-      "ownerName": "FREEMAN PATRICK/DONNELL",
-      "ownerMailAddress": "PO BOX 588 HARRISBURG OR USA 97446",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -209664,8 +208363,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607075",
       "address": "16610 E JACKLIN DR   FOUNTAIN HILLS  85268",
-      "ownerName": "TIERNEY JAMES L/GERALDINE C TR",
-      "ownerMailAddress": "12907 NE 149TH ST WOODINVILLE WA USA 98072",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -209999,8 +208696,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607176",
       "address": "12034 N ARROYO VISTA DR   FOUNTAIN HILLS  85268",
-      "ownerName": "BARROIS LYNDON J/JANINE S",
-      "ownerMailAddress": "20700 VENTURA BLVD 328 WOODLAND HILLS CA USA 91364",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -210333,8 +209028,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21650156",
       "address": "6500 E OCUPADO DR   CAVE CREEK  85331",
-      "ownerName": "AP TRUST",
-      "ownerMailAddress": "4602 E CALLE DEL NORTE PHOENIX AZ USA 85018",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -210650,8 +209343,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21650050",
       "address": "32656 N 67TH ST   CAVE CREEK  85331",
-      "ownerName": "EGGEN ANDREW G & JOANNE L",
-      "ownerMailAddress": "6911 E DALE LN CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -210974,8 +209665,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21650035C",
       "address": "6431 E MARIA DR   CAVE CREEK  85331",
-      "ownerName": "TOLMAN TREVOR/CREE SHELLEY",
-      "ownerMailAddress": "7355 E THOMPSON PEAK PKWY SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -211300,8 +209989,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21650075",
       "address": "6586 E GLORIA LN   CAVE CREEK  85331",
-      "ownerName": "MATULA WALTER & HELAN J",
-      "ownerMailAddress": "30241 N 59TH ST CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -211624,8 +210311,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21650109",
       "address": "7117 E GLORIA LN   SCOTTSDALE  85266",
-      "ownerName": "LONE-MT VENTURE LLC",
-      "ownerMailAddress": "5141 N 40TH ST SUITE 100 PHOENIX AZ USA 85018",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -211984,8 +210669,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21646031",
       "address": "34021 N ARROYO VERDE    SCOTTSDALE  85262",
-      "ownerName": "KLAPMAN BRUCE T/ LAURIE",
-      "ownerMailAddress": "2725 CANTERBURY DR NORTHBROOK IL USA 60062",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -212343,8 +211026,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21650095B",
       "address": "31632 N 69TH ST   SCOTTSDALE  85266",
-      "ownerName": "ELLIOTT JAMES ROSS",
-      "ownerMailAddress": "31635 N 69TH ST CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -212677,8 +211358,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21668004",
       "address": "7120 E MARK LN   SCOTTSDALE  85266",
-      "ownerName": "TOY FAMILY TRUST",
-      "ownerMailAddress": "5914 E CALLE TUBERIA PHOENIX AZ USA 85018",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -213013,8 +211692,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21668106B",
       "address": "6714 E PEAKVIEW RD   CAVE CREEK  85331",
-      "ownerName": "MURRAY MICHAEL PAUL",
-      "ownerMailAddress": "4604 EBLUEBERRY AVE PHOENIX AZ USA 85032",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -213337,8 +212014,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21669003D",
       "address": "7571 E DIXILETA DR   SCOTTSDALE  85266",
-      "ownerName": "ROTHWELL DONALD EARL/BARBARA ANN TR",
-      "ownerMailAddress": "9856 N 67TH ST SCOTTSDALE AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -213699,8 +212374,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21669003H",
       "address": "7575 E DIXILETA DR   SCOTTSDALE  85266",
-      "ownerName": "ROTHWELL DONALD EARL/BARBARA ANN TR",
-      "ownerMailAddress": "9856 N 67TH ST SCOTTSDALE AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -214061,8 +212734,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21669063",
       "address": "7295 E VIA DONA RD   SCOTTSDALE  85266",
-      "ownerName": "PARAU OVIDIU/LACRIMA",
-      "ownerMailAddress": "17641 W POST DR SURPRISE AZ USA 85388",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -214395,8 +213066,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21670006V",
       "address": "28460 N PIMA RD   SCOTTSDALE  85266",
-      "ownerName": "PIMA REALTY INC",
-      "ownerMailAddress": "301 N MAIN ST NEW CITY NY USA 10956",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -214758,8 +213427,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21669173D",
       "address": "7880 E BALANCING ROCK RD   SCOTTSDALE  85266",
-      "ownerName": "DU PONT PAUL M/SUSAN/BLAKE/BRIAN",
-      "ownerMailAddress": "21211 OLMSTEAD RD NE AURORA CO USA 97002",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -215092,8 +213759,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21677025G",
       "address": "12885 E OBERLIN WAY   SCOTTSDALE  85262",
-      "ownerName": "ANDERS PATRICIA A",
-      "ownerMailAddress": "3 RUE ANDRE POULLAN   FRA",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -215416,8 +214081,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21677028",
       "address": "28151 N 128TH ST   SCOTTSDALE  85262",
-      "ownerName": "C A TNT INVESTORS L L C",
-      "ownerMailAddress": "7525 N SHADOW MOUNTAIN RD PARADISE VALLEY AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -215776,8 +214439,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21670006W",
       "address": "28460 N PIMA RD   SCOTTSDALE  85266",
-      "ownerName": "PIMA REALTY INC",
-      "ownerMailAddress": "301 N MAIN ST NEW CITY NY USA 10956",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -216139,8 +214800,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21683259",
       "address": "7102  CAREFREE DR   CAREFREE  85377",
-      "ownerName": "ANGLIN PAUL V TR",
-      "ownerMailAddress": "114 CLOVER MEADOW BURR RIDGE IL USA 60527",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -216485,8 +215144,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21683127",
       "address": "7901 E CAVE CREEK RD   CAREFREE  85377",
-      "ownerName": "MICKLAS PAUL H JR & CAROL L",
-      "ownerMailAddress": "3 HAWK CT HILTON HEAD SC USA 29926",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -216820,8 +215477,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21685001B",
       "address": "9250 E JOMAX RD   SCOTTSDALE  85262",
-      "ownerName": "GARMO JAMAL S/VIVIAN",
-      "ownerMailAddress": "12244 E CORTEZ SCOTTSDALE AZ USA 85251",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -217167,8 +215822,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21936014J",
       "address": "13832 E WESTLAND RD   SCOTTSDALE  85262",
-      "ownerName": "SINKOVICH PETER I",
-      "ownerMailAddress": "PO BOX 72857 PHOENIX AZ USA 85050",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -217501,8 +216154,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21685026A",
       "address": "9355 E DYNAMITE BLVD   SCOTTSDALE  85262",
-      "ownerName": "DOROCIAK SHARON N TR",
-      "ownerMailAddress": "8912 E PINNACLE PEAK RD UNIT 8 SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -217834,8 +216485,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21702489",
       "address": "11290 E WHISPERING RIDGE WAY   SCOTTSDALE  85255",
-      "ownerName": "CATALANO FAMILY LIMITED PARTNERSHIP II",
-      "ownerMailAddress": "400 LAKE COOK RD STE 112 DEERFEILD IL USA 60015",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -218191,8 +216840,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21629003G",
       "address": "37445 N SCHOOLHOUSE RD   CAVE CREEK  85331",
-      "ownerName": "ROSIC DJURO/GRAF MONICA",
-      "ownerMailAddress": "6550 N 7TH ST PHOENIX AZ USA 85014",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -218516,8 +217163,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21667130A",
       "address": "30400 N SCOTTSDALE RD   SCOTTSDALE  85266",
-      "ownerName": "CHAVEZ ARMANDO/GRISELDA",
-      "ownerMailAddress": "17616 N 20TH AVE PHOENIX AZ USA 85023",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -218878,8 +217523,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21670003Q",
       "address": "8625 E DIXILETA DR   SCOTTSDALE  85266",
-      "ownerName": "SANCHEZ ADRIEN/VITALE GABRIELLE MARIA",
-      "ownerMailAddress": "7387 E MARY SHARON DR SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -219227,8 +217870,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21136945",
       "address": "4240 E FOREST PLEASANT PL   CAVE CREEK  85331",
-      "ownerName": "WEIN FRED/KERRI",
-      "ownerMailAddress": "5343 - 264 ST ALDERGROVE BC CAN V4W1J7",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -219550,8 +218191,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21166020A",
       "address": "39140 N 26TH ST   CAVE CREEK  85331",
-      "ownerName": "MCCRORY WENNDY",
-      "ownerMailAddress": "2636 LOCKESLEY CV GERMANTOWN TN USA 38139",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -219910,8 +218549,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21101005X",
       "address": "42502 N 52ND ST   CAVE CREEK  85331",
-      "ownerName": "PERTL CHERYL W TR",
-      "ownerMailAddress": "PO BOX 273 UNION PIER MI USA 49129",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -220246,8 +218883,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21936026D",
       "address": "14310 E YOLANTHA ST   SCOTTSDALE  85262",
-      "ownerName": "FASOLO MICHELLE A/SAMUEL A",
-      "ownerMailAddress": "15095 N THOMPSON PEAK PKWY 2105 SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -220604,8 +219239,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21167031D",
       "address": "2726 E LAZY LIZARD    CAVE CREEK  85331",
-      "ownerName": "TUDOR TRACEY",
-      "ownerMailAddress": "33600 N 27TH DR 2057 PHOENIX AZ USA 85085",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -220964,8 +219597,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21129003A",
       "address": "5147 E WESTLAND RD   CAVE CREEK  85331",
-      "ownerName": "BROWN JUDITH V",
-      "ownerMailAddress": "6259 E HORSESHOE RD PARADISE VALLEY AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -221285,8 +219916,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21936006J",
       "address": "35809 N 140TH ST   SCOTTSDALE  85262",
-      "ownerName": "KOSSAK NATHAN M/HANA E",
-      "ownerMailAddress": "4252 E FOREST PLEASANT PL CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -221642,8 +220271,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21158002E",
       "address": "4638 E CAHAVA RANCH RD   CAVE CREEK  85331",
-      "ownerName": "BESSLER PAMELA/HIGGINS NICHOLAS S/AMANDA J",
-      "ownerMailAddress": "8150 N 86TH PL SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -221957,8 +220584,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21158002D",
       "address": "4601 E CAHAVA RANCH RD   CAVE CREEK  85331",
-      "ownerName": "BESSLER PAMELA/HIGGINS NICHOLAS S/AMANDA J",
-      "ownerMailAddress": "8150 N 86TH PL SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -222273,8 +220898,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21941045M",
       "address": "16415 E LONE MOUNTAIN RD   SCOTTSDALE  85262",
-      "ownerName": "STEINBERG SUZANNE",
-      "ownerMailAddress": "1536 W ROMA AVE PHOENIX AZ USA 85015",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -222608,8 +221231,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21936033Z",
       "address": "14115 E SAGEBRUSH DR   SCOTTSDALE  85262",
-      "ownerName": "LESLIE SLONE IRA",
-      "ownerMailAddress": "PO BOX 3549 SHOW LOW AZ USA 85901",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -222944,8 +221565,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21936115",
       "address": "13726 E MONTELLO RD   SCOTTSDALE  85262",
-      "ownerName": "YERKES LYNNE M TR",
-      "ownerMailAddress": "13737 E MONTELLO RD SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -223278,8 +221897,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21936065C",
       "address": "14027 E HAWKNEST RD   SCOTTSDALE  85262",
-      "ownerName": "LUCAS MICHAEL ALLAN",
-      "ownerMailAddress": "PO BOX 6143 BIG BEAR LAKE CA USA 92315",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -223628,8 +222245,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21937006Y",
       "address": "15217 E RIO VERDE DR   SCOTTSDALE  85262",
-      "ownerName": "MONTERO LLC",
-      "ownerMailAddress": "463 S HAMILTON CT GILBERT AZ USA 85233",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -223991,8 +222606,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21937035E",
       "address": "29497 N 156TH ST   SCOTTSDALE  85262",
-      "ownerName": "SILLINGHAM PHILLIP/GHORMLEY CANDICE M",
-      "ownerMailAddress": "PO BOX 1824 CORDOVA AK USA 99574",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -224327,8 +222940,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21937453A",
       "address": "15204 E ROY ROGERS RD   SCOTTSDALE  85262",
-      "ownerName": "NICHOLS WILLIAM R",
-      "ownerMailAddress": "26291 PILLSBURY FARMINGTON HILLS MI USA 48334",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -224676,8 +223287,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21937448A",
       "address": "15314 E SAGUARO VISTA DR   SCOTTSDALE  85262",
-      "ownerName": "MCFARLAND CRAIG",
-      "ownerMailAddress": "1011 W CALYPSO CT GILBERT AZ USA 85233",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -225026,8 +223635,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21937499F",
       "address": "27625 N 162ND ST   SCOTTSDALE  85262",
-      "ownerName": "YOHRE MARIE E/RANDALL L",
-      "ownerMailAddress": "PO BOX 1527 CAVE CREEK AZ USA 85327",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -225340,8 +223947,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21939011Z",
       "address": "27221 N 137TH ST   SCOTTSDALE  85262",
-      "ownerName": "MARKOOS EVAN/SANDRA K",
-      "ownerMailAddress": "6542 W NORTH LN GLENDALE AZ USA 85302",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -225675,8 +224280,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21937650",
       "address": "29202 N 168TH ST   RIO VERDE  85263",
-      "ownerName": "AUERBACH MARK H/ILANA",
-      "ownerMailAddress": "9816 N 64TH PL PARADISE VALLEY AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -226006,8 +224609,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21938052Q",
       "address": "27030 N 174TH ST   RIO VERDE  85263",
-      "ownerName": "7TH STREET PROPERTIES LLC",
-      "ownerMailAddress": "23300 TELEGRAPH RD SOUTHFIELD MI USA 48033",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -226339,8 +224940,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21938062",
       "address": "27528 N 174TH ST   RIO VERDE  85263",
-      "ownerName": "TWO WS DEVELOPMENT LLC",
-      "ownerMailAddress": "27532 N 174TH ST SCOTTSDALE AZ USA 85263",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -226682,8 +225281,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21939203B",
       "address": "26954 N 144TH ST   SCOTTSDALE  85262",
-      "ownerName": "CABALKA TRUST",
-      "ownerMailAddress": "5613 DAHMEN DR WAUNAKEE WI USA 53597",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -227044,8 +225641,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21939204D",
       "address": "26715 N 143RD ST   SCOTTSDALE  85262",
-      "ownerName": "ENTRUST ARIZONA FBO ROBERT P LEE IRA 14154",
-      "ownerMailAddress": "20860 N TATUM BLVD STE 240 PHOENIX AZ USA 85050",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -227406,8 +226001,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21939238A",
       "address": "29609 N 138TH PL   SCOTTSDALE  85262",
-      "ownerName": "FOWLER JAMI",
-      "ownerMailAddress": "4648 E SHARON DR PHOENIX AZ USA 85032",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -227741,8 +226334,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21939249",
       "address": "13628 E MONUMENT DR   SCOTTSDALE  85262",
-      "ownerName": "MILLS DON J/BOISJOLI-MILLS CHERYL ANN",
-      "ownerMailAddress": "4920 W VILLA MARIA GLENDALE AZ USA 85308",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -228103,8 +226694,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21940003Y",
       "address": "14627 E LONE MOUNTAIN RD   SCOTTSDALE  85262",
-      "ownerName": "TOM HULME",
-      "ownerMailAddress": "16417 E GLENBROOK BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -228437,8 +227026,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21939366",
       "address": "29406 N 150TH ST   SCOTTSDALE  85262",
-      "ownerName": "BROCKBANK MARIA/YEVTUSHENKO IGOR",
-      "ownerMailAddress": "28922 N 53RD ST CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -228774,8 +227361,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21939098A",
       "address": "14935 E PEAKVIEW RD   SCOTTSDALE  85262",
-      "ownerName": "KARBERG ROBERT J/LYNNE M TR",
-      "ownerMailAddress": "4510 E WHITE FEATHER LN CAVE CREEK AZ USA 853312698",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -229124,8 +227709,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21939036",
       "address": "15127 E RIO VERDE DR   SCOTTSDALE  85262",
-      "ownerName": "LUC MARCO",
-      "ownerMailAddress": "636 E JULIAN DR GILBERT AZ USA 85296",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -229462,8 +228045,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21940049Y",
       "address": "31720 N 144TH ST   SCOTTSDALE  85262",
-      "ownerName": "DECKER JOSH/KARA",
-      "ownerMailAddress": "19120 EAGLEVIEW LN PRIOR LAKE MN USA 55372",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -229824,8 +228405,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21940298B",
       "address": "13809 E MONTGOMERY RD   SCOTTSDALE  85262",
-      "ownerName": "UNGER JONATHAN",
-      "ownerMailAddress": "6218 BOONE DR TAMPA FL USA 33625",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -230170,8 +228749,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21941043D",
       "address": "16728 E MILTON DR   RIO VERDE  85263",
-      "ownerName": "SMIGIEL ROMAN/AGNIESZKA",
-      "ownerMailAddress": "2030 W. BASELINE RD 182-446 PHOENIX AZ USA 85041",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -230536,8 +229113,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21941003K",
       "address": "16127 E LONE MOUNTAIN RD   SCOTTSDALE  85262",
-      "ownerName": "DAVIS CHI T/DALE D",
-      "ownerMailAddress": "830 WASHBURN ST ELGIN IL USA 60123",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -230872,8 +229447,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21941106",
       "address": "16124 E DIXILETA DR   SCOTTSDALE  85262",
-      "ownerName": "DJL LAND LLC",
-      "ownerMailAddress": "9322 E LA POSADA CT SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -231185,8 +229758,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21941015Y",
       "address": "31605 N 164TH ST   SCOTTSDALE  85262",
-      "ownerName": "RCRE LLC",
-      "ownerMailAddress": "20 W 47TH ST #507 NEW YORK NY USA 10036",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -231522,8 +230093,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21941052C",
       "address": "16324 E 100TH AVE   SCOTTSDALE  85262",
-      "ownerName": "SAYEGH MARTIN/SAMIA",
-      "ownerMailAddress": "16324 E CALLE DE FLORES DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -231847,8 +230416,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21941008M",
       "address": "16319 E MONTGOMERY RD   SCOTTSDALE  85262",
-      "ownerName": "ZAMANI HOUSHANG",
-      "ownerMailAddress": "PO BOX 7432 AMARILLO TX USA 79114",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -232183,8 +230750,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21942016H",
       "address": "17006 E LONE MOUNTAIN RD   RIO VERDE  85263",
-      "ownerName": "WALKER LAW OFFICES PA",
-      "ownerMailAddress": "201 RIDGEWOOD MINNEAPOLIS MN USA 55403",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -232517,8 +231082,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21941119N",
       "address": "29808 N 166TH WAY   SCOTTSDALE  85262",
-      "ownerName": "CHOI DOUGLAS MARK/ELIZABETH ANN",
-      "ownerMailAddress": "5288 S CITRUS LN GILBERT AZ USA 85298",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -232850,8 +231413,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960009",
       "address": "38076 N BOULDER VIEW DR   SCOTTSDALE  85262",
-      "ownerName": "ENG MARLENE TR",
-      "ownerMailAddress": "1628 PRAIRIE AVE NORTHBROOK IL USA 60062",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -233210,8 +231771,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21938078A",
       "address": "17234 E PINNACLE VISTA DR   RIO VERDE  85263",
-      "ownerName": "TWO WS DEVELOPMENT LLC",
-      "ownerMailAddress": "27532 N 174TH ST SCOTTSDALE AZ USA 85263",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -233553,8 +232112,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960908A",
       "address": "11088 E CAREFREE WAY   SCOTTSDALE  85262",
-      "ownerName": "SCHERBEL MICHAEL H/KARAN M REV TR",
-      "ownerMailAddress": "13220 CAROLINE CT ELM GROVE WI USA 53122",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -233892,8 +232449,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21942036G",
       "address": "31612 N 172ND ST   RIO VERDE  85263",
-      "ownerName": "RAAD GHASSAN A TR",
-      "ownerMailAddress": "9358 E DESERT PARK  DR SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -234254,8 +232809,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21942033B",
       "address": "31020 N 176TH ST   RIO VERDE  85263",
-      "ownerName": "SIMONCELLI JOHN PAUL/PATRICIA",
-      "ownerMailAddress": "34 E ST PO 141 LITCHFIELD CT USA 06759",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -234589,8 +233142,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21941043G",
       "address": "16735 E MONTGOMERY RD   SCOTTSDALE  85262",
-      "ownerName": "SMIGIEL ROMAN/AGNIESZKA",
-      "ownerMailAddress": "2030 W. BASELINE RD 182-446 PHOENIX AZ USA 85041",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -234929,8 +233480,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21938158",
       "address": "26705 N 174TH ST   RIO VERDE  85263",
-      "ownerName": "VERBRUGGE COMMUNITY PROPERTY TRUST",
-      "ownerMailAddress": "1519 BONNIE BRAE HERMOSA BEACH CA USA 90254",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -235243,8 +233792,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21942074",
       "address": "17308 E CASCALOTE DR   RIO VERDE  85263",
-      "ownerName": "HODGKINS ANN E",
-      "ownerMailAddress": "17308 E CASCALOTE DR RIO VERDE AZ USA 85263",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -235578,8 +234125,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21941131G",
       "address": "00000 N 155TH PL   SCOTTSDALE  85262",
-      "ownerName": "EQUITY TRUST COMPANY CUSTODIAN",
-      "ownerMailAddress": "1 EQUITY WAY WESTLAKE OH USA 44145",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -235941,8 +234486,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21942061A",
       "address": "17521 E RANCHO LAREDO DR   RIO VERDE  85263",
-      "ownerName": "MUNGLE TOM/MARLENE",
-      "ownerMailAddress": "3090 DOUGLAS HWY JUNEAU AK USA 99801",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -236302,8 +234845,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21941129",
       "address": "15428 E MONTGOMERY RD   SCOTTSDALE  85262",
-      "ownerName": "VASQUEZ YITZHAK",
-      "ownerMailAddress": "15601 N 19TH AVE LOT 168 PHOENIX AZ USA 85023",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -236663,8 +235204,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21938012T",
       "address": "16906 E HORNED OWL TRL   RIO VERDE  85263",
-      "ownerName": "AGO MAKSI/IRENA",
-      "ownerMailAddress": "1701 W COLTER ST UNIT 4 PHOENIX AZ USA 85016",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -236999,8 +235538,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21937626T",
       "address": "16010 E MELANIE DR   SCOTTSDALE  85262",
-      "ownerName": "JORGENSEN ALLAN/ZULBIYE",
-      "ownerMailAddress": "1623 N COMANCHE DR CHANDLER AZ USA 85224",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -237333,8 +235870,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21937687E",
       "address": "28839 N 165TH PL   SCOTTSDALE  85262",
-      "ownerName": "ANTONIO ROBERT/COLADARCI KARALYN",
-      "ownerMailAddress": "1870 E WOODSMAN PL CHANDLER AZ USA 85286",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -237658,8 +236193,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21962482B",
       "address": "37862 N 97TH PL   SCOTTSDALE  85262",
-      "ownerName": "POPSON LIVING TRUST",
-      "ownerMailAddress": "11529 E SALERO DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -238016,8 +236549,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21203151",
       "address": "8402 E WHISPERING WIND DR   SCOTTSDALE  85255",
-      "ownerName": "STEVEN MICHAEL BOZEK REVOCABLE TRUST",
-      "ownerMailAddress": "8410 E WHISPERING WINDS SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -238374,8 +236905,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21210009S",
       "address": "27207 N 67TH ST   SCOTTSDALE  85266",
-      "ownerName": "BEL AIRE DEVELOPMENT LLC",
-      "ownerMailAddress": "10632 N SCOTTSDALE  RD STE B168 SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -238710,8 +237239,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911224",
       "address": "39034 N FERNWOOD LN   SCOTTSDALE  85262",
-      "ownerName": "EQUITY TRUST COMPANY",
-      "ownerMailAddress": "39036 N FERNWOOD  LN SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -239049,8 +237576,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21208373B",
       "address": "25575 N WRANGLER RD   SCOTTSDALE  85255",
-      "ownerName": "ENRIGHT JAMES/BARBARA",
-      "ownerMailAddress": "25575 N WRANGLER RD SCOTTSDALE AZ USA 852552182",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -239371,8 +237896,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911548",
       "address": "9302 E ANDORA HILLS DR   SCOTTSDALE  85262",
-      "ownerName": "WRIGHT 2004 TRUST",
-      "ownerMailAddress": "10999 E FALLING STAR  DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -239705,8 +238228,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21962422",
       "address": "36982 N 101ST WAY   SCOTTSDALE  85262",
-      "ownerName": "MORTENSEN SIGNATURE HOMES OF ARIZONA LLC",
-      "ownerMailAddress": "PO BOX 132 FREEDOM WY USA 83120",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -240059,8 +238580,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947634",
       "address": "9862 E CHIRICAHUA PASS   SCOTTSDALE  85262",
-      "ownerName": "CREMERS REVOCABLE TRUST",
-      "ownerMailAddress": "12021 N RIVERWOOD DR SPOKANE WA USA 99218",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -240417,8 +238936,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21211017E",
       "address": "6006 E REDBIRD RD   SCOTTSDALE  85266",
-      "ownerName": "CARRADUS TRUST",
-      "ownerMailAddress": "5990 E RED BIRD RD SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -240778,8 +239295,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21726997",
       "address": "9797 E CORTEZ ST   SCOTTSDALE  85260",
-      "ownerName": "POTBELLY BUILDERS LLC",
-      "ownerMailAddress": "7025 E VIA SOLERI DR SCOTTSDALE AZ USA 85251",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -241090,8 +239605,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911258",
       "address": "39039 N BOULDER VIEW DR   SCOTTSDALE  85262",
-      "ownerName": "NEWCOMB JEFFREY LAWRENCE",
-      "ownerMailAddress": "28306 N 66TH AVE PHOENIX AZ USA 85083",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -241428,8 +239941,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21208084",
       "address": "25409 N BRONCO TRL   SCOTTSDALE  85255",
-      "ownerName": "NHC ENTERPRISES LIMITED PARTNERSHIP",
-      "ownerMailAddress": "12923 BISCAYNE CV DEL MAR CA USA 92014-3817",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -241752,8 +240263,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911217",
       "address": "39215 N CAVE CREEK RD   SCOTTSDALE  85262",
-      "ownerName": "RIO VERDE HAYMORE LLC",
-      "ownerMailAddress": "23233 N PIMA RD STE 113 PMB 275 SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -242103,8 +240612,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21210009R",
       "address": "27211 N 67TH ST   SCOTTSDALE  85266",
-      "ownerName": "BEL AIRE DEVELOPMENT LLC",
-      "ownerMailAddress": "10632 N SCOTTSDALE  RD STE B168 SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -242440,8 +240947,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960267",
       "address": "10905 E RISING SUN DR   SCOTTSDALE  85262",
-      "ownerName": "LYON DEVELOPMENT PARTNERS LLC",
-      "ownerMailAddress": "4001 E MOUNTAIN SKY AVE STE 202 PHOENIX AZ USA 85044",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -242803,8 +241308,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956631",
       "address": "10793 E SANTA FE TRL   SCOTTSDALE  85262",
-      "ownerName": "RANCHO SANTA FE DEL ORO L L C",
-      "ownerMailAddress": "5419 S LIGHTHOUSE LN TEMPE AZ USA 85283",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -243161,8 +241664,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911232",
       "address": "39205 N BOULDER VIEW DR   SCOTTSDALE  85262",
-      "ownerName": "CHARLES L AND ANNETTE L SMITH TRUST",
-      "ownerMailAddress": "39204 N BOULDER VIEW DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -243511,8 +242012,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21742072B",
       "address": "13156 E CIBOLA RD   SCOTTSDALE  85259",
-      "ownerName": "MIRAVI LLC",
-      "ownerMailAddress": "8527 E IRISH HUNTER SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -243835,8 +242334,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21702998E",
       "address": "10801 E HAPPY VALLEY RD   SCOTTSDALE  85255",
-      "ownerName": "TROON GOLF & COUNTRY CLUB INC",
-      "ownerMailAddress": "25000 N WINDY WALK DR SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -243896,7 +242393,7 @@ window.PHX_LAND_LEADS = {
         "zoning from City of Scottsdale OpenData zoning",
         "by-right count uses 18,000 sf min lot (unverified), 85% net; ESL overlay, slope, NAOS and floodplain NOT modeled",
         "outside Phoenix: rezoning-case, General Plan and code-case signals not available (scored 0)",
-        "owner unlikely to sell (government/utility/school/church/HOA/builder/institution): TROON GOLF & COUNTRY CLUB INC (-25 pts)"
+        "owner unlikely to sell (government/utility/school/church/HOA/builder/institution): this owner (-25 pts)"
       ],
       "comps": [
         {
@@ -244167,13 +242664,12 @@ window.PHX_LAND_LEADS = {
       "peakScore": 59,
       "isNew": false,
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-16",
+      "ownerUnlikely": true
     },
     {
       "apn": "21210363",
       "address": "6750 E CAVEDALE DR   SCOTTSDALE  85266",
-      "ownerName": "HALLINAN REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "6798 E CAVEDALE DR SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -244505,8 +243001,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21732014F",
       "address": "12548 E COCHISE DR   SCOTTSDALE  85259",
-      "ownerName": "NIARA LLC",
-      "ownerMailAddress": "94 SUMMER ST WESTON MA USA 02493",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -244829,8 +243323,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960380",
       "address": "11075 E WILDCAT HILL RD   SCOTTSDALE  85262",
-      "ownerName": "PLATT FAMILY REVOCABLE TRUST",
-      "ownerMailAddress": "10991 E OATMAN DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -245186,8 +243678,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21702514",
       "address": "24200 N ALMA SCHOOL RD  25D SCOTTSDALE  85255",
-      "ownerName": "MG SONORAN LLC",
-      "ownerMailAddress": "4555 NORTHBROOK DR TOLEDO OH USA 43623",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -245480,8 +243970,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21668019F",
       "address": "",
-      "ownerName": "KAREN GREEN FAMILY LIMITED PARTNERSHIP",
-      "ownerMailAddress": "5201 E FANFOL DR PARADISE VALLEY AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -245838,8 +244326,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911782",
       "address": "9852 E HIDDEN VALLEY RD   SCOTTSDALE  85262",
-      "ownerName": "NETTUNE ROGER C",
-      "ownerMailAddress": "2 MILBURN WAY FAR HILLS NJ USA 07931",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -246196,8 +244682,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21673725",
       "address": "10726 E TROON NORTH DR   SCOTTSDALE  85262",
-      "ownerName": "CORK FAMILY TRUST",
-      "ownerMailAddress": "10789 E TROON NORTH DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -246541,8 +245025,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17614547",
       "address": "12008 N EAGLE RIDGE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "12008 N EAGLE LLC",
-      "ownerMailAddress": "3200 N OCEAN UNIT 805 FT LAUDERDALE FL USA 33308",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -246876,8 +245358,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960138",
       "address": "36988 N BOULDER VIEW DR   SCOTTSDALE  85262",
-      "ownerName": "ESTEEM PROPERTIES C LLC",
-      "ownerMailAddress": "PO BOX 3525 STATELINE NV USA 89449",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -247210,8 +245690,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21665240",
       "address": "8300 E DIXILETA DR  214 SCOTTSDALE  85266",
-      "ownerName": "STRAHOTA-CARROLL FAMILY TRUST",
-      "ownerMailAddress": "8400 E DIXILETA DR UNIT 110 SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -247503,8 +245981,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21211004W",
       "address": "6382 E CALLE DE MANDEL    SCOTTSDALE  85266",
-      "ownerName": "SHUFELT JOHN/ALICIA",
-      "ownerMailAddress": "9560 E ROCKWOOD DR SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -247835,8 +246311,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956942",
       "address": "9698 E TAOS DR   SCOTTSDALE  85262",
-      "ownerName": "BEACH SPENCER/LINDA",
-      "ownerMailAddress": "100 JULIETTE POINTE LN HENDERSON NV USA 89011",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -248192,8 +246666,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21702474",
       "address": "10550 E PINNACLE PEAK RD   SCOTTSDALE  85255",
-      "ownerName": "LEE FAMILY TRUST/LEE ANTHONY WONG/WONG LESLIE ETAL",
-      "ownerMailAddress": "10530 E PINNACLE PEAK RD SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -248527,8 +246999,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21720418",
       "address": "12241 N 130TH ST   SCOTTSDALE  85259",
-      "ownerName": "JAD TRUST",
-      "ownerMailAddress": "3544 E SANDS DR PHOENIX AZ USA 85050",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -248851,8 +247321,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21702034",
       "address": "10801 E HAPPY VALLEY RD  2 SCOTTSDALE  85255",
-      "ownerName": "GLEN C SHURTLEFF REVOCABLE TRUST",
-      "ownerMailAddress": "10801 E HAPPY VALLEY RD UNIT 3 SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -249143,8 +247611,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21684111",
       "address": "27300 N 98TH WAY   SCOTTSDALE  85262",
-      "ownerName": "SPECTER SHANIN/TRACEY",
-      "ownerMailAddress": "1525 LOCUST ST 19 PHILADELPHIA PA USA 19102",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -249507,8 +247973,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17614526",
       "address": "11757 N SUNSET VISTA DR   FOUNTAIN HILLS  85268",
-      "ownerName": "GRAY JADI LIN",
-      "ownerMailAddress": "11789 N SUNSET VISTA DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -249839,8 +248303,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911255",
       "address": "11143 E CAREFREE WAY   SCOTTSDALE  85262",
-      "ownerName": "LEMOINE DAVID H/MARGARET M",
-      "ownerMailAddress": "11050 N 42ND ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -250178,8 +248640,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21211017D",
       "address": "6018 E REDBIRD RD   SCOTTSDALE  85266",
-      "ownerName": "CARRADUS TRUST",
-      "ownerMailAddress": "5990 E RED BIRD RD SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -250539,8 +248999,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21959155B",
       "address": "10037 E FILAREE LN   SCOTTSDALE  85262",
-      "ownerName": "MORTENSEN SIGNATURE HOMES OF ARIZONA LLC",
-      "ownerMailAddress": "PO BOX 132 FREEDOM WY USA 83120",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -250873,8 +249331,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21767235",
       "address": "11116 N 136TH PL   SCOTTSDALE  85259",
-      "ownerName": "TODD AND JILL ROTH REVOCABLE LIVING FAMILY TR",
-      "ownerMailAddress": "10464 E CHOLLA ST SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -251196,8 +249652,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960336",
       "address": "37995 N 109TH ST   SCOTTSDALE  85262",
-      "ownerName": "GHEORGHE CHRISTIANA N/MUTUL DUMITRU B",
-      "ownerMailAddress": "8000 LINCOLN AVE APT 1004 SKOKIE IL USA 60077",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -251554,8 +250008,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21721099",
       "address": "11412 E DREYFUS AVE   SCOTTSDALE  85259",
-      "ownerName": "11412 E DREYFUS AVE LLC",
-      "ownerMailAddress": "3101 N CENTRAL AVE STE 183 PHOENIX AZ USA 85012",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -251879,8 +250331,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21677162",
       "address": "",
-      "ownerName": "C-A DESERT ESTATES INVESTORS LLC",
-      "ownerMailAddress": "7144 E STETSON DR STE 300 SCOTTSDALE AZ USA 85251",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -252213,8 +250663,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911460",
       "address": "9621 E HORIZON DR   SCOTTSDALE  85262",
-      "ownerName": "GQ6 LLC",
-      "ownerMailAddress": "8924 E PINNACLE PEAK RD STE G5-450 SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -252570,8 +251018,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911859",
       "address": "10201 E JOY RANCH RD   SCOTTSDALE  85262",
-      "ownerName": "FUNK CHARLES J/LORRAINE",
-      "ownerMailAddress": "10653 CLARE WAY PLAIN CITY OH USA 43064",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -252930,8 +251376,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960642",
       "address": "37303 N 104TH PL   SCOTTSDALE  85262",
-      "ownerName": "NOONAN/RAMIREZ REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "37321 N 104TH PL SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -253279,8 +251723,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21704180",
       "address": "10040 E HAPPY VALLEY RD  391 SCOTTSDALE  85255",
-      "ownerName": "D&R EQUITIES LLC",
-      "ownerMailAddress": "6659 E CHOLLA DR PARADISE VALLEY AZ USA 852533170",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -253573,8 +252015,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21665339",
       "address": "8300 E DIXILETA DR  307 SCOTTSDALE  85266",
-      "ownerName": "STATUF LLLP",
-      "ownerMailAddress": "8300 E DIXILETA DR STE 300 SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -253856,8 +252296,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21762047",
       "address": "9290 E THOMPSON PEAK PKWY  426 SCOTTSDALE  85255",
-      "ownerName": "KINGSMEN DC L L C",
-      "ownerMailAddress": "3200 N HAYDEN RD STE 285 SCOTTSDALE AZ USA 85251",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -254154,8 +252592,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21707523",
       "address": "9402 E VIA MONTOYA    SCOTTSDALE  85255",
-      "ownerName": "GROVE JAMES B/LORI R",
-      "ownerMailAddress": "9391 E CALLE DE LAS SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -254487,8 +252923,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21707522",
       "address": "9450 E VIA MONTOYA    SCOTTSDALE  85255",
-      "ownerName": "VSM DEVELOPMENT LLC",
-      "ownerMailAddress": "10441 E PINNACLE PEAK RD SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -254820,8 +253254,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21708350",
       "address": "11323 E HIDEAWAY LN   SCOTTSDALE  85255",
-      "ownerName": "ALLSUP JAMES F/JEANINE",
-      "ownerMailAddress": "300 ALLSUP PL BELLEVILLE IL USA 622238625",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -255154,8 +253586,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956659B",
       "address": "11062 E TAOS DR   SCOTTSDALE  85262",
-      "ownerName": "WILLIAM J SICHKO TRUST",
-      "ownerMailAddress": "42383 N 111TH PL SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -255504,8 +253934,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21962388",
       "address": "10144 E MIRABEL CLUB DR   SCOTTSDALE  85262",
-      "ownerName": "HOF LLC",
-      "ownerMailAddress": "1303 N 136TH AVE OMAHA NE USA 68154",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -255854,8 +254282,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21673736",
       "address": "29645 N 109TH PL   SCOTTSDALE  85262",
-      "ownerName": "LYON DEVELOPMENT PARTNERS LLC",
-      "ownerMailAddress": "23623 N SCOTTSDALE RD STE D 3228 SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -256202,8 +254628,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21726029B",
       "address": "10011 E CHOLLA ST   SCOTTSDALE  85260",
-      "ownerName": "JASON DAVID H/LINDA L TR",
-      "ownerMailAddress": "10011 E CHOLLA ST SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -256525,8 +254949,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911609",
       "address": "9156 E HAPPY HOLLOW DR   SCOTTSDALE  85262",
-      "ownerName": "LORSUNG CHRISTOPHER ANTHONY/BOONE JANDEEN",
-      "ownerMailAddress": "9207 E BAJADA RD SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -256858,8 +255280,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21727034F",
       "address": "12140 N 106TH ST   SCOTTSDALE  85259",
-      "ownerName": "BLUE ENTERPRISE LLC",
-      "ownerMailAddress": "4455 E CAMELBACK RD STE D-275 PHOENIX AZ USA 85018",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -257222,8 +255642,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911742",
       "address": "9832 E MIRAMONTE DR   SCOTTSDALE  85262",
-      "ownerName": "MORTENSEN SIGNATURE HOMES OF ARIZONA LLC",
-      "ownerMailAddress": "PO BOX 132 FREEDOM WY USA 83120",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -257580,8 +255998,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21647281",
       "address": "8030 E SUNFLOWER CT   SCOTTSDALE  85266",
-      "ownerName": "SMALLWOOD TRENT WILSEY",
-      "ownerMailAddress": "7111 E TIERRA BUENA LN UNIT 337 SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -257891,8 +256307,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21726996",
       "address": "9763 E CORTEZ ST   SCOTTSDALE  85260",
-      "ownerName": "2 THE MOON LLC",
-      "ownerMailAddress": "7025 E VIA SOLERI DR SCOTTSDALE AZ USA 85251",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -258203,8 +256617,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21732639",
       "address": "10482 N COZY LN   SCOTTSDALE  85259",
-      "ownerName": "ESTARA DEVELOPMENT LLC",
-      "ownerMailAddress": "16220  N SCOTTSDALE  RD STE 300 SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -258532,8 +256944,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960332",
       "address": "38243 N 109TH ST   SCOTTSDALE  85262",
-      "ownerName": "BOSWELL STEPHEN T/KAREN A L",
-      "ownerMailAddress": "10812 E CELESTIAL DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -258888,8 +257298,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21727991",
       "address": "",
-      "ownerName": "KEVIN AND NICOLE JOHNSON FAMILY TRUST",
-      "ownerMailAddress": "7496 E PHANTOM WAY SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -259199,8 +257607,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956973",
       "address": "11089 E JIMSON LOCO LN   SCOTTSDALE  85262",
-      "ownerName": "VANTAGE",
-      "ownerMailAddress": "9860 E PEREGRINE PL SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -259547,8 +257953,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21959106",
       "address": "9791 E MADERA DR   SCOTTSDALE  85262",
-      "ownerName": "XEBA HOLDINGS LLC",
-      "ownerMailAddress": "4747 N 7TH ST STE 150 PHOENIX AZ USA 85014",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -259907,8 +258311,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956659A",
       "address": "11062 E TAOS DR   SCOTTSDALE  85262",
-      "ownerName": "CHEN YEN-HSU TR",
-      "ownerMailAddress": "1500 QUAIL ST STE 200 NEWPORT BEACH CA USA 92660",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -260267,8 +258669,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21665280",
       "address": "8300 E DIXILETA DR  254 SCOTTSDALE  85266",
-      "ownerName": "SCHWARTZSTEIN CHARLOTTE TR",
-      "ownerMailAddress": "4555 E MAYO BLVD UNIT 4315 PHOENIX AZ USA 850506962",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -260551,8 +258951,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21727025A",
       "address": "10401 E MARY KATHERINE DR   SCOTTSDALE  85259",
-      "ownerName": "10401 MARY KATHERINE LLC",
-      "ownerMailAddress": "10175 E CHOLLA SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -260874,8 +259272,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911768",
       "address": "37920 N 98TH PL   SCOTTSDALE  85262",
-      "ownerName": "PLUTH TRUST",
-      "ownerMailAddress": "9822 E SUNDANCE TRL SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -261232,8 +259628,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21674004T",
       "address": "",
-      "ownerName": "SCOTTSDALE NATIONAL GOLF CLUB LLC",
-      "ownerMailAddress": "11810 E RIO VERDE DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -261568,8 +259962,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911679",
       "address": "9998 E RISING SUN CT   SCOTTSDALE  85262",
-      "ownerName": "MORTENSEN SIGNATURE HOMES OF ARIZONA LLC",
-      "ownerMailAddress": "PO BOX 132 FREEDOM WY USA 83120",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -261926,8 +260318,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21721348",
       "address": "13108 N 117TH ST   SCOTTSDALE  85259",
-      "ownerName": "CACCIATORE NICOLA JR/ANDREA",
-      "ownerMailAddress": "9373 EDEN ROC DELRAY BEACH AZ USA 33446",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -262258,8 +260648,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911791",
       "address": "37862 N 97TH WAY   SCOTTSDALE  85262",
-      "ownerName": "KRESS INGRID M",
-      "ownerMailAddress": "4580 CHOCTAW TRL GREEN BAY WI USA 54313",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -262615,8 +261003,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960240",
       "address": "10650 E RISING SUN DR   SCOTTSDALE  85262",
-      "ownerName": "AARON M VANASSCHE REVOCABLE TRUST",
-      "ownerMailAddress": "28 E PASARO DR PHOENIX AZ USA 85085",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -262973,8 +261359,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21755312",
       "address": "11886 E MARIPOSA GRANDE DR   SCOTTSDALE  85255",
-      "ownerName": "LYON DEVELOPMENT PARTNERS LLC",
-      "ownerMailAddress": "23623 N SCOTTSDALE RD STE D3 PMB 22 SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -263333,8 +261717,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21726521",
       "address": "",
-      "ownerName": "BEBAF ENTERPRISES LLP",
-      "ownerMailAddress": "9930 E DESERT COVE AVE SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -263645,8 +262027,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21647308",
       "address": "33655 N 84TH ST   SCOTTSDALE  85266",
-      "ownerName": "TNT REAL ESTATE HOLDINGS 2 LLC",
-      "ownerMailAddress": "705 E COVEY LN PHOENIX AZ USA 85024",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -263996,8 +262376,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911646",
       "address": "37589 N 94TH ST   SCOTTSDALE  85262",
-      "ownerName": "MORTENSEN SIGNATURE HOMES OF AZ LLC",
-      "ownerMailAddress": "PO BOX 132 FREEDOM WY USA 83120",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -264342,8 +262720,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21672841",
       "address": "9812 E RUNNING DEER TRL   SCOTTSDALE  85262",
-      "ownerName": "MODERN EIGHTH WONDER LLC",
-      "ownerMailAddress": "10025 E DYNAMITE BLVD STE 101 SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -264700,8 +263076,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21668446",
       "address": "28212 N 70TH ST   SCOTTSDALE  85266",
-      "ownerName": "SYALLAN MARTIR KAUFAX TRUST",
-      "ownerMailAddress": "PO BOX 24678 TEMPE AZ USA 85285",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -265034,8 +263408,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960386",
       "address": "10945 E WILDCAT HILL RD   SCOTTSDALE  85262",
-      "ownerName": "ISTRATE EZECHIL/MARIA",
-      "ownerMailAddress": "18726 N 77TH AVE GLENDALE AZ USA 85308",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -265391,8 +263763,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21673562",
       "address": "11054 E SKINNER DR   SCOTTSDALE  85262",
-      "ownerName": "JAMES & JAMES CONSTRUCTION CORP",
-      "ownerMailAddress": "437 S MONTEZUMA ST STE 100 PRESCOTT AZ USA 86303",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -265729,8 +264099,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960005",
       "address": "38151 N BOULDER VIEW DR   SCOTTSDALE  85262",
-      "ownerName": "DAVIDSON JASON/AIMEE",
-      "ownerMailAddress": "PO BOX 617 SIASCONSET MA USA 02564",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -266086,8 +264454,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947392",
       "address": "11092 E DISTANT HILLS DR   SCOTTSDALE  85262",
-      "ownerName": "WINDWOOD GROUP LLC",
-      "ownerMailAddress": "11093 E ROLLING ROCK DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -266433,8 +264799,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911808",
       "address": "38725 N 102ND ST   SCOTTSDALE  85262",
-      "ownerName": "MORTENSEN SIGNATURE HOMES OF ARIZONA LLC",
-      "ownerMailAddress": "PO BOX 132 FREEDOM WY USA 83120",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -266794,8 +265158,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17614548",
       "address": "11968 N EAGLE RIDGE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "CLAUSEN FRANK V/CATHERINE A",
-      "ownerMailAddress": "11918 N EAGLE RIDGE DR SCOTTSDALE AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -267128,8 +265490,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21702476",
       "address": "10590 E PINNACLE PEAK RD   SCOTTSDALE  85255",
-      "ownerName": "ADAMO ROBERT",
-      "ownerMailAddress": "9448 E HIDDEN SPUR TRL SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -267462,8 +265822,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21211310",
       "address": "",
-      "ownerName": "WILTFEUER ROBERT M/MURPHY BETH ANN",
-      "ownerMailAddress": "26831 N 60TH ST SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -267809,8 +266167,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947695",
       "address": "41201 N 96TH ST   SCOTTSDALE  85262",
-      "ownerName": "TMS FAMILY TRUST",
-      "ownerMailAddress": "41249 N 96TH ST SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -268165,8 +266521,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911239",
       "address": "11056 E LOVING TREE LN   SCOTTSDALE  85262",
-      "ownerName": "D A CORBETT JR TRUST",
-      "ownerMailAddress": "10730 E CLINTON ST SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -268503,8 +266857,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21647015E",
       "address": "33703 N 84TH ST   SCOTTSDALE  85266",
-      "ownerName": "TNT REAL ESTATE HOLDINGS 2 LLC",
-      "ownerMailAddress": "705 E COVEY LN PHOENIX AZ USA 85024",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -268854,8 +267206,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21651006",
       "address": "7298 E SONORAN TRL   SCOTTSDALE  85266",
-      "ownerName": "WHISPER ROCK ESTATES LLC",
-      "ownerMailAddress": "7377 E DOUBLETREE RANCH RD STE 100 SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -269213,8 +267563,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956525",
       "address": "10148 E GROUNDCHERRY LN   SCOTTSDALE  85262",
-      "ownerName": "SIDNEY K WHITE REVOCABLE TRUST",
-      "ownerMailAddress": "311 W WALNUT ST INDIANAPOLIS IN USA 46202",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -269574,8 +267922,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21757478",
       "address": "25460 N 113TH WAY   SCOTTSDALE  85255",
-      "ownerName": "DIRK P AND KATHLEEN LANGE LIVING TRUST",
-      "ownerMailAddress": "11276 E DALE LN SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -269920,8 +268266,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960337",
       "address": "37987 N 109TH ST   SCOTTSDALE  85262",
-      "ownerName": "DECHANT FAMILY TRUST",
-      "ownerMailAddress": "PO BOX 2620 AVON CO USA 81620",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -270279,8 +268623,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17614517",
       "address": "11920 N SUNSET VISTA DR   FOUNTAIN HILLS  85268",
-      "ownerName": "AUZAS TRUST",
-      "ownerMailAddress": "11952 N SUNSET VISTA DR SCOTTSDALE AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -270614,8 +268956,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911770",
       "address": "37875 N 98TH PL   SCOTTSDALE  85262",
-      "ownerName": "MARK HANCOCK DEVELOPMENT CORPORATION",
-      "ownerMailAddress": "6607 N SCOTTSDALE RD STE H100 SCOTTSDALE AZ USA 85250",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -270971,8 +269311,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956545",
       "address": "10135 E FILAREE LN   SCOTTSDALE  85262",
-      "ownerName": "CITADEL NORTHWEST TRUST",
-      "ownerMailAddress": "1420 FIFTH AVE STE 4200 SEATTLE WA USA 98101",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -271310,8 +269648,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21668447",
       "address": "28221 N 69TH ST   SCOTTSDALE  85266",
-      "ownerName": "KAUFAX JEREL RYAN",
-      "ownerMailAddress": "28357 N 69TH ST SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -271642,8 +269978,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21702448",
       "address": "10801 E HAPPY VALLEY RD  117 SCOTTSDALE  85255",
-      "ownerName": "ROULEAU MICHAEL R/SUSAN M TR",
-      "ownerMailAddress": "5169 NE LAURECREST LN SEATTLE WA USA 98105",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -271935,8 +270269,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21222004A",
       "address": "",
-      "ownerName": "STEPHENSON LIVING TRUST",
-      "ownerMailAddress": "8295 E YEARLING RD SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -272299,8 +270631,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21222004B",
       "address": "",
-      "ownerName": "STEPHENSON LIVING TRUST",
-      "ownerMailAddress": "8295 E YEARLING RD SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -272663,8 +270993,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21224002",
       "address": "27223 N 64TH ST   SCOTTSDALE  85266",
-      "ownerName": "CONNIE JOANN GREGOIRE FAMILY TRUST",
-      "ownerMailAddress": "9435 N SUNSET RDG FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -272992,8 +271320,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21755664",
       "address": "24619 N 109TH PL   SCOTTSDALE  85255",
-      "ownerName": "LORI S EBANIETTI REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "10971 E TUSAYAN  TRL SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -273338,8 +271664,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960641",
       "address": "37243 N 104TH PL   SCOTTSDALE  85262",
-      "ownerName": "RUSSELL C PACKARD AND ANDREA HILL PACKARD FAMILY TRUST",
-      "ownerMailAddress": "153 N WILERNESS WAY LAWRENCE KS USA 66049",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -273687,8 +272011,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21224001",
       "address": "27241 N 64TH ST   SCOTTSDALE  85266",
-      "ownerName": "CONNIE JOANN GREGOIRE FAMILY TRUST",
-      "ownerMailAddress": "9435 N SUNSET RDG FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -274016,8 +272338,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960293",
       "address": "10974 E WINTER SUN DR   SCOTTSDALE  85262",
-      "ownerName": "KANTER RICKEY I/PATTY ANN",
-      "ownerMailAddress": "10254 N WILDWOOD CT MEQUON WI USA 53092",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -274374,8 +272694,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956516",
       "address": "10150 E FILAREE LN   SCOTTSDALE  85262",
-      "ownerName": "GREGG AND ROBYN MOSS REVOCABLE TRUST",
-      "ownerMailAddress": "3061 BLUE  SAGE TRL PARK CITY UT USA 84098",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -274723,8 +273041,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21962426",
       "address": "36859 N 101ST ST   SCOTTSDALE  85262",
-      "ownerName": "WILSON HARKEY FAMILY TRUST",
-      "ownerMailAddress": "518A SOUTHGATE AVE NASHVILLE TN USA 37203",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -275072,8 +273388,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21962357",
       "address": "10217 E MIRABEL CLUB DR   SCOTTSDALE  85262",
-      "ownerName": "BSH 2021 IRREVOCABLE TRUST",
-      "ownerMailAddress": "9928 E PALO BREA DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -275430,8 +273744,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960122",
       "address": "37650 N BOULDER VIEW DR   SCOTTSDALE  85262",
-      "ownerName": "DWSO TRUST",
-      "ownerMailAddress": "2619 E NORTH LN PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -275788,8 +274100,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960139",
       "address": "36956 N BOULDER VIEW DR   SCOTTSDALE  85262",
-      "ownerName": "FLOYD LEE VAUGHAN AND DONYA LYNN VAUGHAN REVOCABLE TRUST AGREEMENT",
-      "ownerMailAddress": "8003 W TONOPAH DR PEORIA AZ USA 85382",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -276122,8 +274432,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960258",
       "address": "10894 E RISING SUN DR   SCOTTSDALE  85262",
-      "ownerName": "LYON DEVELOPMENT PARTNERS LLC",
-      "ownerMailAddress": "4001 E MOUNTAIN SKY AVE STE 202 PHOENIX AZ USA 85044",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -276484,8 +274792,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21727034E",
       "address": "10535 E PARADISE DR   SCOTTSDALE  85259",
-      "ownerName": "BLUE ENTERPRISE LLC",
-      "ownerMailAddress": "4455 E CAMELBACK RD STE D-275 PHOENIX AZ USA 85018",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -276848,8 +275154,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21742268C",
       "address": "",
-      "ownerName": "HANGAR 424 TRUST",
-      "ownerMailAddress": "6233 E BETTY ELYSE LN SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -277159,8 +275463,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21959092",
       "address": "9615 E MADERA DR   SCOTTSDALE  85262",
-      "ownerName": "2011 TODD G SHAFFER REVOCABLE TRUST",
-      "ownerMailAddress": "PO BOX 10130 SAN JOSE CA USA 95117",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -277519,8 +275821,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21211278B",
       "address": "6169 E REDBIRD RD   SCOTTSDALE  85266",
-      "ownerName": "DOHM AMMOREN EDWARD/RIVER TRU",
-      "ownerMailAddress": "1946 W LARIAT LN PHOENIX AZ USA 85085",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -277877,8 +276177,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21674019",
       "address": "11326 E DALE LN   SCOTTSDALE  85262",
-      "ownerName": "KIMBERLY KAY MORRIS TRUST",
-      "ownerMailAddress": "11345 E MONUMENT DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -278201,8 +276499,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21962358",
       "address": "36525 N 101ST WAY   SCOTTSDALE  85262",
-      "ownerName": "MORTENSEN SIGNATURE HOMES OF ARIZONA LLC",
-      "ownerMailAddress": "PO BOX 132 FREEDOM WY USA 83120",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -278560,8 +276856,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21684189",
       "address": "28004 N 103RD PL   SCOTTSDALE  85262",
-      "ownerName": "DAVID ROSINSKY LIVING TRUST/PETER MAVOIDES FAMILY TRUST/SUSAN MAVOIDES DESCENDANTS TRUST",
-      "ownerMailAddress": "2006 S AUSTIN DR SIOUX FALLS SD USA 57105",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -278905,8 +277199,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21211063A",
       "address": "29205 N 59TH ST   SCOTTSDALE  85266",
-      "ownerName": "60 DYNAMITE NW",
-      "ownerMailAddress": "10869  N SCOTTSDALE RD 103-331 SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -279266,8 +277558,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21211063B",
       "address": "",
-      "ownerName": "60 DYNAMITE NW",
-      "ownerMailAddress": "10869  N SCOTTSDALE RD 103-331 SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -279617,8 +277907,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21742273",
       "address": "13168 E CIBOLA RD   SCOTTSDALE  85259",
-      "ownerName": "ZEID FAMILY REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "10997 N 138TH WAY SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -279941,8 +278229,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21633741",
       "address": "7323 E ARROYO HONDO RD   SCOTTSDALE  85266",
-      "ownerName": "MARTIN ROSA N",
-      "ownerMailAddress": "11112 GILCRIST CT POTOMAC MD USA 20854",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -280265,8 +278551,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956338",
       "address": "10372 E GROUNDCHERRY LN   SCOTTSDALE  85262",
-      "ownerName": "NEWSTROM GEORGE C/SUSAN S",
-      "ownerMailAddress": "10461 E PALO BREA DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -280624,8 +278908,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21672782",
       "address": "9985 E BALANCING ROCK RD   SCOTTSDALE  85262",
-      "ownerName": "STEYAERT XAVIER/VAN BOSSELE GENEVIEVE",
-      "ownerMailAddress": "1050 OLD CANTON RD MARIETTA GA USA 30068",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -280956,8 +279238,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21913082",
       "address": "41830 N 113TH PL   SCOTTSDALE  85262",
-      "ownerName": "AP140 LLC",
-      "ownerMailAddress": "8924 E PINNACLE PEAK RD STE G5 PMB 450 SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -281316,8 +279596,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21633720",
       "address": "7239 E ARROYO HONDO RD   SCOTTSDALE  85266",
-      "ownerName": "HATFIELD CAROL M  TR",
-      "ownerMailAddress": "942 TIRRILL FARMS RD ST LOUIS MO USA 63124",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -281640,8 +279918,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956364",
       "address": "41047 N 109TH PL   SCOTTSDALE  85262",
-      "ownerName": "AH3 LLC",
-      "ownerMailAddress": "8924 E PINNACLE PEAK  RD STE G5-450 SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -281974,8 +280250,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21208107",
       "address": "25046 N ROPING RD   SCOTTSDALE  85255",
-      "ownerName": "NOW BE LIGHT TRUST",
-      "ownerMailAddress": "25034 N ROPING RD SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -282296,8 +280570,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911266",
       "address": "38609 N BOULDER VIEW DR   SCOTTSDALE  85262",
-      "ownerName": "BANACH MICHAEL",
-      "ownerMailAddress": "38609 N BOULDER VIEW D SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -282639,8 +280911,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17614522",
       "address": "11760 N SUNSET VISTA DR   FOUNTAIN HILLS  85268",
-      "ownerName": "RCF TRUST",
-      "ownerMailAddress": "15645 E GREYSTONE DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -282972,8 +281242,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21210072",
       "address": "26813 N 70TH PL   SCOTTSDALE  85266",
-      "ownerName": "CONDREN DENISE A",
-      "ownerMailAddress": "5419 EDGEMOOR LN BETHESDA MD USA 20814",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -283305,8 +281573,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17469004A",
       "address": "8637 E INDIAN BEND RD   SCOTTSDALE  85250",
-      "ownerName": "GEISSEL CHASE GREGORY/BRITNY ANN",
-      "ownerMailAddress": "5400 W 149TH PL UNIT 3 HAWTHORNE CA USA 90250",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -283661,8 +281927,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21742272",
       "address": "13192 E CIBOLA RD   SCOTTSDALE  85259",
-      "ownerName": "MAHAJANI FAMILY TRUST",
-      "ownerMailAddress": "8940 E CHARTER OAK DR SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -283985,8 +282249,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21732637",
       "address": "10434 N COZY LN   SCOTTSDALE  85259",
-      "ownerName": "ESTARA DEVELOPMENT LLC",
-      "ownerMailAddress": "16220  N SCOTTSDALE  RD STE 300 SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -284313,8 +282575,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21651301",
       "address": "34598 N 87TH WAY   SCOTTSDALE  85266",
-      "ownerName": "REMO LAND DEVELOPMENT LLC",
-      "ownerMailAddress": "4326 E PARADISE LN PHOENIX AZ USA 85032",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -284637,8 +282897,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956991",
       "address": "",
-      "ownerName": "RIGI NARGIS",
-      "ownerMailAddress": "8787 N SCOTTSDALE RD STE 218 SCOTTSDALE AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -284993,8 +283251,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21702075",
       "address": "10801 E HAPPY VALLEY RD  43 SCOTTSDALE  85255",
-      "ownerName": "MONTE DANIEL F/MICHELLE L",
-      "ownerMailAddress": "10801 E HAPPY VALLEY RD LOT 42 SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -285284,8 +283540,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21673486",
       "address": "10724 E SKINNER DR   SCOTTSDALE  85262",
-      "ownerName": "FAUST FAMILY TRUST",
-      "ownerMailAddress": "5979 VISTA DE LA LUZ WOODLAND HILLS CA USA 91367",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -285642,8 +283896,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21647252B",
       "address": "34481 N 86TH PL   SCOTTSDALE  85266",
-      "ownerName": "FARRELL JASON FIELDING/MICHELLE",
-      "ownerMailAddress": "8177 E SMOKEHOUSE TRL SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -285965,8 +284217,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21672808",
       "address": "10139 E CINDER CONE TRL   SCOTTSDALE  85262",
-      "ownerName": "EDWARD AND LARUE FAMILY TRUST",
-      "ownerMailAddress": "25764 N 104TH WAY SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -286309,8 +284559,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17614519",
       "address": "11856 N SUNSET VISTA DR   FOUNTAIN HILLS  85268",
-      "ownerName": "RODENBURG INVESTMENTS LLC",
-      "ownerMailAddress": "7640 N VIA DE MANANA SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -286644,8 +284892,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21704389",
       "address": "9395 E BRONCO TRL   SCOTTSDALE  85255",
-      "ownerName": "ATL FAMILY TRUST",
-      "ownerMailAddress": "5212 E MURIEL DR SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -286995,8 +285241,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21962438",
       "address": "10039 E ANIKO DR   SCOTTSDALE  85262",
-      "ownerName": "MORTENSEN SIGNATURE HOMES OF ARIZONA LLC",
-      "ownerMailAddress": "PO BOX 132 FREEDOM WY USA 831200132",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -287348,8 +285592,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21744362",
       "address": "11922 N 123RD WAY   SCOTTSDALE  85259",
-      "ownerName": "KRAWETZ FAMILY LIVING TRUST",
-      "ownerMailAddress": "8060 E GELDING DR STE 103 SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -287660,8 +285902,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21744361",
       "address": "11970 N 123RD WAY   SCOTTSDALE  85259",
-      "ownerName": "RECKELL TIMOTHY J/SUSAN L TR",
-      "ownerMailAddress": "PO BOX 17714 FOUNTAIN HILLS AZ USA 85269",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -287972,8 +286212,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21208127B",
       "address": "8730 E YEARLING RD   SCOTTSDALE  85255",
-      "ownerName": "MICHAEL C KALMANSOHN LIVING TRUST",
-      "ownerMailAddress": "8716 E YEARLING RD SCOTTSDALE AZ USA 852551486",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -288305,8 +286543,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956642",
       "address": "10798 E SANTA FE TRL   SCOTTSDALE  85262",
-      "ownerName": "SALIBA COLIN",
-      "ownerMailAddress": "10824 E SANTA FE TRL SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -288661,8 +286897,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911477",
       "address": "9655 E RISING SUN DR   SCOTTSDALE  85262",
-      "ownerName": "BULLARD BRADLEY S/CATHLEEN M",
-      "ownerMailAddress": "34 ROBYN WAY FARMINGTON UT USA 84025",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -289019,8 +287253,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21702499",
       "address": "24200 N ALMA SCHOOL RD  14 SCOTTSDALE  85255",
-      "ownerName": "JOHN & JUDY RICE REVOCABLE TRUST",
-      "ownerMailAddress": "24200 N ALMA SCHOOL RD UNIT 13 SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -289311,8 +287543,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960274",
       "address": "10747 E RISING SUN DR   SCOTTSDALE  85262",
-      "ownerName": "RISING STAR 41 LLC",
-      "ownerMailAddress": "29068 N 108TH ST SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -289670,8 +287900,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960189",
       "address": "36340 N BOULDER VIEW DR   SCOTTSDALE  85262",
-      "ownerName": "MAGON CARLO/RIEDL LYNN",
-      "ownerMailAddress": "36388 N 110TH WY SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -290002,8 +288230,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956232",
       "address": "40948 N 107TH PL   SCOTTSDALE  85262",
-      "ownerName": "LACROSSE FAMILY 1998 FAMILY BUSINESS TRUST",
-      "ownerMailAddress": "PO BOX 6069 DEPT 140 INDIANAPOLIS IN USA 46206",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -290348,8 +288574,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21704110",
       "address": "10040 E HAPPY VALLEY RD  309 SCOTTSDALE  85255",
-      "ownerName": "RX INVESTMENTS LLC",
-      "ownerMailAddress": "PO BOX 26314 SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -290632,8 +288856,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21647284",
       "address": "8099 E SUNFLOWER CT   SCOTTSDALE  85266",
-      "ownerName": "HG GROUP LLC",
-      "ownerMailAddress": "30 N GOULD ST STE R SHERIDAN WY USA 82801",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -290945,8 +289167,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911789",
       "address": "9797 E MIRAMONTE DR   SCOTTSDALE  85262",
-      "ownerName": "GARY W MOSELLE DECLARATION OF FAMILY TRUST",
-      "ownerMailAddress": "9809 E MIRAMONTE DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -291303,8 +289523,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21211282",
       "address": "26744 N 60TH ST   SCOTTSDALE  85266",
-      "ownerName": "KENNEDY JEAN",
-      "ownerMailAddress": "26962 N 60TH ST PHOENIX AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -291652,8 +289870,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21667180E",
       "address": "",
-      "ownerName": "SIFFORD RANDY H / DIANA L",
-      "ownerMailAddress": "31016 N 71ST ST CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -291998,8 +290214,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960289A",
       "address": "11022 E WINTER SUN DR   SCOTTSDALE  85262",
-      "ownerName": "LAWRENCE AND RHONDA DUBIN LIVING TRUST",
-      "ownerMailAddress": "11010 E WINTER SUN DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -292355,8 +290569,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960154",
       "address": "36469 N BOULDER VIEW DR   SCOTTSDALE  85262",
-      "ownerName": "JIM THOMAS LLC",
-      "ownerMailAddress": "1252 S PORTER CT GILBERT AZ USA 85296",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -292690,8 +290902,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21721105",
       "address": "11532 E DREYFUS AVE   SCOTTSDALE  85259",
-      "ownerName": "11532 DREYFUS LLC",
-      "ownerMailAddress": "1703 E BETHANY HOME RD PHOENIX AZ USA 85016",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -293015,8 +291225,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960905",
       "address": "39024 N 110TH PL   SCOTTSDALE  85262",
-      "ownerName": "SHAMES JOANNA",
-      "ownerMailAddress": "16 BLACK OAK RD WAYLAND MA USA 01778",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -293375,8 +291583,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21673693",
       "address": "29569 N 105TH WAY   SCOTTSDALE  85262",
-      "ownerName": "THOMAS A KOSER AND DIANNE M W KOSER TRUST",
-      "ownerMailAddress": "1946 19TH ST RICE LAKE WI USA 54868",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -293733,8 +291939,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911790",
       "address": "37905 N 97TH PL   SCOTTSDALE  85262",
-      "ownerName": "SIS CAPITAL LLC",
-      "ownerMailAddress": "5719 W ARROWHEAD LAKES DR GLENDALE AZ USA 85308",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -294082,8 +292286,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21647988",
       "address": "34270 N 86TH PL   SCOTTSDALE  85266",
-      "ownerName": "CHORNEY DAVID N/TINA D",
-      "ownerMailAddress": "34262 N 86TH PL SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -294404,8 +292606,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947486",
       "address": "42159 N 108TH PL   SCOTTSDALE  85262",
-      "ownerName": "MICKEY D KANE REVOCABLE TRUST/WILLS DONALD H/SUE B",
-      "ownerMailAddress": "42159 N 108TH PL SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -294754,8 +292954,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21665297",
       "address": "8300 E DIXILETA DR  265 SCOTTSDALE  85266",
-      "ownerName": "POLZIN DOUG/JOANNA",
-      "ownerMailAddress": "8422 HIGH RIDGE CT CASTLE PINES CO USA 80108",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -295037,8 +293235,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21222024A",
       "address": "",
-      "ownerName": "HUNSBERGER RICHARD A",
-      "ownerMailAddress": "8711 E PINNACLE PEAK RD SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -295396,8 +293592,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21208115",
       "address": "8305 E BUCKSKIN TRL   SCOTTSDALE  85255",
-      "ownerName": "AUSTIN FRANCES J TR",
-      "ownerMailAddress": "7502 N LAS BRISAS LN SCOTTSDALE AZ USA 85353",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -295718,8 +293912,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21224026",
       "address": "27040 N 65TH PL   SCOTTSDALE  85266",
-      "ownerName": "ANDERSON SUSAN/GEORGE",
-      "ownerMailAddress": "310 ROSLYN BLVD NORTH VANCOUVER BC CAN V7G 1N9",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -296042,8 +294234,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960252",
       "address": "38897 N 107TH WAY   SCOTTSDALE  85262",
-      "ownerName": "DAVID B BUCK AND PATRICIA A BUCK TRUST",
-      "ownerMailAddress": "10932 E TAOS DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -296402,8 +294592,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21704175",
       "address": "10040 E HAPPY VALLEY RD  386 SCOTTSDALE  85255",
-      "ownerName": "SESSIER JON E/MARIA J",
-      "ownerMailAddress": "10040 E HAPPY VALLEY RD UNIT 386 SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -296693,8 +294881,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21732638",
       "address": "10458 N COZY LN   SCOTTSDALE  85259",
-      "ownerName": "ESTARA DEVELOPMENT LLC",
-      "ownerMailAddress": "16220  N SCOTTSDALE  RD STE 300 SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -297032,8 +295218,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21210358",
       "address": "6897 E LOMAS VERDES DR   SCOTTSDALE  85266",
-      "ownerName": "WHISPER DIRT LLC",
-      "ownerMailAddress": "11934 E MERCER LN SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -297365,8 +295549,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21673556",
       "address": "11060 E BALANCING ROCK RD   SCOTTSDALE  85262",
-      "ownerName": "ARENS JEREMY R/YAA K",
-      "ownerMailAddress": "20600 N 55TH ST UNIT 567 PHOENIX AZ USA 85054",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -297722,8 +295904,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21667245A",
       "address": "30598 N SCOTTSDALE RD   SCOTTSDALE  85266",
-      "ownerName": "MATIS PAVEL/LIVIA",
-      "ownerMailAddress": "11420 N 122ND PL SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -298054,8 +296234,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21962423",
       "address": "10151 E ANIKO DR   SCOTTSDALE  85262",
-      "ownerName": "PEAK ONE INVESTMENTS LLC",
-      "ownerMailAddress": "7410 E PINNACLE PEAK RD 116 SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -298402,8 +296580,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21762045",
       "address": "9290 E THOMPSON PEAK PKWY  424 SCOTTSDALE  85255",
-      "ownerName": "KINGSMEN DC L L C",
-      "ownerMailAddress": "3200 N HAYDEN RD STE 285 SCOTTSDALE AZ USA 85251",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -298700,8 +296876,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21913396",
       "address": "9741 E SUNDANCE TRL   SCOTTSDALE  85262",
-      "ownerName": "SUN253 LLC",
-      "ownerMailAddress": "8924 E PINNACLE PEAK RD UNIT G5-450 SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -299058,8 +297232,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21962361",
       "address": "36399 N 101ST WAY   SCOTTSDALE  85262",
-      "ownerName": "KAREN MIGNERON REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "36399 N 101ST WAY SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -299403,8 +297575,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21208389",
       "address": "8764 E ROWEL RD   SCOTTSDALE  85255",
-      "ownerName": "AKKAD FERAS M/ SAMIA H",
-      "ownerMailAddress": "6310 E THOMAS RD STE 324 SCOTTSDALE AZ USA 85251",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -299735,8 +297905,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17614518",
       "address": "11888 N SUNSET VISTA DR   FOUNTAIN HILLS  85268",
-      "ownerName": "WOODS FAMILY TRUST",
-      "ownerMailAddress": "6612 W GOLD MOUNTAIN  PASS PHOENIX AZ USA 85083",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -300094,8 +298262,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21669047E",
       "address": "29637 N 76TH ST   SCOTTSDALE  85266",
-      "ownerName": "MCLAUGHLIN CHARLES R/ALICE B TR",
-      "ownerMailAddress": "10420 E MERCER LN SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -300444,8 +298610,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21677161",
       "address": "27870 N 135TH PL   SCOTTSDALE  85262",
-      "ownerName": "C-A DESERT ESTATES INVESTORS LLC",
-      "ownerMailAddress": "7144 E STETSON DR STE 300 SCOTTSDALE AZ USA 85251",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -300774,8 +298938,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911455",
       "address": "38205 N 95TH WAY   SCOTTSDALE  85262",
-      "ownerName": "POPSON LIVING TRUST",
-      "ownerMailAddress": "11529 E SALERO DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -301131,8 +299293,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21652079",
       "address": "8477 E HOMESTEAD CIR   SCOTTSDALE  85266",
-      "ownerName": "TBD GLENN EAGLES LLC",
-      "ownerMailAddress": "11170 KLIESEN ST DODGE CITY KS USA 67801",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -301466,8 +299626,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960264",
       "address": "11041 E RISING SUN DR   SCOTTSDALE  85262",
-      "ownerName": "DIAMOND RIM DEVELOPMENT LLC",
-      "ownerMailAddress": "220 COYOTE WILLOW DR COLORADO SPRINGS CO USA 80921",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -301825,8 +299983,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21711058",
       "address": "10150 E HUALAPAI DR   SCOTTSDALE  85255",
-      "ownerName": "HSLEAF LLC",
-      "ownerMailAddress": "9948 E TOMS THUMB SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -302182,8 +300338,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21668071C",
       "address": "7119 E MARK LN   SCOTTSDALE  85266",
-      "ownerName": "CHERRY PROPERTIES LLC/DARIUS AND NAVAZ GHASWALA FAMILY TRUST",
-      "ownerMailAddress": "7501 E MCCORMICK PKWY SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -302515,8 +300669,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956345",
       "address": "10351 E GROUNDCHERRY LN   SCOTTSDALE  85262",
-      "ownerName": "STRONG ROGER L JR/NANCY E",
-      "ownerMailAddress": "6 RIDGEVIEW CIRLCE ARMONK NY USA 10504",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -302866,8 +301018,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21665114",
       "address": "30600 N PIMA RD  103 SCOTTSDALE  85266",
-      "ownerName": "D & L MOSS REVOCABLE TRUST",
-      "ownerMailAddress": "30600 N PIMA RD UNIT 102 SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -303150,8 +301300,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21702861",
       "address": "11501 E BLACK ROCK RD   SCOTTSDALE  85255",
-      "ownerName": "TAYLOR PHYLLIS M",
-      "ownerMailAddress": "11485 E BLACK ROCK RD SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -303508,8 +301656,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956641",
       "address": "10772 E SANTA FE TRL   SCOTTSDALE  85262",
-      "ownerName": "SALIBA BRENDAN",
-      "ownerMailAddress": "10824 E SANTA FE TRL SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -303867,8 +302013,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21665081",
       "address": "30600 N PIMA RD  70 SCOTTSDALE  85266",
-      "ownerName": "BRODEUR FAMILY REVOCABLE TRUST",
-      "ownerMailAddress": "17 W SOAP CREEK TRL FLAGSTAFF AZ USA 86005",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -304151,8 +302295,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21677163",
       "address": "",
-      "ownerName": "C-A DESERT ESTATES INVESTORS LLC",
-      "ownerMailAddress": "7144 E STETSON DR STE 300 SCOTTSDALE AZ USA 85251",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -304516,8 +302658,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21203370",
       "address": "8660 E LA JUNTA RD   SCOTTSDALE  85255",
-      "ownerName": "FAFITIS APOSTOLOS/ERIETTA",
-      "ownerMailAddress": "7031 N VIA DE MANANA SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -304874,8 +303014,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21673541",
       "address": "11100 E CINDER CONE TRL   SCOTTSDALE  85262",
-      "ownerName": "KAD LIVING TRUST",
-      "ownerMailAddress": "PO BOX 1496 SAN CLEMENTE CA USA 92674",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -305223,8 +303361,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960451",
       "address": "36388 N 105TH PL   SCOTTSDALE  85262",
-      "ownerName": "MCCRANN FAMILY TRUST",
-      "ownerMailAddress": "PO BOX 4875 SCOTTSDALE AZ USA 85261",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -305580,8 +303716,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21704172",
       "address": "10040 E HAPPY VALLEY RD  383 SCOTTSDALE  85255",
-      "ownerName": "AARON L ANGELO GST TRUST-II",
-      "ownerMailAddress": "6701 HIGHLAND DR VANCOUVER WA USA 98661",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -305873,8 +304007,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21962417",
       "address": "36983 N 101ST WAY   SCOTTSDALE  85262",
-      "ownerName": "MORTENSEN SIGNATURE HOMES OF ARIZONA LLC",
-      "ownerMailAddress": "PO BOX 132 FREEDOM WY USA 83120",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -306227,8 +304359,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17614531",
       "address": "11917 N SUNSET VISTA DR   FOUNTAIN HILLS  85268",
-      "ownerName": "DAVID M AND ELIZABETH M POJMAN 2016 REV TRUST",
-      "ownerMailAddress": "11949 N SUNSET VISTA DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -306561,8 +304691,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21634278",
       "address": "8681 E TECOLOTE CIR   SCOTTSDALE  85266",
-      "ownerName": "KELLY CHRISTOPHER/DUFFY KELLY A/IRENE KELLY IRREVOCABLE TRUST",
-      "ownerMailAddress": "299 LITTLE PLAINS RD HUNTINGTON NY USA 11743",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -306919,8 +305047,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21634272",
       "address": "35815 N 87TH WAY   SCOTTSDALE  85266",
-      "ownerName": "MLECZKO WALTER",
-      "ownerMailAddress": "12642 N 50TH PL SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -307275,8 +305401,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21221010B",
       "address": "27812 N 78TH ST   SCOTTSDALE  85266",
-      "ownerName": "JET STAR WEST INC",
-      "ownerMailAddress": "27812 N 78TH ST SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -307611,8 +305735,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21742072A",
       "address": "12038 N 132ND ST   SCOTTSDALE  85259",
-      "ownerName": "MADHAVI S GUPTA 2013 TRUST",
-      "ownerMailAddress": "1025 VOLTZ RD NORTHBROOK IL USA 60062",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -307936,8 +306058,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956470",
       "address": "9938 E GROUNDCHERRY LN   SCOTTSDALE  85262",
-      "ownerName": "REX C SHORT REVOCABLE TRUST",
-      "ownerMailAddress": "9962 E FILAREE LN SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -308270,8 +306390,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960326",
       "address": "10852 E SUNDANCE TRL   SCOTTSDALE  85262",
-      "ownerName": "10852 E SUNDANCE TRAIL LLC",
-      "ownerMailAddress": "10115 E BELL RD STE 107 PMB 473 SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -308627,8 +306745,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21673544",
       "address": "11028 E CINDER CONE TRL   SCOTTSDALE  85262",
-      "ownerName": "FARRELL WILLIAM/BUFFY",
-      "ownerMailAddress": "2522 N 159TH ST OMAHA NE USA 68116",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -308975,8 +307091,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960143",
       "address": "36621 N NORTHVIEW LN   SCOTTSDALE  85262",
-      "ownerName": "JOANNE T ALMIRO REVOCABLE TRUST",
-      "ownerMailAddress": "36495 N BOULDER VIEW DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -309308,8 +307422,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911658",
       "address": "38105 N 95TH WAY   SCOTTSDALE  85262",
-      "ownerName": "MORTENSEN SIGNATURE HOMES OF AZ LLC",
-      "ownerMailAddress": "PO BOX 132 FREEDOM WY USA 83120",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -309666,8 +307778,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960238",
       "address": "10619 E RISING SUN DR   SCOTTSDALE  85262",
-      "ownerName": "QUINN ROBERT/MCDONALD KATHLEEN J",
-      "ownerMailAddress": "2450 NE MARY ROSE PL STE 200 BEND OR USA 97701",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -310025,8 +308135,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21962405",
       "address": "10249 E ANIKO DR   SCOTTSDALE  85262",
-      "ownerName": "PLATT FAMILY REVOCABLE TRUST",
-      "ownerMailAddress": "10991 E OATMAN DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -310373,8 +308481,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21685007G",
       "address": "",
-      "ownerName": "MCARTOR SURVIVORS TRUST TRUST A",
-      "ownerMailAddress": "10104 E CHOLLA ST SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -310697,8 +308803,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21634279C",
       "address": "8617 E TECOLOTE CIR   SCOTTSDALE  85266",
-      "ownerName": "SP REAL ESTATE LLC",
-      "ownerMailAddress": "526 W VISTA AVE PHOENIX AZ USA 85021",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -311056,8 +309160,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960169",
       "address": "36819 N NORTHVIEW LN   SCOTTSDALE  85262",
-      "ownerName": "WILLENBORG LIVING TRUST",
-      "ownerMailAddress": "10998 E LA VERNA WAY SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -311413,8 +309515,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21732014E",
       "address": "",
-      "ownerName": "VINCENZO ROSSIELLO AND NUNZIA ROSSIELLO LIVING TRUST",
-      "ownerMailAddress": "12495 E GOLD DUST AVE SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -311725,8 +309825,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21704169",
       "address": "10040 E HAPPY VALLEY RD  380 SCOTTSDALE  85255",
-      "ownerName": "ROYAL APARTMENTS INC",
-      "ownerMailAddress": "3 CHARTER OAK PL HARFORD CT USA 06106",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -312019,8 +310117,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956101",
       "address": "39533 N 106TH ST   SCOTTSDALE  85262",
-      "ownerName": "CAROLYN DAMRON REVOCABLE TRUST",
-      "ownerMailAddress": "PO BOX 3486 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -312371,8 +310467,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21726980",
       "address": "9959 E YUCCA ST   SCOTTSDALE  85260",
-      "ownerName": "CARDELLO FRANK P/RITA G TR",
-      "ownerMailAddress": "9940 E YUCCA ST SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -312694,8 +310788,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21665145",
       "address": "8400 E DIXILETA DR  122 SCOTTSDALE  85266",
-      "ownerName": "CHOATE ANDREA J/JUDSON C",
-      "ownerMailAddress": "8400 E DIXILETA DR UNIT 115 SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -312975,8 +311067,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956137",
       "address": "39811 N 105TH WAY   SCOTTSDALE  85262",
-      "ownerName": "MORTENSEN SIGNATURE HOMES OF ARIZONA LLC",
-      "ownerMailAddress": "PO BOX 132 FREEDOM WY USA 83120",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -313327,8 +311417,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21767216",
       "address": "13784 E GARY RD   SCOTTSDALE  85259",
-      "ownerName": "WEISHAAR OLIVER H",
-      "ownerMailAddress": "10016 E SUNNYSLOPE LN SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -313659,8 +311747,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947741",
       "address": "9776 E HONEY MESQUITE DR   SCOTTSDALE  85262",
-      "ownerName": "SAGUARO FOREST I LP",
-      "ownerMailAddress": "ZLJDELAAN 20 2594 BV THE HAGUE  NLD",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -314021,8 +312107,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947403",
       "address": "11130 E ROLLING ROCK DR   SCOTTSDALE  85262",
-      "ownerName": "POPSON LIVING TRUST",
-      "ownerMailAddress": "11529 E SALERO DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -314356,8 +312440,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21677139",
       "address": "27776 N 132ND PL   SCOTTSDALE  85262",
-      "ownerName": "C-A DESERT ESTATES L L C",
-      "ownerMailAddress": "2555 E CAMELBACK RD STE 770 PHOENIX AZ USA 85016",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -314695,8 +312777,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911798",
       "address": "10036 E SUNDANCE TRL   SCOTTSDALE  85262",
-      "ownerName": "FJ VAN ETTEN TRUST",
-      "ownerMailAddress": "10043 E GOLF TRL SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -315051,8 +313131,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21702071",
       "address": "10801 E HAPPY VALLEY RD  39 SCOTTSDALE  85255",
-      "ownerName": "SLYKER TRUST",
-      "ownerMailAddress": "2829 S RIATA CT GILBERT AZ USA 852951665",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -315344,8 +313422,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21677140",
       "address": "27824 N 132ND PL   SCOTTSDALE  85262",
-      "ownerName": "C-A DESERT ESTATES L L C",
-      "ownerMailAddress": "2555 E CAMELBACK RD STE 770 PHOENIX AZ USA 85016",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -315684,8 +313760,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956517",
       "address": "10164 E FILAREE LN   SCOTTSDALE  85262",
-      "ownerName": "BESEMER DOUGLAS P/NANCY L TR",
-      "ownerMailAddress": "10178 E FILAREE LN SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -316031,8 +314105,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17614525",
       "address": "11664 N SUNSET VISTA DR   FOUNTAIN HILLS  85268",
-      "ownerName": "TIBSHRAENY ENTERPRISES LTD",
-      "ownerMailAddress": "PO BOX 7900 CHANDLER AZ USA 85246",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -316356,8 +314428,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960251",
       "address": "38896 N 107TH WAY   SCOTTSDALE  85262",
-      "ownerName": "BEK 818 LLC",
-      "ownerMailAddress": "11035 N GARLAND CIR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -316716,8 +314786,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947214C",
       "address": "11172 E HONEY MESQUITE DR   SCOTTSDALE  85262",
-      "ownerName": "PELZ HARRY/MARILYN R TR",
-      "ownerMailAddress": "318 W SEACROFT CT MEQUON WI USA 53092",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -317076,8 +315144,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21673533",
       "address": "29676 N 110TH ST   SCOTTSDALE  85262",
-      "ownerName": "JAMES AND NORMA SMITH REVOCABLE TRUST",
-      "ownerMailAddress": "PO BOX 190369 DALLAS TX USA 75219",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -317426,8 +315492,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960330",
       "address": "38198 N 109TH ST   SCOTTSDALE  85262",
-      "ownerName": "CR REVOCABLE TRUST",
-      "ownerMailAddress": "4102 N HACKBERRY WAY BOISE ID USA 83702",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -317784,8 +315848,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21684060",
       "address": "27472 N 97TH PL   SCOTTSDALE  85262",
-      "ownerName": "SPECTER SHANIN/TRACEY",
-      "ownerMailAddress": "1525 LOCUST ST 19TH FLR PHILADELPHIA PA USA 19102",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -318144,8 +316206,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960430",
       "address": "10334 E WILDCAT TRL   SCOTTSDALE  85262",
-      "ownerName": "GARY LAUER 2014 TRUST",
-      "ownerMailAddress": "10360 E WILDCAT  TRL SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -318501,8 +316561,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21704238",
       "address": "10040 E HAPPY VALLEY RD  227 SCOTTSDALE  85255",
-      "ownerName": "STILLMAN J FREDERICK III/DEBRA C",
-      "ownerMailAddress": "175 RIVERSIDE DR 1E NEW YORK NY USA 10024",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -318785,8 +316843,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21677145",
       "address": "13306 E HEDGEHOG PL   SCOTTSDALE  85262",
-      "ownerName": "C-A DESERT ESTATES L L C",
-      "ownerMailAddress": "2555 E CAMELBACK RD STE 770 PHOENIX AZ USA 85016",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -319125,8 +317181,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21755689",
       "address": "25183 N 107TH WAY   SCOTTSDALE  85255",
-      "ownerName": "PRESTON LLOYD R/SUSAN R",
-      "ownerMailAddress": "10814 E BUCKSKIN TRL SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -319482,8 +317536,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21665298",
       "address": "8300 E DIXILETA DR  266 SCOTTSDALE  85266",
-      "ownerName": "SHANHOLT KERN HOLDINGS LLC",
-      "ownerMailAddress": "11034 E ROLLING ROCK DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -319766,8 +317818,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956453",
       "address": "39753 N 98TH WAY   SCOTTSDALE  85262",
-      "ownerName": "LEEB PETER/DEBORAH",
-      "ownerMailAddress": "1646 SPRUCE HIGLAND PARK IL USA 60035",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -320100,8 +318150,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21677146",
       "address": "13262 E HEDGEHOG PL   SCOTTSDALE  85262",
-      "ownerName": "C-A DESERT ESTATES L L C",
-      "ownerMailAddress": "2555 E CAMELBACK RD STE 770 PHOENIX AZ USA 85016",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -320439,8 +318487,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21647351C",
       "address": "8595 E EAGLE FEATHER RD   SCOTTSDALE  85266",
-      "ownerName": "CENFIN LLC",
-      "ownerMailAddress": "141 W JACKSON BLVD STE 500 CHICAGO IL USA 60604",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -320789,8 +318835,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21962410",
       "address": "36875 N 102ND PL   SCOTTSDALE  85262",
-      "ownerName": "MAIKAI AINA HOLDINGS LLC/FUND I LUMTUR LLC",
-      "ownerMailAddress": "4009 E DESERT CREST DR PARADISE VALLEY AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -321139,8 +319183,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21673482",
       "address": "10620 E SKINNER DR   SCOTTSDALE  85262",
-      "ownerName": "STICKNEY MICHAEL L/SHARON E",
-      "ownerMailAddress": "10609 E CINDER CONE TRL SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -321486,8 +319528,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21665296",
       "address": "8300 E DIXILETA DR   SCOTTSDALE  85266",
-      "ownerName": "BLOMQUIST SCOTT/MICHELLE",
-      "ownerMailAddress": "8300 E DIXILET DR UNIT 263 SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -321835,8 +319875,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960455",
       "address": "36325 N 105TH PL   SCOTTSDALE  85262",
-      "ownerName": "MIHAESCU ANDREI",
-      "ownerMailAddress": "36325 N 105TH PL SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -322179,8 +320217,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21634141",
       "address": "35047 N 86TH WAY   SCOTTSDALE  85266",
-      "ownerName": "JORDE FARMS 3 LLC",
-      "ownerMailAddress": "PO BOX 8173 CAVE CREEK AZ USA 85327",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -322502,8 +320538,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21707455",
       "address": "22375 N 97TH ST   SCOTTSDALE  85255",
-      "ownerName": "TIGLIAS JOHN N/POLYXENI",
-      "ownerMailAddress": "25 WOODCREST DR SYOSSET NY USA 11791",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -322863,8 +320897,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21673013",
       "address": "28732 N 107TH ST   SCOTTSDALE  85262",
-      "ownerName": "WESTTOWN HOLDINGS LLC",
-      "ownerMailAddress": "7748 W PINNACLE PEAK RD PEORIA AZ USA 85383",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -323210,8 +321242,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21962433",
       "address": "36896 N 101ST ST   SCOTTSDALE  85262",
-      "ownerName": "MORTENSEN SIGNATURE HOMES OF ARIZONA LLC",
-      "ownerMailAddress": "7944 E BECK LN UNIT 201 SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -323563,8 +321593,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21634273",
       "address": "35922 N 87TH WAY   SCOTTSDALE  85266",
-      "ownerName": "SEIFRIED DAVID",
-      "ownerMailAddress": "4725 S SANTA FE  CIR ENGLEWOOD CO USA 80110",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -323921,8 +321949,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21956036",
       "address": "10356 E FILAREE LN   SCOTTSDALE  85262",
-      "ownerName": "KELLER BRETT/MARCIE",
-      "ownerMailAddress": "10356 E FILAREE LN SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -324279,8 +322305,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21962421",
       "address": "36924 N 101ST WAY   SCOTTSDALE  85262",
-      "ownerName": "ELIZABETH FRANZESE REVOCABLE TRUST",
-      "ownerMailAddress": "36924 N 101ST WAY SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -324627,8 +322651,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21947464",
       "address": "10750 E DISTANT HILLS DR   SCOTTSDALE  85262",
-      "ownerName": "HALL SCOTT/KAREN B",
-      "ownerMailAddress": "PO BOX 159 KIRKLAND WA USA 98083",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -324975,8 +322997,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21211302A",
       "address": "5725 E REDBIRD RD   SCOTTSDALE  85266",
-      "ownerName": "MCGHEE DREW/JODI SCOTT",
-      "ownerMailAddress": "5717 E REDBIRD RD SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -325332,8 +323352,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21732070D",
       "address": "12655 E TURQUOISE AVE   SCOTTSDALE  85259",
-      "ownerName": "SANDOVAL JIMMIE V/ELANA C TR",
-      "ownerMailAddress": "12501 E SADDLEHORN TRL SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -325655,8 +323673,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960260",
       "address": "10930 E RISING SUN DR   SCOTTSDALE  85262",
-      "ownerName": "DONNA J MILLER & ASSOCIATES LTD 401K PLAN",
-      "ownerMailAddress": "PO BOX 11177 PRESCOTT AZ USA 86304",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -326014,8 +324030,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21960270",
       "address": "10849 E RISING SUN DR   SCOTTSDALE  85262",
-      "ownerName": "BANEY EDWARD R/ISABEL R",
-      "ownerMailAddress": "5123 E LIBBY ST SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -326372,8 +324386,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21650134A",
       "address": "31624 N 69TH ST   SCOTTSDALE  85266",
-      "ownerName": "FISHER TIMOTHY K",
-      "ownerMailAddress": "31624 N 69TH ST SCOTTSDALE AZ USA 852665708",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -326705,8 +324717,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21667152A",
       "address": "",
-      "ownerName": "KSSK FAMILY TRUST",
-      "ownerMailAddress": "7373 E VIA DONA RD SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -327040,8 +325050,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21665047",
       "address": "30600 N PIMA RD  36 SCOTTSDALE  85266",
-      "ownerName": "SCHWARTZSTEIN CHARLOTTE TR",
-      "ownerMailAddress": "4555 E MAYO BLVD UNIT 4315 PHOENIX AZ USA 850506962",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -327324,8 +325332,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776037",
       "address": "16214 N DESERT FOX PKWY   FOUNTAIN HILLS  85268",
-      "ownerName": "YASSA SAM",
-      "ownerMailAddress": "4608 E KELLY DR GILBERT AZ USA 85234",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -327681,8 +325687,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17602657",
       "address": "16208 E GLENBROOK BLVD   FOUNTAIN HILLS  85268",
-      "ownerName": "DAVENPORT WESLEY/COURTNEY",
-      "ownerMailAddress": "16542 E OXFORD DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -328032,8 +326036,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17613756",
       "address": "15526 E TELEGRAPH DR   FOUNTAIN HILLS  85268",
-      "ownerName": "SKEMP FAMILY LIVING TRUST",
-      "ownerMailAddress": "15809 E BRODIEA  DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -328357,8 +326359,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611189",
       "address": "9618 N HIDDEN CANYON CT   FOUNTAIN HILLS  85268",
-      "ownerName": "ZOLNOORIAN AZAD/FOHRADI MAHKAM",
-      "ownerMailAddress": "14289 E CHERYL DR SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -328705,8 +326705,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17621175",
       "address": "14546 E GOLDEN EAGLE BLVD   FOUNTAIN HILLS  85268",
-      "ownerName": "PODE CYNTHIA KATHLEEN",
-      "ownerMailAddress": "1281 ALTICT RD MONETA VA USA 24121",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -329063,8 +327061,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776017",
       "address": "14252 E ZORRA WAY   FOUNTAIN HILLS  85268",
-      "ownerName": "BOXBERGER FRANK",
-      "ownerMailAddress": "8707 E VISTA BONITA DR UNIT 145 SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -329420,8 +327416,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776003",
       "address": "14339 E DESERT TORTOISE TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "VIVID BUILDS LLC",
-      "ownerMailAddress": "7340 E VERNON AVE SCOTTSDALE AZ USA 85257",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -329779,8 +327773,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607299",
       "address": "16342 E EMERALD DR   FOUNTAIN HILLS  85268",
-      "ownerName": "LEHMEYER KATHERYN LEE/JEFFREY ROBERT",
-      "ownerMailAddress": "29655 TANGENT DR SW ALBANY OR USA 97321",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -330103,8 +328095,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17602642",
       "address": "16036 E GLENBROOK BLVD   FOUNTAIN HILLS  85268",
-      "ownerName": "EQUITY TRUST COMPANY (CUSTODIAN)",
-      "ownerMailAddress": "13096 N 145TH WY SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -330437,8 +328427,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17613201",
       "address": "15544 E GREYSTONE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "UBA CHUKWUEMEKA/CHIKODILI",
-      "ownerMailAddress": "21289 S 187TH WAY QUEEN CREEK AZ USA 85142",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -330762,8 +328750,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21730808",
       "address": "9618 N CIRRUS CT   FOUNTAIN HILLS  85268",
-      "ownerName": "ETHOS LIVING TRUST",
-      "ownerMailAddress": "14740 E SHIMMERING VW FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -331119,8 +329105,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719971",
       "address": "14317 E MOURNING DOVE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "TIBSHRAENY ENTERPRISES LTD",
-      "ownerMailAddress": "PO BOX 7900 CHANDLER AZ USA 85246",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -331477,8 +329461,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17613199",
       "address": "15520 E GREYSTONE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "ZALKOW LAND LLC",
-      "ownerMailAddress": "24 W CAMELBACK RD A633 PHOENIX AZ USA 85013",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -331804,8 +329786,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21730571",
       "address": "9423 N SOLITUDE CANYON    FOUNTAIN HILLS  85268",
-      "ownerName": "TSELIOS SOTIRIOS/ANGELINA",
-      "ownerMailAddress": "14824 18TH CT SE MILL CREEK WA USA 98012",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -332160,8 +330140,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17617780",
       "address": "15725 E EAGLE ROCK DR   FOUNTAIN HILLS  85268",
-      "ownerName": "DUFFY THOMAS F/BETTINA S TR",
-      "ownerMailAddress": "15717 E EAGLE ROCK DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -332493,8 +330471,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607089",
       "address": "11008 N CHERRY HILLS CT   FOUNTAIN HILLS  85268",
-      "ownerName": "11008 N CHERRY HILLS COURT LLC",
-      "ownerMailAddress": "16428 E KINGSTREE BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -332817,8 +330793,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21730579",
       "address": "9815 N TALON TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "ALLIE GREG",
-      "ownerMailAddress": "6901 E CHAUNCEY LN UNIT 2023 PHOENIX AZ USA 85054",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -333175,8 +331149,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17613211",
       "address": "15816 E GREYSTONE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "VUKCEVIC FAMILY TRUST",
-      "ownerMailAddress": "240 E ARABIAN DR GILBERT AZ USA 85296",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -333526,8 +331498,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776022",
       "address": "14365 E ZORRA WAY   FOUNTAIN HILLS  85268",
-      "ownerName": "9811 RED BLUFF DRIVE LLC",
-      "ownerMailAddress": "475 DEERFIELD DR EAST ST PAUL MB CAN R2E 0P7",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -333884,8 +331854,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17622744",
       "address": "15817 E TEPEE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "STEPHENSON LIVING TRUST",
-      "ownerMailAddress": "15837 E TEPEE DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -334219,8 +332187,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719970",
       "address": "14329 E MOURNING DOVE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "KLEINMAN DAYNA/SHAUN",
-      "ownerMailAddress": "2137 W HURON ST CHICAGO IL USA 60612",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -334577,8 +332543,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17615130",
       "address": "15229 E SUNBURST DR   FOUNTAIN HILLS  85268",
-      "ownerName": "MOSTAPHA SAMI",
-      "ownerMailAddress": "1323 FOUNTAIN COIN LOOP ORLANDO FL USA 32828",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -334913,8 +332877,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17613269",
       "address": "15741 E SUNBURST DR   FOUNTAIN HILLS  85268",
-      "ownerName": "SCHNEIDER FAMILY TRUST/POTTHOFF LIVING TRUST",
-      "ownerMailAddress": "8612 TURACO TRL AUSTIN TX USA 78744",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -335263,8 +333225,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731783",
       "address": "15752 N MOUNTAIN PKWY   FOUNTAIN HILLS  85268",
-      "ownerName": "WTR HOLDINGS LLC",
-      "ownerMailAddress": "5215 E THUNDER HAWK RD CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -335625,8 +333585,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611204",
       "address": "15451 E FIREROCK COUNTRY CLUB DR   FOUNTAIN HILLS  85268",
-      "ownerName": "GUNDAPPA BHAGYASHREE",
-      "ownerMailAddress": "9727 N 130TH ST SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -335973,8 +333931,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17614249",
       "address": "15261 E MUSTANG DR   FOUNTAIN HILLS  85268",
-      "ownerName": "MCCRAW MICHAEL/DAWN",
-      "ownerMailAddress": "13867 E PARADISE LN SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -336307,8 +334263,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719981",
       "address": "14219 E WHITE WING CT   FOUNTAIN HILLS  85268",
-      "ownerName": "ELLIOTT ANDREW J/JACQUELINE",
-      "ownerMailAddress": "11010 N SAGUARO BLVD STE 100 FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -336663,8 +334617,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719891",
       "address": "14405 E MOURNING DOVE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "VALUE INVESTMENT PROPERTIES LLC",
-      "ownerMailAddress": "15935 E JERICHO DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -337022,8 +334974,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607238",
       "address": "16545 E EMERALD DR   FOUNTAIN HILLS  85268",
-      "ownerName": "HAN KUANG-WEI/MEI-LEI TR",
-      "ownerMailAddress": "2250 E GRANITE VIEW DR PHOENIX AZ USA 85044",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -337348,8 +335298,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17616285",
       "address": "15755 E SYCAMORE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "LENART STEFAN/EVA",
-      "ownerMailAddress": "8295 W ARGYLE ST NORRIDGE IL USA 60706",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -337706,8 +335654,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17616926",
       "address": "15457 E SYCAMORE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "ABRAHAM SAMUEL/KAMLENA",
-      "ownerMailAddress": "27109 N 52ND AVE PHOENIX AZ USA 85083",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -338043,8 +335989,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17616807",
       "address": "15653 E SYCAMORE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "NOVAK MARCIA M",
-      "ownerMailAddress": "16 DAWNWINDS CT LAKEWOOD NJ USA 08701",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -338393,8 +336337,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17615171",
       "address": "15317 E STARDUST DR   FOUNTAIN HILLS  85268",
-      "ownerName": "VARGAS KRISTINE",
-      "ownerMailAddress": "549 N MACDONALD MESA AZ USA 85201",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -338729,8 +336671,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17616801",
       "address": "15541 E SYCAMORE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "FLORES CRISTOBAL JOSE ORTEGA",
-      "ownerMailAddress": "1710 E LEHI RD MESA AZ USA 85203",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -339055,8 +336995,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17616805",
       "address": "15629 E SYCAMORE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "KOLINCHAK RUSSELL MARTIN/CELESTE J TR",
-      "ownerMailAddress": "2435 E LOYOLA DR TEMPE AZ USA 85282",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -339405,8 +337343,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17616802",
       "address": "15553 E SYCAMORE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "ERICKSON TIMOTHY R/JEAN M",
-      "ownerMailAddress": "313 SURREY LN BLOOMINGDALE IL USA 60108",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -339731,8 +337667,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17615180",
       "address": "15308 E STARDUST DR   FOUNTAIN HILLS  85268",
-      "ownerName": "STARDUST PROPERTY LLC",
-      "ownerMailAddress": "15320 E STARDUST DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -340077,8 +338011,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776021",
       "address": "14368 E ZORRA WAY   FOUNTAIN HILLS  85268",
-      "ownerName": "B & F & Y PROPERTIES LLC",
-      "ownerMailAddress": "10859 E FEATHERSONG LN SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -340436,8 +338368,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731784",
       "address": "15744 N MOUNTAIN PKWY   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -340794,8 +338724,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611191",
       "address": "9642 N HIDDEN CANYON CT   FOUNTAIN HILLS  85268",
-      "ownerName": "GALE BUSINESS GROUP LLC",
-      "ownerMailAddress": "9721 N FOUR PEAKS WAY FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -341141,8 +339069,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776038",
       "address": "16230 N DESERT FOX PKWY   FOUNTAIN HILLS  85268",
-      "ownerName": "EN2 LLC",
-      "ownerMailAddress": "5442 E GLENEAGLES DR TUCSON AZ USA 85718",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -341500,8 +339426,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607173",
       "address": "16609 E SULLIVAN DR   FOUNTAIN HILLS  85268",
-      "ownerName": "16609 E SULLIVAN LLC",
-      "ownerMailAddress": "15436 E PALATIAL CIR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -341834,8 +339758,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17615195",
       "address": "15404 E GREYSTONE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "NARMMAC LLC",
-      "ownerMailAddress": "11232 N 136TH PL SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -342181,8 +340103,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17605391",
       "address": "16029 E IRONWOOD DR   FOUNTAIN HILLS  85268",
-      "ownerName": "GACHARNA-RODRIGUEZ BENJAMIN/JEANNETTE",
-      "ownerMailAddress": "5429 W BYRON ST CHICAGO IL USA 60641",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -342538,8 +340458,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17613257",
       "address": "15648 E TELEGRAPH DR   FOUNTAIN HILLS  85268",
-      "ownerName": "RUSSO NICOLAS JR/KATHLEEN TR",
-      "ownerMailAddress": "15634 TELEGRAPH DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -342887,8 +340805,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21730605",
       "address": "9434 N SOLITUDE CANYON    FOUNTAIN HILLS  85268",
-      "ownerName": "HANSEN BRANDON/HEATHER",
-      "ownerMailAddress": "5954 BURCHELL AVE SAN JOSE CA USA 95120",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -343243,8 +341159,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611168",
       "address": "9640 N FOUR PEAKS WAY   FOUNTAIN HILLS  85268",
-      "ownerName": "INFINITY RED ROCK HOLDINGS LLC",
-      "ownerMailAddress": "3500 TWIN LAKES WAY PLANO TX USA 75093",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -343593,8 +341507,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17622749",
       "address": "15648 E CENTIPEDE RD   FOUNTAIN HILLS  85268",
-      "ownerName": "BENKOWSKI FAMILY LIVING TRUST",
-      "ownerMailAddress": "15634 E CENTIPEDE DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -343942,8 +341854,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17622750",
       "address": "15656 E CENTIPEDE RD   FOUNTAIN HILLS  85268",
-      "ownerName": "VIRGILIO VINCENT P/FRANCINE",
-      "ownerMailAddress": "15605 E SYCAMORE DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -344290,8 +342200,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776032",
       "address": "14220 E LONE WOLF TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "SKALA RICHARD",
-      "ownerMailAddress": "5720 S MADISON ST HINSDALE IL USA 605215114",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -344648,8 +342556,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21730812",
       "address": "9728 N CIRRUS CT   FOUNTAIN HILLS  85268",
-      "ownerName": "PARK YOUNG B/YOUN JU",
-      "ownerMailAddress": "2 WATERCREST CT SOUTH BARRINGTON IL USA 60010",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -345005,8 +342911,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607182",
       "address": "16640 E HAWK DR   FOUNTAIN HILLS  85268",
-      "ownerName": "FIEDLER TRUST",
-      "ownerMailAddress": "16425 E INCA AVE FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -345338,8 +343242,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17621171",
       "address": "14650 E GOLDEN EAGLE BLVD   FOUNTAIN HILLS  85268",
-      "ownerName": "IYER KRISHNA R",
-      "ownerMailAddress": "14450 N THOMPSON PEAK PKWY UNIT 123 SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -345697,8 +343599,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17621176",
       "address": "14526 E GOLDEN EAGLE BLVD   FOUNTAIN HILLS  85268",
-      "ownerName": "FIVE RIVERS CONSTRUCTION LLC",
-      "ownerMailAddress": "16029 N CERRO ALTO DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -346055,8 +343955,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611116",
       "address": "9430 N LAVA BLUFF TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "FADEL FAMILY TRUST",
-      "ownerMailAddress": "2744 E BIGHORN AVE PHOENIX AZ USA 85048",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -346404,8 +344302,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17615172",
       "address": "15305 E STARDUST DR   FOUNTAIN HILLS  85268",
-      "ownerName": "ANDERSON FAMILY TR THE",
-      "ownerMailAddress": "7263 E PUEBLO AVE MESA AZ USA 85208",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -346741,8 +344637,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21730805",
       "address": "9631 N CIRRUS CT   FOUNTAIN HILLS  85268",
-      "ownerName": "BENSCOTER DEVELOPMENT LLC",
-      "ownerMailAddress": "28150 N ALMA SCHOOL PKWY UNIT 103-444 SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -347100,8 +344994,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719904",
       "address": "14717 E PRAIRIE DOG TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "HAAS TIMM/JENNIFER",
-      "ownerMailAddress": "PO BOX 39 MULE CREEK NM USA 88051",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -347450,8 +345342,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719983",
       "address": "14245 E WHITE WING CT   FOUNTAIN HILLS  85268",
-      "ownerName": "AJE PROPERTY MANAGEMENT & INVESTMENTS INC",
-      "ownerMailAddress": "11010 N SAGUARO  BLVD STE 100 FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -347808,8 +345698,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17615188",
       "address": "15407 E STARDUST DR   FOUNTAIN HILLS  85268",
-      "ownerName": "HARACZ EDWARD S/SUSAN S",
-      "ownerMailAddress": "PO BOX 1077 LITTLE FALLS NJ USA 07424",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -348145,8 +346033,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17613331",
       "address": "15829 E BURRO DR   FOUNTAIN HILLS  85268",
-      "ownerName": "15867 TEPEE LLC",
-      "ownerMailAddress": "822 W RAWHIDE AVE GILBERT AZ USA 85233",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -348503,8 +346389,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17616274",
       "address": "15962 E SYCAMORE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "BECK RONALD N/STEFFNIE",
-      "ownerMailAddress": "15976 E SYCAMORE DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -348861,8 +346745,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17617583",
       "address": "15811 E EAGLE ROCK DR   FOUNTAIN HILLS  85268",
-      "ownerName": "HALLIDAY REVOCABLE TRUST",
-      "ownerMailAddress": "15803 E EAGLE ROCK DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -349194,8 +347076,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719969",
       "address": "14341 E MOURNING DOVE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "HOMES4U LLC/RCF TRUST",
-      "ownerMailAddress": "15645 E GREYSTONE  DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -349552,8 +347432,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17616292",
       "address": "15955 E SYCAMORE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "QUAN NGUYEN LIVING TRUST",
-      "ownerMailAddress": "15933 E SYCAMORE DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -349911,8 +347789,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607177",
       "address": "16710 N ARROYO VISTA DR   FOUNTAIN HILLS  85268",
-      "ownerName": "SALE FAMILY TRUST-SURVIVORS TRUST",
-      "ownerMailAddress": "3313 E DRAPER CIR MESA AZ USA 85213",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -350246,8 +348122,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776016",
       "address": "14240 E ZORRA WAY   FOUNTAIN HILLS  85268",
-      "ownerName": "SKOOG MARK R/SUZANNE M TR",
-      "ownerMailAddress": "11026 N ARISTA LN FOUNTAIN HILLS AZ USA 852686126",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -350603,8 +348477,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611314",
       "address": "15227 E CHOLLA CREST TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "CM REALTY HOLDINGS 15227 E CHOLLA CREST",
-      "ownerMailAddress": "PO BOX 5773 SCOTTSDALE AZ USA 85261",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -350937,8 +348809,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607405",
       "address": "11429 N BARON DR   FOUNTAIN HILLS  85268",
-      "ownerName": "MCCARTHY WILLIAM J/LAURA J",
-      "ownerMailAddress": "11609 N BARON DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -351271,8 +349141,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17609415",
       "address": "16512 E TREVINO DR   FOUNTAIN HILLS  85268",
-      "ownerName": "TREVINO FH LLC",
-      "ownerMailAddress": "16512 E TREVINO DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -351629,8 +349497,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21730813",
       "address": "9814 N JAGGED CIR   FOUNTAIN HILLS  85268",
-      "ownerName": "SOLOMOS PAUL/NINA/CHAMMO FABRONIA",
-      "ownerMailAddress": "3718 VANTAGE LN GLENVIEW IL USA 60026",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -351985,8 +349851,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611175",
       "address": "9856 N FOUR PEAKS WAY   FOUNTAIN HILLS  85268",
-      "ownerName": "PEKSA GARY Z/MARY A",
-      "ownerMailAddress": "8814 W 121ST ST PALOS PARK IL USA 60464",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -352342,8 +350206,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776042",
       "address": "14421 E VISTA DEL MONTE    FOUNTAIN HILLS  85268",
-      "ownerName": "GURCZAK LUXURY DEVELOPMENT LLC",
-      "ownerMailAddress": "15436 E PALATIAL CIR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -352700,8 +350562,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17613206",
       "address": "15702 E GREYSTONE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "MCNISH ROBERT D/COLLEEN P",
-      "ownerMailAddress": "16845 E AVENUE OF THE FOUNTAINS UNIT 423 FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -353057,8 +350917,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17617729",
       "address": "15234 N ZAMORA PLZ   FOUNTAIN HILLS  85268",
-      "ownerName": "SCHRIOCK WILLIAM G/BONNIE J",
-      "ownerMailAddress": "1900 27TH ST NE MINOT ND USA 58703",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -353415,8 +351273,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17610242",
       "address": "9016 N FIREBRICK DR   FOUNTAIN HILLS  85268",
-      "ownerName": "ELEVICH LEONARD N/NATALYA S",
-      "ownerMailAddress": "3738 E FOUNTAIN ST MESA AZ USA 85205",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -353772,8 +351628,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17622721",
       "address": "15602 E CENTIPEDE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "DEGROOTE FAMILY LIVING TRUST",
-      "ownerMailAddress": "13607 N BITTERSWEET WAY FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -354130,8 +351984,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611330",
       "address": "10305 N FIRE CANYON    FOUNTAIN HILLS  85268",
-      "ownerName": "PRAEDIUM LLC",
-      "ownerMailAddress": "10305 N FIRE CANYON FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -354458,8 +352310,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17613853",
       "address": "10830 N BUFFALO DR   FOUNTAIN HILLS  85268",
-      "ownerName": "SMETANA CHARLES R/PARRAULT BEVERLY L",
-      "ownerMailAddress": "841 COUNTY ROAD Z ARKDALE WI USA 54613",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -354807,8 +352657,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17613157",
       "address": "15623 E SUNBURST DR   FOUNTAIN HILLS  85268",
-      "ownerName": "JOHNSON JOLENE MICHELLE",
-      "ownerMailAddress": "51649 HUNTINGTON RD STE 2294 LA PINE OR USA 97739",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -355156,8 +353004,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17613300",
       "address": "15842 E OCOTILLO DR   FOUNTAIN HILLS  85268",
-      "ownerName": "FOWERS JASON C/KATHY A",
-      "ownerMailAddress": "14052 N LA CASA DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -355513,8 +353359,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17615136",
       "address": "15139 E SUNBURST DR   FOUNTAIN HILLS  85268",
-      "ownerName": "FRAZIER EQUIPMENT LLC",
-      "ownerMailAddress": "PO BOX 5865 SCOTTSDALE AZ USA 85261",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -355851,8 +353695,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17626002",
       "address": "14841 E SHADOW CANYON DR   FOUNTAIN HILLS  85268",
-      "ownerName": "1996 REDFORD FAMILY LIMITED PARTNERSHIP",
-      "ownerMailAddress": "88 POINT FOSDICK DR NW GIG HARBOR WA USA 98335",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -356211,8 +354053,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17614195",
       "address": "15044 E RIDGEWAY DR   FOUNTAIN HILLS  85268",
-      "ownerName": "TOMEI DUKE/OWEN-TOMEI MARGARET",
-      "ownerMailAddress": "PO BOX 3217 OAK BROOK IL USA 60522",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -356536,8 +354376,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17621509",
       "address": "15812 N VERACRUZ PLZ   FOUNTAIN HILLS  85268",
-      "ownerName": "MASON ALLAN",
-      "ownerMailAddress": "16229 N CERRO ALTO DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -356892,8 +354730,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21721664",
       "address": "15855 N MOUNTAIN PKWY   FOUNTAIN HILLS  85268",
-      "ownerName": "GUNGEL SCOTT",
-      "ownerMailAddress": "9375 E SHEA BLVD #100 SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -357250,8 +355086,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17624610",
       "address": "12550 N FOUNTAIN HILLS BLVD   FOUNTAIN HILLS  85268",
-      "ownerName": "ARCATI ANTHONY/CARDENAS-NUNEZ DIEGO",
-      "ownerMailAddress": "13711 N FOUNTAIN HILLS BLVD UNIT 114-601 FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -357607,8 +355441,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17617690",
       "address": "15811 N NORTE VISTA    FOUNTAIN HILLS  85268",
-      "ownerName": "LINDSEY JAMES JOSEPH/LISA KAY TR",
-      "ownerMailAddress": "23026 N 87TH ST SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -357966,8 +355798,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611449",
       "address": "15524 E HEAVENLY VISTA TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "SCHMITZ JOHN J",
-      "ownerMailAddress": "11138 E GREENWAY RD SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -358314,8 +356144,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719892",
       "address": "14408 E MOURNING DOVE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "SHLIMON ASHOR",
-      "ownerMailAddress": "17032 N 16TH DR PHOENIX AZ USA 85023",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -358672,8 +356500,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21730811",
       "address": "9712 N CIRRUS CT   FOUNTAIN HILLS  85268",
-      "ownerName": "SINCLAIR FAMILY REVOCABLE TRUST",
-      "ownerMailAddress": "9628 N CIRRUS CT FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -359029,8 +356855,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719967",
       "address": "14320 E MOURNING DOVE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "RENDON CLEMENTE",
-      "ownerMailAddress": "5413 RUSTIC MANOR DR BROWNSVILLE TX USA 78526",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -359388,8 +357212,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611292",
       "address": "10056 N CANYON VIEW LN   FOUNTAIN HILLS  85268",
-      "ownerName": "SOAZ2 LLC",
-      "ownerMailAddress": "5633 WOODDALE AVE EDINA MN USA 55424",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -359745,8 +357567,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607079",
       "address": "16520 E JACKLIN DR   FOUNTAIN HILLS  85268",
-      "ownerName": "LORI SUE WEILER 2003 REVOCABLE TRUST",
-      "ownerMailAddress": "N5472 SHORE DR GREEN LAKE WI USA 54941",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -360105,8 +357925,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611173",
       "address": "9832 N FOUR PEAKS WAY   FOUNTAIN HILLS  85268",
-      "ownerName": "CALBEN HOLDINGS LLC",
-      "ownerMailAddress": "2500 W COUNTY RD STE 11 BURNSVILLE MN USA 55337",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -360455,8 +358273,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17613297",
       "address": "15940 E OCOTILLO DR   FOUNTAIN HILLS  85268",
-      "ownerName": "KOMO FAMILY REVOCABLE TRUST",
-      "ownerMailAddress": "7024 N ORIOLE AVE CHICAGO IL USA 60631",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -360806,8 +358622,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21730810",
       "address": "9638 N CIRRUS CT   FOUNTAIN HILLS  85268",
-      "ownerName": "MARCH MICHAEL",
-      "ownerMailAddress": "11724 N 122ND WAY SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -361163,8 +358977,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611315",
       "address": "15240 E CHOLLA CREST TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "KAWKO DARIUSZ/\\JOANNA",
-      "ownerMailAddress": "17613 N 168TH  LN SURPRISE AZ USA 85374",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -361497,8 +359309,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607258",
       "address": "16418 E KINGSTREE BLVD   FOUNTAIN HILLS  85268",
-      "ownerName": "FOUNTAIN HILLS KINGSTREE LOT LLC",
-      "ownerMailAddress": "16428 E KINGSTREE BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -361832,8 +359642,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611214",
       "address": "15645 E FIREROCK COUNTRY CLU DR   FOUNTAIN HILLS  85268",
-      "ownerName": "BYRN JEFFREY DALE/EMILY ANNE",
-      "ownerMailAddress": "3791 SW MEADOW ROSE PT WEST DES MOINES IA USA 50266",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -362168,8 +359976,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17615178",
       "address": "15210 E STARDUST DR   FOUNTAIN HILLS  85268",
-      "ownerName": "BITTERLI RONALD/FONTAINE THERESA",
-      "ownerMailAddress": "13188 W DESERT FOREST  TRL PEORIA AZ USA 85383",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -362493,8 +360299,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611221",
       "address": "9106 N VISTA VERDE CT   FOUNTAIN HILLS  85268",
-      "ownerName": "GRISHABER SCOT THOMAS/ANGELA CARLSON",
-      "ownerMailAddress": "W6342 RAVINE CT MENASHA WI USA 54952",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -362828,8 +360632,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731781",
       "address": "15711 N JAVELINA TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "RANDL FAMILY REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "15635 N JAVELINA  TRL FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -363191,8 +360993,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731945",
       "address": "14520 E WHITETAIL TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFFH7 LLC",
-      "ownerMailAddress": "9617 N SAGUARO BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -363553,8 +361353,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611238",
       "address": "10232 N PALISADES BLVD   FOUNTAIN HILLS  85268",
-      "ownerName": "TEMPE BUTTES PROPERTIES LLC",
-      "ownerMailAddress": "2345 E THOMAS RD STE 400A PHOENIX AZ USA 85016",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -363902,8 +361700,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17609010",
       "address": "16662 E NICKLAUS DR   FOUNTAIN HILLS  85268",
-      "ownerName": "GREAT GIG IN THE SKY TRUST",
-      "ownerMailAddress": "16650 E NICKLAUS DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -364235,8 +362031,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611237",
       "address": "10244 N PALISADES BLVD   FOUNTAIN HILLS  85268",
-      "ownerName": "BROWN RONALD A/ANN C",
-      "ownerMailAddress": "12320 N CLOUD CREST TRL FOUNTAIN HILLS AZ USA 852686150",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -364582,8 +362376,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607233",
       "address": "16433 E EMERALD DR   FOUNTAIN HILLS  85268",
-      "ownerName": "ERKELENS SCOTT D/JEAN D",
-      "ownerMailAddress": "12223 N FOUNTAIN HILLS BLVD UNIT A FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -364915,8 +362707,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607160",
       "address": "16526 E SULLIVAN DR   FOUNTAIN HILLS  85268",
-      "ownerName": "PIETRO MERLO LIVING TRUST",
-      "ownerMailAddress": "1441 AUGUSTA WAY DYER IN USA 46311",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -365241,8 +363031,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607316",
       "address": "16310 E INCA AVE   FOUNTAIN HILLS  85268",
-      "ownerName": "TODD AND MIA ELWOOD FAMILY LIVING TRUST AGREEMENT",
-      "ownerMailAddress": "16232 E INCA AVE FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -365565,8 +363353,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731782",
       "address": "15810 N MOUNTAIN PKWY   FOUNTAIN HILLS  85268",
-      "ownerName": "WTR HOLDINGS LLC",
-      "ownerMailAddress": "5215 E THUNDER HAWK RD CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -365928,8 +363714,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17610241",
       "address": "9032 N FIREBRICK DR   FOUNTAIN HILLS  85268",
-      "ownerName": "PREM CONSTRUCTION AZ LLC",
-      "ownerMailAddress": "106 S COUNTRY CLUB DR MESA AZ USA 85210",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -366286,8 +364070,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17616925",
       "address": "15445 E SYCAMORE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "FONTAINE CONSTRUCTION LLC",
-      "ownerMailAddress": "16217 E EMERALD DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -366612,8 +364394,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21730606",
       "address": "9426 N SOLITUDE CANYON    FOUNTAIN HILLS  85268",
-      "ownerName": "KERRY REVOCABLE TRUST",
-      "ownerMailAddress": "71 ELLSWORTH ST SAN FRANCISCO CA USA 94110",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -366970,8 +364750,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776034",
       "address": "14244 E LONE WOLF TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MJFDRT REALTY LLC",
-      "ownerMailAddress": "1201 MANOA RD WYNNEWOOD PA USA 19096",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -367330,8 +365108,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611320",
       "address": "10342 N FIRE CANYON    FOUNTAIN HILLS  85268",
-      "ownerName": "WILSON CHRISTOPHER/JENNIFER LYNN",
-      "ownerMailAddress": "6 FIRE HEARTH PL SANTA FE NM USA 87508",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -367654,8 +365430,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21772029",
       "address": "15025 E CAMELVIEW DR   FOUNTAIN HILLS  85268",
-      "ownerName": "M KAY NEFF TRUST",
-      "ownerMailAddress": "4787 PACE DR PARK CITY UT USA 84098",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -368001,8 +365775,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21730596",
       "address": "9824 N SOLITUDE CANYON    FOUNTAIN HILLS  85268",
-      "ownerName": "ROBERTO DE MIRANDA PLLC",
-      "ownerMailAddress": "9824 N SOLITUDE CYN FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -368358,8 +366130,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17622072",
       "address": "15816 E FLAMING ARROW CT   FOUNTAIN HILLS  85268",
-      "ownerName": "YOUNG LEONARD A SR/PAMELA L",
-      "ownerMailAddress": "14926 MARATHON FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -368717,8 +366487,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21731778",
       "address": "15609 N JAVELINA TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "RANDL FAMILY REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "15635 N JAVELINA TRL FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -369080,8 +366848,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776019",
       "address": "14334 E ZORRA WAY   FOUNTAIN HILLS  85268",
-      "ownerName": "LI HOWARD/LAURIE HIGHT/YASSA SAM M",
-      "ownerMailAddress": "8160 E BUTHERUS DR 3 SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -369438,8 +367204,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17617769A",
       "address": "15220 N ZAMORA PLZ   FOUNTAIN HILLS  85268",
-      "ownerName": "SHERRY L DAVIS LIVING TRUST",
-      "ownerMailAddress": "9375 BURT ST SUITE 202 OMAHA NE USA 68114",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -369796,8 +367560,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17615141",
       "address": "15109 E SUNBURST DR   FOUNTAIN HILLS  85268",
-      "ownerName": "RIO BLUE LLC",
-      "ownerMailAddress": "9329 HIGHWAY 52 CHATSWORTH GA USA 30705",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -370123,8 +367885,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17610186",
       "address": "16856 E TREVINO DR   FOUNTAIN HILLS  85268",
-      "ownerName": "M44 FAMILY TRUST",
-      "ownerMailAddress": "24508 S 123RD ST CHANDLER AZ USA 85249",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -370473,8 +368233,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21772012",
       "address": "15048 E MIRAVISTA    FOUNTAIN HILLS  85268",
-      "ownerName": "SASEK CASEY/GALBRAITH MOLLY",
-      "ownerMailAddress": "15054 E MIRAVISTA FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -370829,8 +368587,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17609015",
       "address": "16722 E GREENBRIER LN   FOUNTAIN HILLS  85268",
-      "ownerName": "DEADRICK TRUST",
-      "ownerMailAddress": "16708 E GREENBRIER LN FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -371162,8 +368918,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21776008",
       "address": "14510 E DESERT TORTOISE TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "KRASK LARRY S/MANST-KRASK CECILIA A",
-      "ownerMailAddress": "17350 HUMPHREYS PKWY UNIT 13202 SANTA CLARITA CA USA 91387",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -371520,8 +369274,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17613202",
       "address": "15606 E GREYSTONE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "MIKE BRIGGS TRADING LLC",
-      "ownerMailAddress": "3004 FLETCHER RD SEWARD NE USA 68434",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -371871,8 +369623,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607004",
       "address": "16447 E KINGSTREE BLVD   FOUNTAIN HILLS  85268",
-      "ownerName": "GROUT FAMILY TRUST",
-      "ownerMailAddress": "16437 E KINGSTREE BLVD FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -372197,8 +369947,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611126",
       "address": "16034 E STAR GAZE TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "MITCHELL G BUSHMAN AND DAWNE M BUSHMAN JOINT REVOCABLE TRUST",
-      "ownerMailAddress": "211089 HIDDEN LAKE LN HATLEY WI USA 54440",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -372532,8 +370280,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17616290",
       "address": "15911 E SYCAMORE DR   FOUNTAIN HILLS  85268",
-      "ownerName": "CAMARITAS INVESTMENTS LLC",
-      "ownerMailAddress": "6850 E MAYO BLVD UNIT 2229 PHOENIX AZ USA 85054",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -372891,8 +370637,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21730591",
       "address": "9825 N SOLITUDE CANYON    FOUNTAIN HILLS  85268",
-      "ownerName": "IREDELL CRAIG B/STACY E",
-      "ownerMailAddress": "9815 N SOLITUDE CYN FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -373248,8 +370992,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719897",
       "address": "14451 E PRAIRIE DOG TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "FERRING RUSSELL SHEA/OROZCO MONICA DIANE",
-      "ownerMailAddress": "2329 E PIESTEWA PEAK DR PHOENIX AZ USA 85016",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -373606,8 +371348,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17617698",
       "address": "14825 E DELGADO DR   FOUNTAIN HILLS  85268",
-      "ownerName": "AMIREH ENTERPRISES INC",
-      "ownerMailAddress": "7114 FIFTH AVE SCOTTSDALE AZ USA 85251",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -373968,8 +371708,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611248",
       "address": "9931 N PALISADES BLVD   FOUNTAIN HILLS  85268",
-      "ownerName": "LIU ESTHER F",
-      "ownerMailAddress": "6175 SE 27TH ST MERCER ISLAND WA USA 98040",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -374324,8 +372062,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21730573",
       "address": "9439 N SOLITUDE CANYON    FOUNTAIN HILLS  85268",
-      "ownerName": "SOLITUDE CANYON 4 LLC",
-      "ownerMailAddress": "9609 N 32ND ST PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -374683,8 +372419,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17614435",
       "address": "11005 N ARISTA LN   FOUNTAIN HILLS  85268",
-      "ownerName": "WILLIAM G ATKINS AND SHERI CHRISTINE ATKINS REVOCABLE INTER-VIVOS TRUST",
-      "ownerMailAddress": "2409 W VIA SAVELLI PHOENIX AZ USA 85086",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -375017,8 +372751,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719899",
       "address": "14527 E PRAIRIE DOG TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "OOAK CONSTRUCTION LLC",
-      "ownerMailAddress": "2611 W BUIST AVE PHOENIX AZ USA 85041",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -375376,8 +373108,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21719898",
       "address": "14515 E PRAIRIE DOG TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "DFM CAPITAL LLC",
-      "ownerMailAddress": "2222 N VAL VISTA DR UNIT 14 MESA AZ USA 85213",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -375735,8 +373465,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17617660",
       "address": "14941 E SANTA MARIA PL   FOUNTAIN HILLS  85268",
-      "ownerName": "MCAULIFF THOMAS P/BATSON SHEREE L",
-      "ownerMailAddress": "16207 N BOTTLEBRUSH WY FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -376092,8 +373820,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17605387",
       "address": "16150 E IRONWOOD DR   FOUNTAIN HILLS  85268",
-      "ownerName": "RDL FAMILY TRUST",
-      "ownerMailAddress": "16116 E IRONWOOD DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -376451,8 +374177,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17607084",
       "address": "10808 N MIDDLECOFF DR   FOUNTAIN HILLS  85268",
-      "ownerName": "WADE FAMILY TRUST",
-      "ownerMailAddress": "10805 N MIDDLECOFF DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -376776,8 +374500,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17611372",
       "address": "9833 N FIRERIDGE TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "DEBRA J AMES REVOCABLE TRUST",
-      "ownerMailAddress": "7787 CRESS VIEW LN PRIOR LAKE MN USA 55372",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -377135,8 +374857,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17622685",
       "address": "15926 E ROCKY MOUNTAIN PL   FOUNTAIN HILLS  85268",
-      "ownerName": "SMITH KELLY W/SVITLANA",
-      "ownerMailAddress": "16537 E ARROYO VISTA DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -377493,8 +375213,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17617642",
       "address": "15661 N CHOLULA DR   FOUNTAIN HILLS  85268",
-      "ownerName": "DEGROOTE FAMILY LIVING TRUST",
-      "ownerMailAddress": "13607 N BITTERSWEET WAY FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -377850,8 +375568,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21106006G",
       "address": "",
-      "ownerName": "GUNSIGHT TRUST",
-      "ownerMailAddress": "5831 E GUNSIGHT RD CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -378174,8 +375890,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "17613716",
       "address": "11220 N GARLAND CIR   FOUNTAIN HILLS  85268",
-      "ownerName": "MUSOLF MELISSA/GAWORSKI MATTHEW",
-      "ownerMailAddress": "11013 N PINTO DR FOUNTAIN HILLS AZ USA 85268",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -378519,8 +376233,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21117056",
       "address": "",
-      "ownerName": "JKL CONSTRUCTION INC",
-      "ownerMailAddress": "100 GREENSBORO ST PLAINS KS USA 67869",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -378862,8 +376574,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21606030B",
       "address": "",
-      "ownerName": "FERRO GREGORY/ANGELA",
-      "ownerMailAddress": "6760 E SKYLINE DR CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -379185,8 +376895,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21143022A",
       "address": "",
-      "ownerName": "ADST INVESTMENT L L C",
-      "ownerMailAddress": "37011 N SUNSET TRL CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -379524,8 +377232,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118446",
       "address": "3230 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -379853,8 +377559,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21146009A",
       "address": "",
-      "ownerName": "HZ PROPS RE LTD",
-      "ownerMailAddress": "4415 STATE HWY 6 SUGAR LAND TX USA 77478",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -380211,8 +377915,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21111038D",
       "address": "",
-      "ownerName": "LYNN WALSH LIVING TRUST",
-      "ownerMailAddress": "PO BOX 367 CAVE CREEK AZ USA 85327",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -380544,8 +378246,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21606161",
       "address": "",
-      "ownerName": "ALTHOETMAR MARK ANDREW/CHANCEY TODD CHRISTIAN",
-      "ownerMailAddress": "1400 MORMAN RD HAMILTON OH USA 45013",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -380867,8 +378567,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21606296",
       "address": "",
-      "ownerName": "ARIES INVESTMENTS LLC",
-      "ownerMailAddress": "1734 E BOSTON ST STE 103 GILBERT AZ USA 85295",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -381184,8 +378882,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118004D",
       "address": "",
-      "ownerName": "CAVE CREEK EQUITIES LLC/GRANGER DARIN G/DUFFUS DANIEL/SILVERMAN GILBERT",
-      "ownerMailAddress": "5901 E JOSHUA TREE LN PARADISE VALLEY AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -381543,8 +379239,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21157045",
       "address": "",
-      "ownerName": "GARIBALDI MARLYN ABEL RAMIREZ/MONTOYA DULCE NATIELY ESPINOZA/CASTRO ABEL GARIBALDI/ARROYO EVELIA GUA",
-      "ownerMailAddress": "8141 W SUPERIOR  AVE PHOENIX AZ USA 85043",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -381889,8 +379583,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21606297",
       "address": "",
-      "ownerName": "ARIES INVESTMENTS LLC",
-      "ownerMailAddress": "1734 E BOSTON ST STE 103 GILBERT AZ USA 85295",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -382207,8 +379899,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21164020",
       "address": "",
-      "ownerName": "BENHAM RICHARD W",
-      "ownerMailAddress": "1422 BECKWITH AVE LOS ANGELES CA USA 900494564",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -382572,8 +380262,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113027C",
       "address": "",
-      "ownerName": "PIECHOWIAK GREGORY/SZAFARSKA ALEKSANDRA",
-      "ownerMailAddress": "5325 E GLORIA LN CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -382909,8 +380597,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113027B",
       "address": "",
-      "ownerName": "ZELEK FAMILY TRUST",
-      "ownerMailAddress": "7313 E MARLETTE AVE SCOTTSDALE AZ USA 85250",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -383247,8 +380933,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21106004M",
       "address": "",
-      "ownerName": "MCGUIRE THOMAS F/ELAINE C TR",
-      "ownerMailAddress": "38846 N SPUR CROSS RD CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -383570,8 +381254,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21148013",
       "address": "",
-      "ownerName": "VISTA MONTANA INVESTMENTS LLC",
-      "ownerMailAddress": "34522 N SCOTTSDALE RD 120-408 SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -383909,8 +381591,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113009Z",
       "address": "36430 N 62ND ST   CAVE CREEK  85331",
-      "ownerName": "FBO GORDON SISSIGNH IRA",
-      "ownerMailAddress": "20860 N TATUM BLVD 240 PHOENIX AZ USA 85050",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -384255,8 +381935,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113009W",
       "address": "",
-      "ownerName": "SUCHART REVOCABLE TRUST OF 2007",
-      "ownerMailAddress": "7120 N 64TH PL PARADISE VALLEY AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -384615,8 +382293,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21112139L",
       "address": "",
-      "ownerName": "VL FAMILY LIMITED PARTNERSHIP",
-      "ownerMailAddress": "1631 E SHARON DR PHOENIX AZ USA 85022",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -384947,8 +382623,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113226",
       "address": "",
-      "ownerName": "THIRD COYOTE LLC",
-      "ownerMailAddress": "6601 E MILITARY RD CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -385284,8 +382958,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113212",
       "address": "5941 E HIDDEN VALLEY DR   CAVE CREEK  85331",
-      "ownerName": "MALONE JENNIFER/JOHN",
-      "ownerMailAddress": "4556 E MADRE DEL ORO DR CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -385620,8 +383292,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21159056D",
       "address": "5485 E CAHAVA RANCH RD   CAVE CREEK  85331",
-      "ownerName": "JON NELSON AND CLARICE NELSON FAMILY TRUST",
-      "ownerMailAddress": "PO BOX 623 CAVE CREEK AZ USA 85327",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -385977,8 +383647,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21606029R",
       "address": "",
-      "ownerName": "DUBIEL WILLIAM/HALEY",
-      "ownerMailAddress": "4226 E CREOSOTE DR CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -386299,8 +383967,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21143019A",
       "address": "37251 N SUNSET TRL   CAVE CREEK  85331",
-      "ownerName": "MANSHIP JAMES MICHAEL",
-      "ownerMailAddress": "8951 SW 62ND CT MIAMI FL USA 33156",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -386640,8 +384306,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21143019B",
       "address": "",
-      "ownerName": "MANSHIP JAMES MICHAEL",
-      "ownerMailAddress": "8951 SW 62ND CT MIAMI FL USA 33156",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -386983,8 +384647,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21107009H",
       "address": "",
-      "ownerName": "TMW PROPERTIES LLC",
-      "ownerMailAddress": "2025 S 371ST AVE TONOPAH AZ USA 85354",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -387313,8 +384975,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113025J",
       "address": "",
-      "ownerName": "AWVE STEVE",
-      "ownerMailAddress": "3909 SCHUSTER DR WEST BEND WI USA 53090",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -387656,8 +385316,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113210",
       "address": "",
-      "ownerName": "SANTANA NICHOLAS/LANA",
-      "ownerMailAddress": "37017 N CONESTOGA  TRL A CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -388000,8 +385658,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21147161",
       "address": "",
-      "ownerName": "ROBERT AND KATHRYN KANTOR REVOCABLE TRUST",
-      "ownerMailAddress": "PO BOX 10252 ALAMEDA NM USA 87184",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -388324,8 +385980,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21115062A",
       "address": "37637 N SUNSET TRL   CAVE CREEK  85331",
-      "ownerName": "DUNCAN CANDACE/BRAD",
-      "ownerMailAddress": "37637 N SUNSET TRL CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -388668,8 +386322,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21115032E",
       "address": "",
-      "ownerName": "CONNOLLY LINDA W/MARTIN J",
-      "ownerMailAddress": "PO BOX 111 CAVE CREEK AZ USA 85327",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -388992,8 +386644,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21147104",
       "address": "35240 N 52ND ST   CAVE CREEK  85331",
-      "ownerName": "INCARDONA TINA M/HUTTON THOMAS C",
-      "ownerMailAddress": "PO BOX 498 CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -389348,8 +386998,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21112038",
       "address": "5611 E MIRAMONTE DR S  CAVE CREEK  85331",
-      "ownerName": "HITCHCOCK FOUNDATION",
-      "ownerMailAddress": "PO BOX 4945 CAVE CREEK AZ USA 85327",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -389697,8 +387345,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113029G",
       "address": "6275 E CARRIAGE DR   CAVE CREEK  85331",
-      "ownerName": "JT PROPERTIES INVESTMENTS LLC",
-      "ownerMailAddress": "PO BOX 1359 ABERDEEN SD USA 57402-1359",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -390043,8 +387689,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21110010P",
       "address": "",
-      "ownerName": "DE VINCENZO SALVATORE/SUSAN",
-      "ownerMailAddress": "43 STERLING PINES RD TUXEDO PARK NY USA 10987",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -390367,8 +388011,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21110010F",
       "address": "",
-      "ownerName": "FRESSADI AREK/BEAR LANDE LLC",
-      "ownerMailAddress": "10780 S FULLERTON RD TUCSON AZ USA 85736",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -390692,8 +388334,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118220",
       "address": "42210 N CLEAR SKY CIR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -391056,8 +388696,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21606050A",
       "address": "",
-      "ownerName": "HARMONY HARBUT LIVING TRUST",
-      "ownerMailAddress": "28247 N 78TH ST SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -391380,8 +389018,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113014B",
       "address": "",
-      "ownerName": "BLACK MOUNTAIN MARKETPLACE LLC",
-      "ownerMailAddress": "3409 E CLAREMONT AVE PARADISE VALLEY AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -391709,8 +389345,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21606029W",
       "address": "",
-      "ownerName": "GUDBRANSON KAYE",
-      "ownerMailAddress": "6622 E MILITARY RD CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -392031,8 +389665,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21143026A",
       "address": "",
-      "ownerName": "MATLES-MONTALVO PINAR",
-      "ownerMailAddress": "20 AVONDALE AVE REDWOOD CITY CA USA 94062",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -392383,8 +390015,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21606160",
       "address": "",
-      "ownerName": "KNIGHT CHRISTOPHER",
-      "ownerMailAddress": "515 E CAREFREE HWY 704 PHOENIX AZ USA 85085",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -392705,8 +390335,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113014C",
       "address": "",
-      "ownerName": "BLACK MOUNTAIN MARKETPLACE LLC",
-      "ownerMailAddress": "3409 E CLAREMONT AVE PARADISE VALLEY AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -393034,8 +390662,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21606295",
       "address": "",
-      "ownerName": "ARIES INVESTMENTS LLC",
-      "ownerMailAddress": "1734 E BOSTON ST STE 103 GILBERT AZ USA 85295",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -393351,8 +390977,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21112136",
       "address": "",
-      "ownerName": "HITCHCOCK FOUNDATION",
-      "ownerMailAddress": "PO BOX 4945 CAVE CREEK AZ USA 85327",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -393684,8 +391308,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21112139P",
       "address": "",
-      "ownerName": "ANALOG MACHINE INC",
-      "ownerMailAddress": "24815 N 16TH AVE 102 PHOENIX AZ USA 85085",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -394018,8 +391640,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113239",
       "address": "",
-      "ownerName": "DITTRICH ALEXANDER M/EBACHER CATHLEEN A",
-      "ownerMailAddress": "W173 N4992 CHESTNUT CT MENOMONEE FALLS WI USA 53051",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -394342,8 +391962,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21112138",
       "address": "",
-      "ownerName": "HITCHCOCK FOUNDATION",
-      "ownerMailAddress": "PO BOX 4945 CAVE CREEK AZ USA 85327",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -394670,8 +392288,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21112137",
       "address": "",
-      "ownerName": "HITCHCOCK FOUNDATION",
-      "ownerMailAddress": "PO BOX 4945 CAVE CREEK AZ USA 85327",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -395003,8 +392619,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21148079",
       "address": "",
-      "ownerName": "KENT E WILKENS AND NANCY L WILKENS LIVING TR",
-      "ownerMailAddress": "3752 BOGEY DR BISMARCK ND USA 58503",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -395363,8 +392977,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113197",
       "address": "",
-      "ownerName": "RIDGWELL KELLY RENE/STEPHEN",
-      "ownerMailAddress": "19234 SE 46TH PL ISSAQUAH WA USA 98027",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -395722,8 +393334,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21157042",
       "address": "",
-      "ownerName": "ANDERSON BONNIE J",
-      "ownerMailAddress": "3817 W NORTHVIEW PHOENIX AZ USA 85051",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -396070,8 +393680,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113020D",
       "address": "",
-      "ownerName": "SCHUETTE M/YEAGLEY S/GLANDER A/SCHUETTE G",
-      "ownerMailAddress": "10273 E KAREN DR SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -396395,8 +394003,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113200",
       "address": "",
-      "ownerName": "TRIUMPH PROPERTY RETIREMENT PLAN TRUST/TANC RE LLC",
-      "ownerMailAddress": "10811 NE 62ND  ST KIRKLAND WA USA 98033",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -396744,8 +394350,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21143025A",
       "address": "",
-      "ownerName": "MATLES-MONTALVO PINAR",
-      "ownerMailAddress": "20 AVONDALE AVE REDWOOD CITY CA USA 94062",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -397086,8 +394690,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113202",
       "address": "5960 E BLOODY BASIN RD   CAVE CREEK  85331",
-      "ownerName": "L7 BLOODY BASIN ROAD LLC",
-      "ownerMailAddress": "36469 N SUNSET TRL CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -397420,8 +395022,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21107009G",
       "address": "",
-      "ownerName": "TMW PROPERTIES LLC",
-      "ownerMailAddress": "2025 S 371ST AVE TONOPAH AZ USA 85354",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -397750,8 +395350,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113211",
       "address": "5949 E HIDDEN VALLEY DR   CAVE CREEK  85331",
-      "ownerName": "ASHESI LIMITED COMPANY LLC",
-      "ownerMailAddress": "3101 N CENTRAL AVE STE 1105 PHOENIX AZ USA 85012",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -398076,8 +395674,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113231",
       "address": "36410 N KOHUANA PL   CAVE CREEK  85331",
-      "ownerName": "ROLO LIVING TRUST",
-      "ownerMailAddress": "71429 ESTELITA DR RANCHO MIRAGE CA USA 92270",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -398402,8 +395998,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113150",
       "address": "",
-      "ownerName": "GEORGE BETANCOURT LIVING TRUST",
-      "ownerMailAddress": "5100 N OCEAN BLVD APT 510 LAUDERDALE BY THE SEA FL USA 33308",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -398736,8 +396330,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113199",
       "address": "",
-      "ownerName": "STEPHENSON LIVING TRUST",
-      "ownerMailAddress": "1952 E SEMINOLE DR PHOENIX AZ USA 85022",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -399095,8 +396687,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113208",
       "address": "",
-      "ownerName": "MACHCINSKI ALAN JOHN/KAREN MARIE",
-      "ownerMailAddress": "2105 NEEDHAM RD ANN ARBOR MI USA 48104",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -399441,8 +397031,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21164021",
       "address": "",
-      "ownerName": "BENHAM RICHARD W",
-      "ownerMailAddress": "1422 BECKWITH AVE LOS ANGELES CA USA 90049",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -399782,8 +397370,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113201",
       "address": "5980 E BLOODY BASIN RD   CAVE CREEK  85331",
-      "ownerName": "L6 SUNSET TRAIL LLC",
-      "ownerMailAddress": "11811 N TATUM BLVD 3031 PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -400127,8 +397713,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113213",
       "address": "36281 N 61ST ST   CAVE CREEK  85331",
-      "ownerName": "BOUSQUET WILLIAM E",
-      "ownerMailAddress": "PO BOX 2766 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -400471,8 +398055,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113222",
       "address": "",
-      "ownerName": "MCMINN BRYAN",
-      "ownerMailAddress": "267 DUBLIN DR CARDIFF CA USA 92007",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -400807,8 +398389,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113198",
       "address": "",
-      "ownerName": "36533 SUNSET TRAIL LLC",
-      "ownerMailAddress": "PO BOX 9015 WOODLAND PARK CO USA 80866",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -401167,8 +398747,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113209",
       "address": "",
-      "ownerName": "HOFNER FAMILY TRUST",
-      "ownerMailAddress": "32714 N 18TH LN PHOENIX AZ USA 85085",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -401513,8 +399091,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21111034",
       "address": "",
-      "ownerName": "HEMINGWAY ABIGAIL A TR/SORENSON JOAN E",
-      "ownerMailAddress": "PO BOX 4602 CAVE CREEK AZ USA 85327",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -401847,8 +399423,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113216",
       "address": "",
-      "ownerName": "STAFFORD MARK K",
-      "ownerMailAddress": "4411 NW ELLIOTT LN PRINEVILLE OR USA 97754",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -402193,8 +399767,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113108",
       "address": "",
-      "ownerName": "NERI REMO/WENDY",
-      "ownerMailAddress": "28401 N 57TH ST CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -402526,8 +400098,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113025H",
       "address": "",
-      "ownerName": "AWVE STEVE",
-      "ownerMailAddress": "3909 SCHUSTER DR WEST BEND WI USA 53090",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -402869,8 +400439,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118238",
       "address": "4030 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -403233,8 +400801,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21117051",
       "address": "",
-      "ownerName": "SCHUTTLER CAVE CREEK PARCELS LLC",
-      "ownerMailAddress": "20325 N 51ST AVE 162 GLENDALE AZ USA 85308",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -403546,8 +401112,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21607067",
       "address": "",
-      "ownerName": "WODKA ANTHONY/MAGDALENA TR",
-      "ownerMailAddress": "PO BOX 71901 PHOENIX AZ USA 85050",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -403879,8 +401443,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21117011D",
       "address": "5734 E RANCHO MANANA BLVD   CAVE CREEK  85331",
-      "ownerName": "RANCHO MANANA GOLF CLUB LIMITED PARTNERSHIP",
-      "ownerMailAddress": "5734 RANCHO MANANA BLVD CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -404226,8 +401788,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118243",
       "address": "4025 E STARRY NIGHT CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -404590,8 +402150,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113006F",
       "address": "",
-      "ownerName": "HCII-5227 E CAREFREE HWY CONSERVATION PARCEL LLC",
-      "ownerMailAddress": "1001 WATER ST STE 800 TAMPA FL USA 33602",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -404926,8 +402484,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118221",
       "address": "42160 N CLEAR SKY CIR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -405290,8 +402846,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21607011",
       "address": "6923 E BELLA VISTA DR   CAVE CREEK  85331",
-      "ownerName": "HUNT FAMILY TRUST",
-      "ownerMailAddress": "PO BOX 7130 CAVE CREEK AZ USA 85327",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -405648,8 +403202,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21182136",
       "address": "",
-      "ownerName": "EQUITY TRUST COMPANY (CUSTODIAN)",
-      "ownerMailAddress": "8017 STEVENS AVE S BLOOMINGTON MN USA 55420",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -405961,8 +403513,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21157051",
       "address": "",
-      "ownerName": "WATTLE ALAN R & KATHLEEN G",
-      "ownerMailAddress": "6619 E LOWDEN CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -406306,8 +403856,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113006C",
       "address": "",
-      "ownerName": "PWP II FPI LLC",
-      "ownerMailAddress": "8701 E VISTA BONITA DR STE 220 SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -406621,8 +404169,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21111028A",
       "address": "",
-      "ownerName": "BARRY C WUKASCH REVOCABLE TRUST",
-      "ownerMailAddress": "PO BOX 4926 CAVE CREEK AZ USA 85327",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -406954,8 +404500,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113099",
       "address": "",
-      "ownerName": "STEPHEN P STEINHAUSER TRUST",
-      "ownerMailAddress": "5720 E CANYON RIDGE NORTH DR CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -407287,8 +404831,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113006D",
       "address": "",
-      "ownerName": "PLP CASA GRANDE LLC",
-      "ownerMailAddress": "PO BOX 6166 SCOTTSDALE AZ USA 85261",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -407611,8 +405153,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113029N",
       "address": "",
-      "ownerName": "CARLSTROM JEFFREY GENE",
-      "ownerMailAddress": "355 DOC JONES LN MANKATO MN USA 56001",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -407960,8 +405500,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113029M",
       "address": "",
-      "ownerName": "PAUL ILIYA/BRENDA ANN",
-      "ownerMailAddress": "375 E DEVON DR GILBERT AZ USA 85296",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -408307,8 +405845,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113023E",
       "address": "",
-      "ownerName": "DIXON SIENA ROMANO",
-      "ownerMailAddress": "6 N 010 SURREY RD WAYNE IL USA 60184",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -408646,8 +406182,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118366",
       "address": "41910 N CREST VIEW CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -409011,8 +406545,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21616024M",
       "address": "",
-      "ownerName": "DAVIS WADE GRAY II/NINA ELLEN",
-      "ownerMailAddress": "41814 N FLEMING SPRINGS  RD CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -409342,8 +406874,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118356",
       "address": "42160 N CREST VIEW CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -409707,8 +407237,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118373",
       "address": "3455 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -410072,8 +407600,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118380",
       "address": "42110 N DISTANCE VIEW CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -410437,8 +407963,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21606293",
       "address": "",
-      "ownerName": "ORR DEVELOPMENT SERVICES LLC",
-      "ownerMailAddress": "1731 GOODSTEIN DR CASPER WY USA 82601",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -410766,8 +408290,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118403",
       "address": "3270 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -411119,8 +408641,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118329",
       "address": "4225 E NIGHT BREEZE LN   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -411448,8 +408968,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118246",
       "address": "3945 E STARRY NIGHT CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -411777,8 +409295,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118330",
       "address": "4255 E NIGHT BREEZE LN   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -412106,8 +409622,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118429",
       "address": "3653 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -412471,8 +409985,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118332",
       "address": "4230 E RISING VIEW LN   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -412800,8 +410312,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118328",
       "address": "4230 E NIGHT BREEZE LN   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -413129,8 +410639,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118414",
       "address": "3620 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -413494,8 +411002,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118415",
       "address": "3650 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -413859,8 +411365,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118320",
       "address": "42330 N DRIFTING CLOUD CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -414188,8 +411692,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118318",
       "address": "42202 N DRIFTING CLOUD CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -414517,8 +412019,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118336",
       "address": "42045 N DRIFTING CLOUD CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -414846,8 +412346,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118327",
       "address": "4270 E NIGHT BREEZE LN   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -415175,8 +412673,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118342",
       "address": "4280 E CAHAVA SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -415504,8 +413000,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118442",
       "address": "42337 N HIDDEN RIDGE CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -415869,8 +413363,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118331",
       "address": "4275 E NIGHT BREEZE LN   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -416198,8 +413690,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118325",
       "address": "4325 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -416527,8 +414017,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118337",
       "address": "4140 E CAHAVA SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -416856,8 +414344,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118333",
       "address": "4210 E RISING VIEW LN   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -417185,8 +414671,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118323",
       "address": "4235 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -417514,8 +414998,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118372",
       "address": "3413 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -417879,8 +415361,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118321",
       "address": "42370 N DRIFTING CLOUD CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -418208,8 +415688,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118413",
       "address": "3590 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -418573,8 +416051,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118417",
       "address": "3710 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -418938,8 +416414,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118338",
       "address": "4180 E CAHAVA SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -419267,8 +416741,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118245",
       "address": "3965 E STARRY NIGHT CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -419596,8 +417068,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118431",
       "address": "3579 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -419961,8 +417431,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118319",
       "address": "42250 N DRIFTING CLOUD CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -420290,8 +417758,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21115032N",
       "address": "",
-      "ownerName": "BLACK MOUNTAIN MARKETPLACE LLC",
-      "ownerMailAddress": "3409 E CLAREMONT AVE PARADISE VALLEY AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -420619,8 +418085,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118344",
       "address": "4330 E CAHAVA SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -420948,8 +418412,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118241",
       "address": "4075 E STARRY NIGHT CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -421277,8 +418739,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118396",
       "address": "3740 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -421642,8 +419102,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118345",
       "address": "4340 E CAHAVA SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -421971,8 +419429,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118428",
       "address": "3685 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -422336,8 +419792,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118361",
       "address": "3460 E WHISPERING SPRING CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -422701,8 +420155,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118312",
       "address": "4090 E CAHAVA SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -423030,8 +420482,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118217",
       "address": "42165 N APACHE SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -423359,8 +420809,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118382",
       "address": "42030 N DISTANCE VIEW CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -423724,8 +421172,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118247",
       "address": "3925 E STARRY NIGHT CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -424053,8 +421499,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118324",
       "address": "4275 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -424382,8 +421826,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118383",
       "address": "41990 N DISTANCE VIEW CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -424747,8 +422189,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118358",
       "address": "42217 N CREST VIEW CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -425112,8 +422552,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118340",
       "address": "4240 E CAHAVA SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -425441,8 +422879,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118314",
       "address": "42020 N DRIFTING CLOUD CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -425770,8 +423206,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118430",
       "address": "3617 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -426135,8 +423569,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118240",
       "address": "4060 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -426464,8 +423896,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118427",
       "address": "3703 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -426829,8 +424259,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118219",
       "address": "",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -427194,8 +424622,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118290",
       "address": "42215 N CAHAVA SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -427523,8 +424949,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118377",
       "address": "3589 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -427888,8 +425312,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21119095A",
       "address": "",
-      "ownerName": "PUMA LILLIAN D",
-      "ownerMailAddress": "6349 E JOAN DE ARC AVE SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -428224,8 +425646,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118311",
       "address": "4060 E CAHAVA SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -428553,8 +425973,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118397",
       "address": "3690 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -428918,8 +426336,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118376",
       "address": "3553 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -429283,8 +426699,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21119095B",
       "address": "",
-      "ownerName": "PUMA LILLIAN D",
-      "ownerMailAddress": "6349 E JOAN DE ARC AVE SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -429620,8 +427034,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118236",
       "address": "3940 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -429949,8 +427361,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118381",
       "address": "42050 N DISTANCE VIEW CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -430314,8 +427724,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118374",
       "address": "3497 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -430679,8 +428087,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118341",
       "address": "4260 E CAHAVA SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -431008,8 +428414,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21119105A",
       "address": "",
-      "ownerName": "CAUGHRON NELLE R TR",
-      "ownerMailAddress": "15022 N 46TH ST PHOENIX AZ USA 85032",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -431341,8 +428745,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118360",
       "address": "3420 E WHISPERING SPRING CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -431706,8 +429108,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118375",
       "address": "3521 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -432071,8 +429471,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118258",
       "address": "4040 E STARRY NIGHT CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -432400,8 +429798,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118416",
       "address": "3680 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -432765,8 +430161,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118426",
       "address": "3737 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -433094,8 +430488,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118441",
       "address": "42425 N HIDDEN RIDGE CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -433447,8 +430839,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118257",
       "address": "4020 E STARRY NIGHT CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -433776,8 +431166,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118369",
       "address": "41883 N CREST VIEW CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -434141,8 +431529,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118208",
       "address": "42050 N APACHE SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -434470,8 +431856,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118395",
       "address": "3760 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -434799,8 +432183,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118235",
       "address": "3880 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -435128,8 +432510,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118334",
       "address": "4180 E RISING VIEW LN   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -435457,8 +432837,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118322",
       "address": "42440 N DRIFTING CLOUD CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -435786,8 +433164,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118425",
       "address": "3761 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -436115,8 +433491,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118335",
       "address": "4185 E RISING VIEW LN   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -436444,8 +433818,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118218",
       "address": "42205 N APACHE SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -436773,8 +434145,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118256",
       "address": "3980 E STARRY NIGHT CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -437102,8 +434472,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118402",
       "address": "3240 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -437455,8 +434823,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118292",
       "address": "4331 E CAHAVA SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -437784,8 +435150,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118326",
       "address": "4310 E NIGHT BREEZE LN   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -438113,8 +435477,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118343",
       "address": "4320 E CAHAVA SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -438442,8 +435804,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118237",
       "address": "3960 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -438771,8 +436131,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118315",
       "address": "42070 N DRIFTING CLOUD CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -439100,8 +436458,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118242",
       "address": "4055 E STARRY NIGHT CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -439429,8 +436785,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118412",
       "address": "3560 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -439794,8 +437148,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118351",
       "address": "3273 E WHISPERING SPRING CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -440159,8 +437511,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21182125",
       "address": "5858 E DESERT SAGE PL   CAVE CREEK  85331",
-      "ownerName": "SF ARIZONA HOLDINGS LLC",
-      "ownerMailAddress": "5902 E DESERT SAGE PL CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -440504,8 +437854,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118206",
       "address": "42180 N APACHE SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -440833,8 +438181,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118421",
       "address": "3830 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -441162,8 +438508,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118359",
       "address": "42143 N WHISPERING SPRING CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -441527,8 +438871,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118394",
       "address": "3780 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -441856,8 +439198,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118204",
       "address": "42189 N SUNSET CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -442185,8 +439525,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21148086",
       "address": "",
-      "ownerName": "MATIS PAVEL/LIVIA",
-      "ownerMailAddress": "6204 E SHEA BLVD SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -442532,8 +439870,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118398",
       "address": "3640 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -442897,8 +440233,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118367",
       "address": "41870 N CREST VIEW CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -443262,8 +440596,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118289",
       "address": "42255 N CAHAVA SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -443591,8 +440923,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21119095E",
       "address": "",
-      "ownerName": "PUMA LILLIAN D",
-      "ownerMailAddress": "6349 E JOAN DE ARC AVE SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -443928,8 +441258,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118408",
       "address": "3410 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -444293,8 +441621,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118261",
       "address": "4140 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -444622,8 +441948,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118444",
       "address": "42350 N HIDDEN RIDGE CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -444975,8 +442299,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118262",
       "address": "4160 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -445304,8 +442626,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118436",
       "address": "3467 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -445669,8 +442989,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118280",
       "address": "4200 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -445998,8 +443316,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118207",
       "address": "42140 N APACHE SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -446327,8 +443643,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118203",
       "address": "42159 N SUNSET CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -446656,8 +443970,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118249",
       "address": "3845 E STARRY NIGHT CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -446985,8 +444297,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118282",
       "address": "4260 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -447314,8 +444624,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21119108A",
       "address": "",
-      "ownerName": "BMD FAMILY TRUST",
-      "ownerMailAddress": "3323 E GLORY RD CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -447672,8 +444980,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118404",
       "address": "3290 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -448013,8 +445319,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118354",
       "address": "3280 E WHISPERING SPRING CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -448378,8 +445682,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118420",
       "address": "3790 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -448707,8 +446009,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118355",
       "address": "42259 N HIDDEN RIDGE CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -449060,8 +446360,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118349",
       "address": "3250 E WHISPERING SPRING CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -449425,8 +446723,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118407",
       "address": "3380 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -449778,8 +447074,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118348",
       "address": "3230 E WHISPERING SPRING CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -450131,8 +447425,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118251",
       "address": "3880 E STARRY NIGHT CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -450460,8 +447752,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118248",
       "address": "3885 E STARRY NIGHT CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -450789,8 +448079,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118213",
       "address": "",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -451154,8 +448442,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118409",
       "address": "3430 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -451519,8 +448805,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21164003P",
       "address": "",
-      "ownerName": "SMITH J WESLEY",
-      "ownerMailAddress": "39416 N 28TH ST CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -451884,8 +449168,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21164003Q",
       "address": "",
-      "ownerName": "SMITH J WESLEY",
-      "ownerMailAddress": "39416 N 28TH ST CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -452249,8 +449531,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118435",
       "address": "3545 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -452614,8 +449894,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118317",
       "address": "42180 N DRIFTING CLOUD CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -452943,8 +450221,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118352",
       "address": "3295 E WHISPERING SPRING CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -453308,8 +450584,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118229",
       "address": "4125 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -453637,8 +450911,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118443",
       "address": "42450 N HIDDEN RIDGE CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -453978,8 +451250,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21117004R",
       "address": "",
-      "ownerName": "GREGORY AND TERRI SCHULTE REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "37660 N RANCHO MANANA BLVD CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -454337,8 +451607,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118339",
       "address": "4220 E CAHAVA SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -454666,8 +451934,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118379",
       "address": "42170 N DISTANCE VIEW CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -455031,8 +452297,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21148097",
       "address": "",
-      "ownerName": "LAMASH BRIAN/SHAUNA",
-      "ownerMailAddress": "53 L'HIRONDELLE CRT ST ALBERT AB CAN T8N 6T8",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -455391,8 +452655,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118291",
       "address": "4335 E CAHAVA SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -455720,8 +452982,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21616024R",
       "address": "",
-      "ownerName": "PETERSON THOMAS N/GIGI",
-      "ownerMailAddress": "41770 N FLEMING SPRINGS RD CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -456053,8 +453313,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118371",
       "address": "41975 N CREST VIEW CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -456418,8 +453676,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118411",
       "address": "3530 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -456783,8 +454039,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118418",
       "address": "3740 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -457148,8 +454402,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118405",
       "address": "3320 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -457489,8 +454741,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21143027D",
       "address": "",
-      "ownerName": "KNEISL PAUL",
-      "ownerMailAddress": "6095 E BLUE RIDGE DR CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -457827,8 +455077,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118410",
       "address": "3470 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -458192,8 +455440,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118406",
       "address": "3350 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -458545,8 +455791,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118370",
       "address": "41925 N CREST VIEW CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -458910,8 +456154,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118365",
       "address": "41960 N CREST VIEW CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -459275,8 +456517,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118225",
       "address": "42215 N CLEAR SKY CIR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -459604,8 +456844,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118234",
       "address": "3860 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -459933,8 +457171,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118283",
       "address": "4280 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -460262,8 +457498,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118227",
       "address": "4085 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -460591,8 +457825,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113012H",
       "address": "",
-      "ownerName": "DEL REY DEVELOPMENT LLC",
-      "ownerMailAddress": "PO BOX 136 CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -460909,8 +458141,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21147089B",
       "address": "34636 N 51ST ST   CAVE CREEK  85331",
-      "ownerName": "SC FULLERTON PROPERTIES LLC",
-      "ownerMailAddress": "10850 WILSHIRE BLVD STE 1250 LOS ANGELES CA USA 90024",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -461224,8 +458454,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21178005D",
       "address": "5713 E SAGUARO RD   CAVE CREEK  853310000",
-      "ownerName": "WHITEHEAD DONALD P",
-      "ownerMailAddress": "1610 N DATE DR TEMPE AZ USA 85288",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -461517,8 +458745,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118287",
       "address": "42385 N CAHAVA SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -461856,8 +459082,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21607014",
       "address": "7020 E BELLA VISTA DR   CAVE CREEK  85331",
-      "ownerName": "BELLA VISTA MANAGEMENT III LLC",
-      "ownerMailAddress": "7020 E BELLA VISTA DR CAVE CREEK AZ USA 853318606",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -462215,8 +459439,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113009T",
       "address": "",
-      "ownerName": "BTSH FAMILY TRUST",
-      "ownerMailAddress": "6902 E HUMMINGBIRD LN PARADISE VALLEY AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -462563,8 +459785,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118313",
       "address": "41990 N DRIFTING CLOUD CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -462892,8 +460112,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118357",
       "address": "42210 N CREST VIEW CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -463257,8 +460475,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118216",
       "address": "42135 N APACHE SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -463586,8 +460802,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118254",
       "address": "3960 E STARRY NIGHT CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -463915,8 +461129,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21606294",
       "address": "6751 E CASPER CIR   CAVE CREEK  85331",
-      "ownerName": "ORR DEVELOPMENT SERVICES LLC",
-      "ownerMailAddress": "1731 GOODSTEIN DR CASPER WY USA 82601",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -464254,8 +461466,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21148100",
       "address": "34695 N 45TH ST   CAVE CREEK  85331",
-      "ownerName": "IES REAL ESTATE HOLDINGS LLC",
-      "ownerMailAddress": "34695 N 45TH ST CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -464587,8 +461797,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118368",
       "address": "41857 N CREST VIEW CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -464952,8 +462160,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21148095",
       "address": "",
-      "ownerName": "OSTWINKLE AMY DAWN/MICHAEL EDWARD",
-      "ownerMailAddress": "34660 N 44TH ST CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -465287,8 +462493,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118288",
       "address": "42355 N CAHAVA SPRINGS DR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -465626,8 +462830,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21113012D",
       "address": "37282 N SCHOOL HOUSE RD   CAVE CREEK  85331",
-      "ownerName": "DEL REY DEVELOPMENT LLC",
-      "ownerMailAddress": "PO BOX 136 CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -465955,8 +463157,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118419",
       "address": "3770 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -466284,8 +463484,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118445",
       "address": "42300 N HIDDEN RIDGE CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -466625,8 +463823,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118423",
       "address": "3821 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -466954,8 +464150,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118422",
       "address": "3849 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -467283,8 +464477,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118362",
       "address": "3459 E WHISPERING SPRING CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -467648,8 +464840,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118198",
       "address": "42080 N SUNSET CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -467977,8 +465167,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21612013",
       "address": "",
-      "ownerName": "LESLIE G FAHRINGER TRUST",
-      "ownerMailAddress": "PO BOX 7368 CAVE CREEK AZ USA 85327",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -468333,8 +465521,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118250",
       "address": "3850 E STARRY NIGHT CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -468662,8 +465848,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118226",
       "address": "4195 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -468991,8 +466175,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118230",
       "address": "4155 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -469320,8 +466502,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118378",
       "address": "42220 N DISTANCE VIEW CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -469685,8 +466865,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21143004",
       "address": "",
-      "ownerName": "MILLS JAMES/LINDA S",
-      "ownerMailAddress": "6348 S QUAIL ST LITTLETON CO USA 80127",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -470000,8 +467178,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118432",
       "address": "42299 N QUITE CANYON CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -470365,8 +467541,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118433",
       "address": "42290 N QUITE CANYON CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -470730,8 +467904,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118440",
       "address": "3315 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -471083,8 +468255,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21164003R",
       "address": "",
-      "ownerName": "SMITH J WESLEY",
-      "ownerMailAddress": "39416 N 28TH ST CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -471447,8 +468617,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118228",
       "address": "4095 E OLD MILITARY RD   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -471776,8 +468944,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21164003S",
       "address": "",
-      "ownerName": "SMITH J WESLEY",
-      "ownerMailAddress": "39416 N 28TH ST CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -472140,8 +469306,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118252",
       "address": "3920 E STARRY NIGHT CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -472469,8 +469633,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118253",
       "address": "3940 E STARRY NIGHT CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -472798,8 +469960,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21147087A",
       "address": "",
-      "ownerName": "29TH AVE HOLDINGS LLC",
-      "ownerMailAddress": "34522 N SCOTTSDALE RD SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -473160,8 +470320,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118316",
       "address": "42120 N DRIFTING CLOUD CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -473489,8 +470647,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21101062B",
       "address": "5265 E MORNING STAR RD   CAVE CREEK  85331",
-      "ownerName": "TCS TRUST",
-      "ownerMailAddress": "5265 E MORNING STAR RD CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -473805,8 +470961,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21164046",
       "address": "",
-      "ownerName": "GORDON GARY W/BRYN E",
-      "ownerMailAddress": "2745 E SADDLE MOUNTAIN RD CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -474165,8 +471319,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21115015",
       "address": "6044 E DOLOMORA PL   CAVE CREEK  85331",
-      "ownerName": "OUGHTERSON JONATHAN/VANWINKLE LAUREN",
-      "ownerMailAddress": "6043 E KOHUANA PL CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -474488,8 +471640,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118439",
       "address": "3357 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -474853,8 +472003,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21182112F",
       "address": "",
-      "ownerName": "KOOSKOOSKIA INC",
-      "ownerMailAddress": "91905 E SAGEBRUSH RD KENNEWICK WA USA 99338",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -475157,8 +472305,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21147040B",
       "address": "",
-      "ownerName": "SC FULLERTON PROPERTIES LLC",
-      "ownerMailAddress": "10850 WILSHIRE BLVD STE 1250 LOS ANGELES CA USA 90024",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -475520,8 +472666,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21159060J",
       "address": "",
-      "ownerName": "CHAILLE TREVOR LIVING TRUST",
-      "ownerMailAddress": "40730 N 54TH ST CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -475833,8 +472977,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21167052G",
       "address": "",
-      "ownerName": "KENT AND JANICE STORY LIV TRUST",
-      "ownerMailAddress": "PO BOX 462 CAVE CREEK AZ USA 85327",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -476180,8 +473322,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118347",
       "address": "42250 N HIDDEN RIDGE CT   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -476533,8 +473673,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21147088A",
       "address": "",
-      "ownerName": "29TH AVE HOLDINGS LLC",
-      "ownerMailAddress": "34522 N SCOTTSDALE RD SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -476895,8 +474033,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118224",
       "address": "42125 N CLEAR SKY CIR   CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -477224,8 +474360,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21147015A",
       "address": "",
-      "ownerName": "MCCRACKEN FRANCIS I/KAREN R TR",
-      "ownerMailAddress": "2120 CANYON DR CLARKDALE AZ USA 86324",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -477569,8 +474703,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21118438",
       "address": "3393 E APACHE PEAK    CAVE CREEK  85331",
-      "ownerName": "CSTE HOLDINGS LLC",
-      "ownerMailAddress": "120 S 6TH ST STE 1400 MINNEAPOLIS MN USA 55402",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -477934,8 +475066,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21178001M",
       "address": "",
-      "ownerName": "ABALOS SANDRA A TR",
-      "ownerMailAddress": "12847 N WINDROSE DR SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -478279,8 +475409,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626680",
       "address": "36253 N SUN ROCK WAY   CAREFREE  85377",
-      "ownerName": "MUMU LLC",
-      "ownerMailAddress": "8336 N 7TH ST PHOENIX AZ USA 85020",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -478642,8 +475770,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626682",
       "address": "36397 N SUN ROCK WAY   CAREFREE  85377",
-      "ownerName": "MUMU LLC",
-      "ownerMailAddress": "8336 N 7TH ST PHOENIX AZ USA 85020",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -479005,8 +476131,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626681",
       "address": "36275 N SUN ROCK WAY   CAREFREE  85377",
-      "ownerName": "MUMU LLC",
-      "ownerMailAddress": "8336 N 7TH ST PHOENIX AZ USA 85020",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -479368,8 +476492,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911068",
       "address": "",
-      "ownerName": "BLAIR FAMILY TRUST",
-      "ownerMailAddress": "PO BOX 5008 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -479727,8 +476849,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626684",
       "address": "36440 N SUN ROCK WAY   CAREFREE  85377",
-      "ownerName": "MUMU LLC",
-      "ownerMailAddress": "8336 N 7TH ST PHOENIX AZ USA 85020",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -480066,8 +477186,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626683",
       "address": "36439 N SUN ROCK WAY   CAREFREE  85377",
-      "ownerName": "MUMU LLC",
-      "ownerMailAddress": "8336 N 7TH ST PHOENIX AZ USA 85020",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -480429,8 +477547,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21683323",
       "address": "",
-      "ownerName": "PETER JAMES JONES AND JOYCE JONES REVOCABLE TRUST",
-      "ownerMailAddress": "PO BOX 3713 CAREFREE AZ AZ USA 85377-3713",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -480788,8 +477904,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911052",
       "address": "36215 N MILKY WAY DR   CAREFREE  85377",
-      "ownerName": "JONES TERRY",
-      "ownerMailAddress": "309 NE 103RD ST SEATTE WA USA 98125",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -481146,8 +478260,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128110",
       "address": "6023 E LANGUID LN   CAVE CREEK  85331",
-      "ownerName": "DELTA VICTOR LLC",
-      "ownerMailAddress": "3104 E CAMELBACK RD APT 1273 PHOENIX AZ USA 85016",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -481481,8 +478593,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911057",
       "address": "36420 N STARDUST LN   CAREFREE  85377",
-      "ownerName": "PETER L RIZZO TRUST",
-      "ownerMailAddress": "6707 E OCUPADO DR CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -481839,8 +478949,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626061",
       "address": "8119 E CAREFREE DR   CAREFREE  85377",
-      "ownerName": "OREM JOINT TRUST",
-      "ownerMailAddress": "85139 RIDGETOP RD EUGENE OR USA 97405",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -482185,8 +479293,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21623030",
       "address": "",
-      "ownerName": "AVIS MITCHELL ALAN",
-      "ownerMailAddress": "2324 W CALEB RD PHOENIX AZ USA 85085",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -482533,8 +479639,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911314",
       "address": "",
-      "ownerName": "WILFERT ROBERT/GAY TR",
-      "ownerMailAddress": "PO BOX 5274 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -482890,8 +479994,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911031",
       "address": "",
-      "ownerName": "EGLITIS DAINIS/GAIL T TR",
-      "ownerMailAddress": "32465 SADDLE MOUNTAIN DR WESTLAKE VILLAGE CA USA 91361",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -483248,8 +480350,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911298",
       "address": "",
-      "ownerName": "ST ONGE RICHARD LAWRENCE II/JEANETTE",
-      "ownerMailAddress": "4622 W WHISPERING WIND DR GLENDALE AZ USA 85310",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -483604,8 +480704,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626032",
       "address": "37601 N MULE TRAIN RD   CAREFREE  85377",
-      "ownerName": "EMMERICH KNOEBL LIVING TRUST",
-      "ownerMailAddress": "PO BOX 3674 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -483950,8 +481048,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128207",
       "address": "",
-      "ownerName": "SAVOURY WAYNE/GAYNA",
-      "ownerMailAddress": "53 GRAND AVE NORGLENWOLD AB CAN T4S 1S5",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -484265,8 +481361,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911267",
       "address": "",
-      "ownerName": "SENA RICHARD V",
-      "ownerMailAddress": "18533 N 63RD DR GLENDALE AZ USA 85308",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -484621,8 +481715,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626686",
       "address": "36264 N SUN ROCK WAY   CAREFREE  85377",
-      "ownerName": "SUN ROCK DEVELOPMENT INC",
-      "ownerMailAddress": "8336 N 7TH ST PHOENIX AZ USA 85020",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -484956,8 +482048,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21623024C",
       "address": "",
-      "ownerName": "RANDY T KOHLTFARBER AND JOSETTE KOHLTFARBER REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "36444 S US HWY 85 LOT 6 BUCKEYE AZ USA 85326",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -485307,8 +482397,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911168",
       "address": "",
-      "ownerName": "MONTALVO NATHANIEL",
-      "ownerMailAddress": "18365 W EWERS DR SURPRISE AZ USA 85374",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -485653,8 +482741,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128330",
       "address": "",
-      "ownerName": "STEPHEN T SORENSON AND AMELIA O SORENSON LIVING TRUST",
-      "ownerMailAddress": "4008 E LARIAT LN PHOENIX AZ USA 85050",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -485987,8 +483073,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21683369",
       "address": "37631 N PLEASANT PL   CAREFREE  85377",
-      "ownerName": "BK JOHNSON TRUST",
-      "ownerMailAddress": "PO BOX 3124 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -486332,8 +483416,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21683366A",
       "address": "37626 N MULE TRAIN RD   CAREFREE  85377",
-      "ownerName": "BRIDGET E LEVIN REVOCABLE TRUST",
-      "ownerMailAddress": "5152 KELSEY CIR EDINA MN USA 55436",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -486678,8 +483760,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911342",
       "address": "",
-      "ownerName": "WILLIAMS JAMES W/LORETTO A",
-      "ownerMailAddress": "PO BOX 2802 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -486918,7 +483998,7 @@ window.PHX_LAND_LEADS = {
             "distanceMi": 0.331
           },
           {
-            "address": "9698 E VANTAGE POINT RD",
+            "address": "9698 E this owner POINT RD",
             "sold": "01/01/2026",
             "price": 1635000,
             "sf": 4171,
@@ -487035,8 +484115,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21683415",
       "address": "",
-      "ownerName": "TAKEMOTO FAMILY TRUST",
-      "ownerMailAddress": "6531 E LONE MOUNTAIN RD CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -487394,8 +484472,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21621019",
       "address": "",
-      "ownerName": "CARMODY SEAN P/MELLISA",
-      "ownerMailAddress": "PO BOX 2842 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -487718,8 +484794,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128068",
       "address": "",
-      "ownerName": "DMB INVESTMENTS LLC",
-      "ownerMailAddress": "701 5TH AVE STE 6700 SEATTLE WA USA 98104",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -488053,8 +485127,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626073",
       "address": "",
-      "ownerName": "A DEVELOPMENT L L C",
-      "ownerMailAddress": "1715 LITTLE ORCHARD ST STE C SAN JOSE CA USA 95125",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -488388,8 +485460,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911336",
       "address": "",
-      "ownerName": "WANG NANCY LAI",
-      "ownerMailAddress": "25 TRESCOTT PATH NORTHPORT NY USA 11768",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -488629,7 +485699,7 @@ window.PHX_LAND_LEADS = {
             "distanceMi": 0.879
           },
           {
-            "address": "9698 E VANTAGE POINT RD",
+            "address": "9698 E this owner POINT RD",
             "sold": "01/01/2026",
             "price": 1635000,
             "sf": 4171,
@@ -488746,8 +485816,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21199009",
       "address": "",
-      "ownerName": "IRONWOOD DEVELOPMENT V LLC",
-      "ownerMailAddress": "8700 E VIA DE VENTURA STE 170 SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -489084,8 +486152,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911171",
       "address": "9444 E ROMPING RD   CAREFREE  85377",
-      "ownerName": "DRAMOV ROB ANTHONY/BRENNA REBECCA",
-      "ownerMailAddress": "PO BOX 3095 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -489441,8 +486507,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128160",
       "address": "35020 N EL SENDERO RD   CAVE CREEK  85331",
-      "ownerName": "3520 EL SENDERO LLC",
-      "ownerMailAddress": "8604 S NEWBERRY LN TEMPE AZ USA 85284",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -489781,8 +486845,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128115",
       "address": "35029 N EL SENDERO RD   CAVE CREEK  85331",
-      "ownerName": "NELLA & NIELS SCHWARZ LIVING TRUST",
-      "ownerMailAddress": "PO BOX 2013 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -490115,8 +487177,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911146",
       "address": "",
-      "ownerName": "OUTLAW 67 LLC",
-      "ownerMailAddress": "8924 E PINNACLE PEAK RD STE G5 NO 657 SCOTTSDALE AZ USA 85255",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -490477,8 +487537,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626888",
       "address": "",
-      "ownerName": "BLAKE AMELIA",
-      "ownerMailAddress": "10730 N 127TH WAY SCOTTSDALE AZ USA 85259",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -490835,8 +487893,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128144",
       "address": "34815 N SUNSET TRL   CAVE CREEK  85331",
-      "ownerName": "BARRACO DENNIS A",
-      "ownerMailAddress": "34522 N SCOTTSDALE RD STE D8 NO 614 SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -491186,8 +488242,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626893",
       "address": "",
-      "ownerName": "STAGECOACH ALEJO LLC",
-      "ownerMailAddress": "74710 HIGHWAY 111 STE 102 PALM DESERT CA USA 92260",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -491547,8 +488601,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626892",
       "address": "",
-      "ownerName": "AZ23L LLC",
-      "ownerMailAddress": "26880 ALISO VIEJO PKWY STE 200 ALISO VIEJO CA USA 92656",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -491911,8 +488963,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128076",
       "address": "35628 N SCREAMING EAGLE PASS   CAVE CREEK  85331",
-      "ownerName": "BUSBEE MILLARD F/RENATE S TR",
-      "ownerMailAddress": "35618 N 60TH ST CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -492244,8 +489294,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911302",
       "address": "",
-      "ownerName": "GERBLICK FAMILY TRUST",
-      "ownerMailAddress": "PO BOX 927 MCCALL ID USA 83638",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -492603,8 +489651,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911080",
       "address": "",
-      "ownerName": "WHITFORD CLINTON/WALTON LAURA",
-      "ownerMailAddress": "PO BOX 2861 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -492960,8 +490006,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21633462F",
       "address": "36200 N 76TH ST   CAREFREE  85377",
-      "ownerName": "CP BOULDERS LLC",
-      "ownerMailAddress": "740 CENTRE VIEW BLVD CRESTVIEW HILLS KY USA 41017",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -493298,8 +490342,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21633820",
       "address": "36200 N 76TH ST   CAREFREE  85377",
-      "ownerName": "CP BOULDERS LLC",
-      "ownerMailAddress": "740 CENTRE VIEW BLVD CRESTVIEW HILLS KY USA 41017",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -493632,8 +490674,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911333",
       "address": "9511 E ROMPING RD   CAREFREE  85377",
-      "ownerName": "BERKMAN RUSS/PALMER TINA",
-      "ownerMailAddress": "9511 E ROMPING RD CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -493863,7 +490903,7 @@ window.PHX_LAND_LEADS = {
             "distanceMi": 0.637
           },
           {
-            "address": "9698 E VANTAGE POINT RD",
+            "address": "9698 E this owner POINT RD",
             "sold": "01/01/2026",
             "price": 1635000,
             "sf": 4171,
@@ -493989,8 +491029,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911039",
       "address": "",
-      "ownerName": "DARRIN RALPH SHELBY AND CYNTHIA LUCILLE SHELBY REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "PO BOX 662 LYLE WA USA 98635",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -494347,8 +491385,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128199",
       "address": "",
-      "ownerName": "ARCHIE AND BETH MALONE REVOCABLE LIVING TRUST",
-      "ownerMailAddress": "35838 N 60TH ST CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -494680,8 +491716,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911270",
       "address": "",
-      "ownerName": "M&D FAMILY TRUST",
-      "ownerMailAddress": "34193 CAMELINA ST LAKE ELSINORE CA USA 92532",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -495040,8 +492074,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911095",
       "address": "",
-      "ownerName": "HANSSON PER OVE/SILKE",
-      "ownerMailAddress": "PO BOX 1125 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -495397,8 +492429,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21199008",
       "address": "",
-      "ownerName": "IRONWOOD DEVELOPMENT V LLC",
-      "ownerMailAddress": "8700 E VIA DE VENTURA STE 170 SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -495735,8 +492765,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128320",
       "address": "",
-      "ownerName": "KRAMER LOWELL/STEPHANIE",
-      "ownerMailAddress": "6099 E GILA CIR SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -496068,8 +493096,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21683846",
       "address": "7795 E VERDE VISTA TRL   CAREFREE  85377",
-      "ownerName": "BEHBAHANI FAMILY TRUST",
-      "ownerMailAddress": "7547 E WOODSHIRE CV SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -496403,8 +493429,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911190",
       "address": "",
-      "ownerName": "DONNA F WASSERSTROM AMD & RESTATED QTIP TRUST",
-      "ownerMailAddress": "290 N PARKVIEW AVE COLUMBUS OH USA 43209",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -496762,8 +493786,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21199002Z",
       "address": "",
-      "ownerName": "CHILDHELP INC",
-      "ownerMailAddress": "6730 N SCOTTSDALE RD STE 150 SCOTTSDALE AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -497094,8 +494116,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21683191",
       "address": "36419 N SIX GUN PL   CAREFREE  85377",
-      "ownerName": "MANAGEMENT HOUSE LLC",
-      "ownerMailAddress": "PO BOX 2708 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -497427,8 +494447,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21199010",
       "address": "",
-      "ownerName": "IRONWOOD DEVELOPMENT V LLC",
-      "ownerMailAddress": "8700 E VIA DE VENTURA STE 170 SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -497765,8 +494783,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21687017A",
       "address": "",
-      "ownerName": "KINDRACHUK PETER M",
-      "ownerMailAddress": "PO BOX 3161 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -498124,8 +495140,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626054",
       "address": "",
-      "ownerName": "PLATT FAMILY REVOCABLE TRUST",
-      "ownerMailAddress": "10991 E OATMAN DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -498487,8 +495501,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21683188",
       "address": "7422  LONG RIFLE RD   CAREFREE  85377",
-      "ownerName": "BENSON FAMILY TRUST",
-      "ownerMailAddress": "PO BOX 1475 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -498832,8 +495844,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21683170",
       "address": "36401 N TOM DARLINGTON DR   CAREFREE  85377",
-      "ownerName": "BINESSA FAMILY AZ USA TRUST",
-      "ownerMailAddress": "PO BOX 5075 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -498895,7 +495905,7 @@ window.PHX_LAND_LEADS = {
         "by-right count uses 70,000 sf min lot (unverified), 85% net; ESL overlay, slope, NAOS and floodplain NOT modeled",
         "outside Phoenix: rezoning-case, General Plan and code-case signals not available (scored 0)",
         "comps value ~+108% vs assessed, rank 102/781 (+20 pts)",
-        "owner unlikely to sell (government/utility/school/church/HOA/builder/institution): BINESSA FAMILY AZ USA TRUST (-25 pts)"
+        "owner unlikely to sell (government/utility/school/church/HOA/builder/institution): this owner (-25 pts)"
       ],
       "comps": [
         {
@@ -499167,13 +496177,12 @@ window.PHX_LAND_LEADS = {
       "ownerCluster": {
         "size": 2,
         "rank": 1
-      }
+      },
+      "ownerUnlikely": true
     },
     {
       "apn": "21683092",
       "address": "7713 E CAVE CREEK RD   CAREFREE  85377",
-      "ownerName": "WHISTLE FRED SHERMAN III/BRENNER KRISTINA R",
-      "ownerMailAddress": "7713 E CAVE CREEK RD UNIT 92 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -499517,8 +496526,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128121",
       "address": "6205 E HIDDEN CANYON RD   CAVE CREEK  85331",
-      "ownerName": "BLACKBURN JASON L/JENNY A",
-      "ownerMailAddress": "10229 RICHWOOD AVE NW SEATTLE WA USA 98177",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -499855,8 +496862,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21633814",
       "address": "4010  LA ULTIMA PIEDRA    CAREFREE  85377",
-      "ownerName": "AJF CUSTOM HOMES",
-      "ownerMailAddress": "412 E CAREFREE HWY PHOENIX AZ USA 850857476",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -500201,8 +497206,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21683252",
       "address": "37020  HOLIDAY LN   CAREFREE  85377",
-      "ownerName": "C W & N L MEYER FAMILY TRUST",
-      "ownerMailAddress": "15512 E MORNING VISTA LN SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -500548,8 +497551,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21683152",
       "address": "7802 E STAGECOACH PASS   CAREFREE  85377",
-      "ownerName": "G & D POWERS LLC",
-      "ownerMailAddress": "14723 3RD DR SE MILL CREEK WA USA 98012",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -500886,8 +497887,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21633811",
       "address": "4004  LA ULTIMA PIEDRA    CAREFREE  85377",
-      "ownerName": "ROBERT U ROBERTS FAMILY TRUST",
-      "ownerMailAddress": "PO BOX 877 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -501232,8 +498231,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21683161",
       "address": "7424 E STAGECOACH PASS   CAREFREE  85377",
-      "ownerName": "MARSHALL JAMES W/JANICE T TR",
-      "ownerMailAddress": "PO BOX 2421 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -501578,8 +498575,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21632039",
       "address": "",
-      "ownerName": "KRAFT FAMILY REVOCABLE TRUST",
-      "ownerMailAddress": "9758 E HIDDEN GREEN DR SCOTTSDALE AZ USA 85262",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -501937,8 +498932,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128122",
       "address": "35011 N EL SENDERO RD   CAVE CREEK  85331",
-      "ownerName": "WISSMANN MARK STUART/CHRISTINE COTE",
-      "ownerMailAddress": "8042 E SOARING EAGLE WAY SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -502275,8 +499268,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21683238",
       "address": "7033  CAREFREE DR   CAREFREE  85377",
-      "ownerName": "CUTTING MARK/KRISTY M",
-      "ownerMailAddress": "40 BRIARWOOD  DR HOLYOKE MA USA 01040",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -502609,8 +499600,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21683196A",
       "address": "7421  SIDEWINDER RD   CAREFREE  85377",
-      "ownerName": "DAVID P BOLGER REVOCABLE TRUST",
-      "ownerMailAddress": "PO BOX 5254 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -502954,8 +499943,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21683185",
       "address": "36420 N DERRINGER PL   CAREFREE  85377",
-      "ownerName": "MARTIN PRUGH RESIDENTIAL LLC",
-      "ownerMailAddress": "7654 E  LONG RIFLE RD CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -503299,8 +500286,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21683248",
       "address": "37237  HOLIDAY LN   CAREFREE  85377",
-      "ownerName": "TAMISIEA LUANN CORNISH",
-      "ownerMailAddress": "1800 MANHATTAN BLVD SPIRIT LAKE IA USA 51360",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -503645,8 +500630,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21619041",
       "address": "40021 N FATHER KINO TRL   CAREFREE  85377",
-      "ownerName": "SEITZ MICHAEL E/JOYCE ELIZABETH",
-      "ownerMailAddress": "PO BOX 5944 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -504002,8 +500985,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21683218",
       "address": "36602  NEVER MIND TRL   CAREFREE  85377",
-      "ownerName": "PRICE RICHARD/JOELY",
-      "ownerMailAddress": "PO BOX 2988 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -504359,8 +501340,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21619042",
       "address": "",
-      "ownerName": "REDMOND RICHARD DEAN/LUCI ANNA TR",
-      "ownerMailAddress": "8425 E TUMACACORI WY CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -504705,8 +501684,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21687016",
       "address": "",
-      "ownerName": "BERROCAL MARCO A",
-      "ownerMailAddress": "24 CANFIELD RD MORRISTOWN NJ USA 07960",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -505066,8 +502043,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21632062",
       "address": "",
-      "ownerName": "KERR BRENT J/SHANNA A",
-      "ownerMailAddress": "10910 NE HIGHWAY 240 YAMHILL OR USA 97148",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -505425,8 +502400,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21683171A",
       "address": "36421 N TOM DARLINGTON DR   CAREFREE  85377",
-      "ownerName": "BINESSA FAMILY AZ USA TRUST",
-      "ownerMailAddress": "PO BOX 5075 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -505487,7 +502460,7 @@ window.PHX_LAND_LEADS = {
         "by-right count uses 70,000 sf min lot (unverified), 85% net; ESL overlay, slope, NAOS and floodplain NOT modeled",
         "outside Phoenix: rezoning-case, General Plan and code-case signals not available (scored 0)",
         "comps value ~+80% vs assessed, rank 202/781 (+10 pts)",
-        "owner unlikely to sell (government/utility/school/church/HOA/builder/institution): BINESSA FAMILY AZ USA TRUST (-25 pts)"
+        "owner unlikely to sell (government/utility/school/church/HOA/builder/institution): this owner (-25 pts)"
       ],
       "comps": [
         {
@@ -505771,13 +502744,12 @@ window.PHX_LAND_LEADS = {
       "ownerCluster": {
         "size": 2,
         "rank": 2
-      }
+      },
+      "ownerUnlikely": true
     },
     {
       "apn": "21632147",
       "address": "",
-      "ownerName": "HANSON INVESTMENTS LLC",
-      "ownerMailAddress": "2116 40TH ST N SARTELL MN USA 563772423",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -506100,8 +503072,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21687005",
       "address": "",
-      "ownerName": "CANNELLA ANDREW/GAIL",
-      "ownerMailAddress": "PO BOX 5488 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -506458,8 +503428,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21911071",
       "address": "",
-      "ownerName": "RICHARD AND REBECCA BROWN FAMILY TRUST",
-      "ownerMailAddress": "PO BOX 3427 NAMPA ID USA 83653",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -506818,8 +503786,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21199011",
       "address": "",
-      "ownerName": "IRONWOOD DEVELOPMENT V LLC",
-      "ownerMailAddress": "8700 E VIA DE VENTURA STE 170 SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -507156,8 +504122,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21683140",
       "address": "36402  HUFF N PUFF PL   CAREFREE  85377",
-      "ownerName": "DOELLE DENNIS E TR",
-      "ownerMailAddress": "PO BOX 2506 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -507501,8 +504465,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21631014",
       "address": "",
-      "ownerName": "INNER SUNRISE LLC",
-      "ownerMailAddress": "PO BOX 5250 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -507862,8 +504824,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21683131",
       "address": "7977 E CAVE CREEK RD   CAREFREE  85377",
-      "ownerName": "YOUSSEF MARZOUK/KAWSAR",
-      "ownerMailAddress": "9034 E ASTER DR SCOTTSDALE AZ USA 85260",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -508200,8 +505160,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626891",
       "address": "36259  SWEET CAROL LN   CAREFREE  85377",
-      "ownerName": "AZ23L LLC",
-      "ownerMailAddress": "26880 ALISO VIEJO PKWY STE 200 ALISO VIEJO CA USA 92656",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -508550,8 +505508,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21687026",
       "address": "",
-      "ownerName": "LJA TRUST",
-      "ownerMailAddress": "PO BOX 5912 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -508906,8 +505862,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21626890",
       "address": "",
-      "ownerName": "CHATTERJI RAJA/POOJA",
-      "ownerMailAddress": "12 S MEADOW CT BARRINGTON IL USA 60010",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -509263,8 +506217,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21632116",
       "address": "35252 N 66TH PL  30 CAREFREE  85377",
-      "ownerName": "E&V INVESTMENTS LLC",
-      "ownerMailAddress": "PO BOX 5034 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -509555,8 +506507,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21632019",
       "address": "",
-      "ownerName": "HOLLIS ROBERT/TIANA",
-      "ownerMailAddress": "4551 E PALO BREA LN CAVE CREEK AZ USA 85331",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -509913,8 +506863,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21632129",
       "address": "",
-      "ownerName": "QUINTANA VICTOR E/ZENAIDO R/WOO-QUINTANA DONNA M/WOO MARY J",
-      "ownerMailAddress": "3048 N 41ST DR PHOENIX AZ USA 85019",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -510235,8 +507183,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21619046",
       "address": "",
-      "ownerName": "KARLTER LLC",
-      "ownerMailAddress": "PO BOX 2298 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -510580,8 +507526,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21631015",
       "address": "",
-      "ownerName": "INNER SUNRISE LLC",
-      "ownerMailAddress": "PO BOX 5250 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -510941,8 +507885,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21128417C",
       "address": "",
-      "ownerName": "CHRIST ANGLICAN CHURCH INC",
-      "ownerMailAddress": "PO BOX 5892 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -511002,7 +507944,7 @@ window.PHX_LAND_LEADS = {
         "zoning from Town of Carefree zoning (unofficial third-party copy, last edited 2022)",
         "by-right count uses 35,000 sf min lot (unverified), 85% net; ESL overlay, slope, NAOS and floodplain NOT modeled",
         "outside Phoenix: rezoning-case, General Plan and code-case signals not available (scored 0)",
-        "owner unlikely to sell (government/utility/school/church/HOA/builder/institution): CHRIST ANGLICAN CHURCH INC (-25 pts)"
+        "owner unlikely to sell (government/utility/school/church/HOA/builder/institution): this owner (-25 pts)"
       ],
       "comps": [
         {
@@ -511261,13 +508203,12 @@ window.PHX_LAND_LEADS = {
       "peakScore": 0,
       "isNew": true,
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-16",
+      "ownerUnlikely": true
     },
     {
       "apn": "21633816",
       "address": "4009  LA ULTIMA PIEDRA    CAREFREE  85377",
-      "ownerName": "TREASURE STATE HOSPITALITY INC",
-      "ownerMailAddress": "6823 E MONTREAL PL SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -511612,8 +508553,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21199007",
       "address": "",
-      "ownerName": "IRONWOOD DEVELOPMENT V LLC",
-      "ownerMailAddress": "8700 E VIA DE VENTURA STE 170 SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -511950,8 +508889,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21632043",
       "address": "",
-      "ownerName": "RPSS LLC",
-      "ownerMailAddress": "PO BOX 2602 CARFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -512309,8 +509246,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21632098",
       "address": "",
-      "ownerName": "CHALPIN FAMILY ENTERPRISES LIMITED PTNSHIP",
-      "ownerMailAddress": "10625 N TATUM BLVD STE D115-#330 PHOENIX AZ USA 85028",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -512644,8 +509579,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21631013",
       "address": "",
-      "ownerName": "INNER SUNRISE LLC",
-      "ownerMailAddress": "PO BOX 5250 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -513008,8 +509941,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21632047",
       "address": "",
-      "ownerName": "MCELROY CHRISTOPHER TR/KIMBERLY A/HOPP KARYN",
-      "ownerMailAddress": "11325 STRICKLAND WASH RD PRESCOTT AZ USA 86305",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -513319,8 +510250,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21619019",
       "address": "",
-      "ownerName": "GENTILE ROSALEE L/IRPS GINGER L",
-      "ownerMailAddress": "41W765 ESTHER  LN ST. CHARLES IL USA 60175",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -513653,8 +510582,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21632140",
       "address": "",
-      "ownerName": "CRYSTAL INVESTMENTS TRUST",
-      "ownerMailAddress": "3139 MCLEOD RD BELLINGHAM WA USA 98225",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -513965,8 +510892,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21632087",
       "address": "",
-      "ownerName": "E&V INVESTMENTS",
-      "ownerMailAddress": "PO BOX 5034 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -514287,8 +511212,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20707002P",
       "address": "2710 W THUNDERBIRD RD   PHOENIX  85053",
-      "ownerName": "COWTOWN BOOT CO INC",
-      "ownerMailAddress": "PO BOX 26428 EL PASO TX USA 79926",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -514403,7 +511326,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 60,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16"
@@ -514411,8 +511333,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21433022P",
       "address": "16810 N 38TH ST   PHOENIX  85032",
-      "ownerName": "VHS ACQUISITION SUBSIDIARY NUMBER I INC",
-      "ownerMailAddress": "14400 METCALF OVERLAND PARK KS USA 66223",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -514535,7 +511455,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 60,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16"
@@ -514543,8 +511462,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21433141",
       "address": "16812 N 38TH ST   PHOENIX  85032",
-      "ownerName": "VHS ACQUISITION SUBSIDIARY NUMBER 1 INC",
-      "ownerMailAddress": "14400 METCALF OVERLAND PARK KS USA 66223",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -514667,7 +511584,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 60,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16"
@@ -514675,8 +511591,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21451002U",
       "address": "13825 N CAVE CREEK RD   PHOENIX  85022",
-      "ownerName": "BETHESDA FOUNDATION",
-      "ownerMailAddress": "8595 EXPLORER DR COLORADO SPRINGS CO USA 80920",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -514799,7 +511713,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 60,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16"
@@ -514807,8 +511720,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20807001W",
       "address": "2035 W COOLBROOK AVE   PHOENIX  85023",
-      "ownerName": "LITHIA REAL ESTATE INC",
-      "ownerMailAddress": "150 N BARTLETT ST MEDFORD OR USA 97501",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -514922,7 +511833,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 59,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16",
@@ -514934,8 +511844,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21409030B",
       "address": "1800 E BELL RD   PHOENIX  85022",
-      "ownerName": "1800 E BELL ROAD LLC",
-      "ownerMailAddress": "4217 N 44TH ST PHOENIX AZ USA 85018",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -515037,7 +511945,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 59,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16"
@@ -515045,8 +511952,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20424982",
       "address": "28375 N NORTH VALLEY PKWY   PHOENIX  85085",
-      "ownerName": "DE RITO NORTERRA LLC",
-      "ownerMailAddress": "2424 RIDGE RD ROCKWALL TX USA 75087",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -515156,7 +512061,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 59,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16",
@@ -515168,8 +512072,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20424983",
       "address": "28225 N NORTH VALLEY PKWY   PHOENIX  85085",
-      "ownerName": "DE RITO NORTERRA LLC",
-      "ownerMailAddress": "2424 RIDGE  RD ROCKWALL TX USA 75087",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -515267,7 +512169,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 59,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16",
@@ -515279,8 +512180,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20424981",
       "address": "28333 N NORTH VALLEY PKWY   PHOENIX  85085",
-      "ownerName": "DE RITO NORTERRA LLC",
-      "ownerMailAddress": "2424 RIDGE RD ROCKWALL TX USA 75087",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -515390,7 +512289,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 59,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-02",
       "lastSeen": "2026-12-16",
@@ -515402,8 +512300,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21318002H",
       "address": "19844 N CAVE CREEK RD   PHOENIX  85024",
-      "ownerName": "THEMA LLC",
-      "ownerMailAddress": "PO BOX 2367 CAREFREE AZ USA 85377",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -515501,7 +512397,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 59,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16"
@@ -515509,8 +512404,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20907045E",
       "address": "21436 N 24TH DR   PHOENIX  85027",
-      "ownerName": "OUTDOOR SYSTEMS INC",
-      "ownerMailAddress": "PO BOX 404 BROADWAY NJ USA 088080404",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -515608,7 +512501,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 59,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16"
@@ -515616,8 +512508,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20807084E",
       "address": "17035 N 21ST AVE   PHOENIX  85023",
-      "ownerName": "LITHIA REAL ESTATE INC",
-      "ownerMailAddress": "150 N BARTLETT ST MEDFORD OR USA 97501",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -515762,7 +512652,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 58,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-11",
       "lastSeen": "2026-12-16",
@@ -515774,8 +512663,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20807084F",
       "address": "17049 N 21ST AVE   PHOENIX  85023",
-      "ownerName": "LITHIA REAL ESTATE INC",
-      "ownerMailAddress": "150 N BARTLETT ST MEDFORD OR USA 97501",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -515952,7 +512839,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16",
@@ -515964,8 +512850,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20807084G",
       "address": "2094 W BELL RD   PHOENIX  85023",
-      "ownerName": "LITHIA REAL ESTATE INC",
-      "ownerMailAddress": "150 N BARTLETT ST MEDFORD OR USA 97501",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -516154,7 +513038,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16",
@@ -516166,8 +513049,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20807084H",
       "address": "17205 N 21ST AVE   PHOENIX  85023",
-      "ownerName": "LITHIA REAL ESTATE INC",
-      "ownerMailAddress": "150 N BARTLETT ST MEDFORD OR USA 97501",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -516344,7 +513225,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16",
@@ -516356,8 +513236,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21460021",
       "address": "3206 E SUNNYSIDE LN   PHOENIX  85032",
-      "ownerName": "METRONET INFRASTRUCTURE GROUP LLC",
-      "ownerMailAddress": "11880 COLLEGE  BLVD STE 100 OVERLAND PARK KS USA 66210",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -516466,7 +513344,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 60,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-11",
       "lastSeen": "2026-12-16"
@@ -516474,8 +513351,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21526037",
       "address": "4038 E GREENWAY RD   PHOENIX  85032",
-      "ownerName": "40TH AND GREENWAY PARTNERS LLC ETAL",
-      "ownerMailAddress": "1155 KELLY JOHNSON BLVD UNIT 302 COLORADO SPRINGS CO USA 80920",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -516597,7 +513472,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 58,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16"
@@ -516605,8 +513479,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20814991",
       "address": "16951 N 21ST AVE   PHOENIX  85023",
-      "ownerName": "ALDI ARIZONA LLC",
-      "ownerMailAddress": "12661 ALDI PL MORENO VALLEY CA USA 92555",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -516740,7 +513612,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 59,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-16"
@@ -516748,8 +513619,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20715002D",
       "address": "16044 N 35TH AVE   PHOENIX  85053",
-      "ownerName": "SUNRISE 1 LLC",
-      "ownerMailAddress": "27985 N 92ND AVE PEORIA AZ USA 85383",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -516858,7 +513727,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 58,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16"
@@ -516866,8 +513734,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21311004C",
       "address": "2713 E MOHAWK LN   PHOENIX  85050",
-      "ownerName": "JAMES WELLER INC",
-      "ownerMailAddress": "9393 N 90TH ST SUITE 102 SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -516964,7 +513830,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 58,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16",
@@ -516976,8 +513841,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21311004D",
       "address": "2713 E MOHAWK LN   PHOENIX  85050",
-      "ownerName": "JAMES WELLER INC",
-      "ownerMailAddress": "9393 N 90TH ST STE 102 PMB 168 SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -517074,7 +513937,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 58,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16",
@@ -517086,8 +513948,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21426009",
       "address": "2429 E BELL RD   PHOENIX  85032",
-      "ownerName": "SAGE FAMILY INVESTMENTS LLC",
-      "ownerMailAddress": "3845 STOCKTON HILL RD KINGMAN AZ USA 86409",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -517222,7 +514082,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 59,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16",
@@ -517234,8 +514093,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21426008D",
       "address": "2431 E BELL RD   PHOENIX  85032",
-      "ownerName": "SAGE FAMILY INVESTMENTS LLC",
-      "ownerMailAddress": "3845 STOCKTON HILL RD KINGMAN AZ USA 86409",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -517370,7 +514227,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 59,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16",
@@ -517382,8 +514238,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20814001M",
       "address": "2434 W GREENWAY RD   PHOENIX  85023",
-      "ownerName": "MEGDAL PINK LLC",
-      "ownerMailAddress": "252 S BEVERLY DR STE C BEVERLY HILLS CA USA 90212",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -517519,7 +514373,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 58,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-04",
       "lastSeen": "2026-12-16"
@@ -517527,8 +514380,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21311009",
       "address": "2714 E MOHAWK LN   PHOENIX  85050",
-      "ownerName": "ROBERT AARON LEVY AND PHYLLIS BARGMAN LEVY TRUST",
-      "ownerMailAddress": "2935 TIBER AVE DAVIS CA USA 95616",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -517695,7 +514546,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-18",
       "lastSeen": "2026-12-16"
@@ -517703,8 +514553,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16611025",
       "address": "13216 N CAVE CREEK RD   PHOENIX  85022",
-      "ownerName": "BCH CAPITAL LLC",
-      "ownerMailAddress": "14235 N 49TH ST SCOTTSDALE AZ USA 85254",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -517813,7 +514661,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 58,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16"
@@ -517821,8 +514668,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21431012A",
       "address": "16601 N 31ST ST   PHOENIX  85032",
-      "ownerName": "19PIN LLC",
-      "ownerMailAddress": "30600 N PIMA RD UNIT 75 SCOTTSDALE AZ USA 85266",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -517956,7 +514801,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 58,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-16"
@@ -517964,8 +514808,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20413615",
       "address": "31113 N NORTH VALLEY PKWY   PHOENIX  85085",
-      "ownerName": "LMH SONORAN DESERT LLC",
-      "ownerMailAddress": "3500 MAPLE AVE STE 1600 DALLAS TX USA 75219",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -518065,7 +514907,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 58,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-14",
       "lastSeen": "2026-12-16"
@@ -518073,8 +514914,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20814984",
       "address": "2202 W GRANDVIEW RD   PHOENIX  85023",
-      "ownerName": "SUNBELT BELL 17 LP",
-      "ownerMailAddress": "8095 OTHELLO AVE SAN DIEGO CA USA 92111",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -518170,7 +515009,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 58,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-16"
@@ -518178,8 +515016,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21431021C",
       "address": "16237 N 31ST ST   PHOENIX  85032",
-      "ownerName": "NUVO LLC",
-      "ownerMailAddress": "4210 E ST JOSEPH WAY PHOENIX AZ USA 85018",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -518276,7 +515112,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 58,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-16",
@@ -518288,8 +515123,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21440004G",
       "address": "15803 N CAVE CREEK RD   PHOENIX  85032",
-      "ownerName": "3-DAWG REAL ESTATE LLC",
-      "ownerMailAddress": "15685 N CAVE CREEK RD STE 200 PHOENIX AZ USA 85032",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -518423,7 +515256,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 58,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16"
@@ -518431,8 +515263,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21570353",
       "address": "15002 N TATUM BLVD   PHOENIX  85032",
-      "ownerName": "OPI-TATUM LLC",
-      "ownerMailAddress": "4650 E COTTON CENTER BLVD PHOENIX AZ USA 85040",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -518541,7 +515371,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 58,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-16",
@@ -518553,8 +515382,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21570354",
       "address": "15010 N TATUM BLVD   PHOENIX  85032",
-      "ownerName": "OPI-TATUM LLC",
-      "ownerMailAddress": "4650 E COTTON CENTER BLVD PHOENIX AZ USA 85040",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -518663,7 +515490,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 58,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-16",
@@ -518675,8 +515501,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20701768C",
       "address": "2735 W UNION HILLS DR   PHOENIX  85027",
-      "ownerName": "JOSIAH L L C",
-      "ownerMailAddress": "2735 W UNION HILLS DR STE 102 PHOENIX AZ USA 85027",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -518784,7 +515608,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 58,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-16"
@@ -518792,8 +515615,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21431021E",
       "address": "16223 N 31ST ST   PHOENIX  85032",
-      "ownerName": "NUVO LLC",
-      "ownerMailAddress": "4210 E ST JOSEPH WAY PHOENIX AZ USA 85018",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -518927,7 +515748,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 59,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-16",
@@ -518939,8 +515759,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20303023",
       "address": "4211 W INNOVATIVE DR   PHOENIX  85086",
-      "ownerName": "E & T LP",
-      "ownerMailAddress": "6201 E HUMMINGBIRD LN PARADISE VALLEY AZ USA 85253",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -519038,7 +515856,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 57,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-16"
@@ -519046,8 +515863,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20907045B",
       "address": "13133 N 22ND AVE   PHOENIX  85027",
-      "ownerName": "CAZADOR LLC",
-      "ownerMailAddress": "21620 N 19TH  AVE STE A10 PHOENIX AZ USA 850274",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -519186,7 +516001,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 57,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-16"
@@ -519194,8 +516008,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21451001G",
       "address": "14220 N CAVE CREEK RD   PHOENIX  85022",
-      "ownerName": "MH INVESTMENTS FAMILY LIMITED PARTNERSHIP",
-      "ownerMailAddress": "1631 E SHARON DR PHOENIX AZ USA 85022",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -519347,8 +516159,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21010036",
       "address": "25250 N 17TH AVE   PHOENIX  85085",
-      "ownerName": "SAM HV I PH1 LLC",
-      "ownerMailAddress": "7333 E DOUBLETREE RANCH RD 270 SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -519474,7 +516284,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 57,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-16"
@@ -519482,8 +516291,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20805002F",
       "address": "18225 N 27TH AVE   PHOENIX  85053",
-      "ownerName": "WILLIAM K P LI LIVING TRUST",
-      "ownerMailAddress": "5301 N CAMELHEAD RD PHOENIX AZ USA 85018",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -519608,7 +516415,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 57,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-16"
@@ -519616,8 +516422,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21460020",
       "address": "3209 E GREENWAY LN   PHOENIX  85032",
-      "ownerName": "NAYEL-CHRISTY INVESTMENTS LLC",
-      "ownerMailAddress": "1122 E CARIBBEAN LN PHOENIX AZ USA 85022",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -519738,7 +516542,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 57,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-29",
       "lastSeen": "2026-12-16"
@@ -519746,8 +516549,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21570356",
       "address": "15024 N TATUM BLVD   PHOENIX  85032",
-      "ownerName": "UNITED CAPITAL RETURN/CRAIG SMITH 2002 FAMILY TRUST",
-      "ownerMailAddress": "15018 N TATUM BLVD PHOENIX AZ USA 85032",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -519868,7 +516669,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 57,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-16"
@@ -519876,8 +516676,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21318035A",
       "address": "20032 N 24TH WAY   PHOENIX  85050",
-      "ownerName": "TOMMY NGO AND TRACY DOAN LIVING TRUST",
-      "ownerMailAddress": "2145  E ROSE GARDEN LN PHOENIX AZ USA 85204",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -519973,7 +516771,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 57,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-16"
@@ -519981,8 +516778,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21404009J",
       "address": "17607 N CAVE CREEK RD   PHOENIX  85032",
-      "ownerName": "763 S 97TH LLC",
-      "ownerMailAddress": "9841  N 11TH ST PHOENIX AZ USA 85020",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -520090,7 +516885,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 57,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-16"
@@ -520098,8 +516892,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16725149B",
       "address": "4675 E PARADISE VILLAGE PKWY N  PHOENIX  85032",
-      "ownerName": "PV LAND SPE LLC",
-      "ownerMailAddress": "2502 E CAMELBACK  RD 200 PHOENIX AZ USA 85016",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -520207,7 +516999,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 57,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-16"
@@ -520215,8 +517006,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20413789",
       "address": "2551 W SONORAN DESERT DR   PHOENIX  85085",
-      "ownerName": "LDR-SONORAN PARKWAY LLC",
-      "ownerMailAddress": "1110 E MISSOURI AVE STE 700 PHOENIX AZ USA 85014",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -520312,7 +517101,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 57,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-16"
@@ -520320,8 +517108,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21440502",
       "address": "2534 E GREENWAY RD   PHOENIX  85032",
-      "ownerName": "VL FAMILY LIMITED PARTNERSHIP",
-      "ownerMailAddress": "1631 E SHARON DR PHOENIX AZ USA 85031",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -520462,8 +517248,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21010035",
       "address": "25038 N 17TH AVE   PHOENIX  85085",
-      "ownerName": "SAM HV 1 PH2 LLC",
-      "ownerMailAddress": "7333 E DOUBLETREE RANCH RD 270 SCOTTSDALE AZ USA 85258",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -520571,7 +517355,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 57,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-16"
@@ -520579,8 +517362,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20815954",
       "address": "2680 W THUNDERBIRD RD   PHOENIX  85023",
-      "ownerName": "RMLM LLC",
-      "ownerMailAddress": "2155 W WILLIAMS DR PHOENIX AZ USA 85027",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -520687,7 +517468,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 56,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-16"
@@ -520695,8 +517475,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21305964",
       "address": "21205 N 9TH PL   PHOENIX  85024",
-      "ownerName": "GANEM SPECTRUM RIDGE LLC",
-      "ownerMailAddress": "900 E LONE CACTUS DR PHOENIX AZ USA 85024",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -520803,7 +517581,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 56,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-16"
@@ -520811,8 +517588,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21420359",
       "address": "1925 E BELL RD   PHOENIX  85022",
-      "ownerName": "1925 E BELL RD LLC",
-      "ownerMailAddress": "1901 E BELL RD STE 200 PHOENIX AZ USA 85022",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -520907,7 +517682,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 56,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-16"
@@ -520915,8 +517689,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21416236",
       "address": "720 E GREENWAY PKWY   PHOENIX  85022",
-      "ownerName": "PHUNG HIEN VAN/TRAN XUAN",
-      "ownerMailAddress": "7905 N 81ST DR GLENDALE AZ USA 85303",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -521022,8 +517794,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20424260",
       "address": "2239 W CASINO AVE   PHOENIX  85085",
-      "ownerName": "ROBERT S BULLINGTON AND FRANCES BULLINGTON LAND TRUST/BULLINGTON ROBERT H JR/JOHN D",
-      "ownerMailAddress": "2239 W CASINO AVE PHOENIX AZ USA 85085",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -521125,8 +517895,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21010005",
       "address": "1600 W HAPPY VALLEY RD   PHOENIX  85085",
-      "ownerName": "NORTERRA POINTE LP",
-      "ownerMailAddress": "4800 N SCOTTSDALE RD STE 2400 SCOTTSDALE AZ USA 85251",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -521299,7 +518067,6 @@ window.PHX_LAND_LEADS = {
           }
         ]
       },
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-08",
       "lastSeen": "2026-12-16"
@@ -521307,8 +518074,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "16610005A",
       "address": "2010 E EUGIE TER   PHOENIX  85022",
-      "ownerName": "CORREA LUIS A AYALA/MARTINEZ ERIKA VASQUEZ",
-      "ownerMailAddress": "16223 N 10TH AVE PHOENIX AZ USA 85023",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -521422,8 +518187,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20907014",
       "address": "21449 N 24TH AVE   PHOENIX  85027",
-      "ownerName": "ANTIQUE TILE LLC",
-      "ownerMailAddress": "22026 N 24TH AVE PHOENIX AZ USA 85027",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -521519,7 +518282,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 56,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-20",
       "lastSeen": "2026-12-16",
@@ -521531,8 +518293,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20907017",
       "address": "21435 N 24TH AVE   PHOENIX  85027",
-      "ownerName": "ANTIQUE TILE LLC",
-      "ownerMailAddress": "22026 N 24TH AVE PHOENIX AZ USA 85027",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -521628,7 +518388,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 56,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-20",
       "lastSeen": "2026-12-16",
@@ -521640,8 +518399,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21309007H",
       "address": "2275 E LONE CACTUS RD   PHOENIX  85024",
-      "ownerName": "TGC CONSOLIDATED LTD",
-      "ownerMailAddress": "2317 E LONE CACTUS  DR PHOENIX AZ USA 85024",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -521785,8 +518542,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21426015J",
       "address": "16640 N 25TH ST   PHOENIX  85032",
-      "ownerName": "ORTIZ FRANCISCA ALEJANDRA JAIMES",
-      "ownerMailAddress": "13028 N 37TH WAY PHOENIX AZ USA 85032",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": false,
@@ -521900,8 +518655,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20310935",
       "address": "39934 N GAVILAN PEAK PKWY   PHOENIX  85086",
-      "ownerName": "MJC INVESTMENT PROPERTY XIV LLC",
-      "ownerMailAddress": "23421 S POINTE DR STE 270 LAGUNA HILLS CA USA 92653",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -521992,7 +518745,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 56,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-11-20",
       "lastSeen": "2026-12-16"
@@ -522000,8 +518752,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20907024L",
       "address": "21412 N 24TH DR   PHOENIX  85027",
-      "ownerName": "BFH PROPERTIES LLC",
-      "ownerMailAddress": "6001 W PARK VIEW LN GLENDALE AZ USA 85310",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -522136,7 +518886,6 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": 0,
       "peakScore": 50,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-12-13",
       "lastSeen": "2026-12-16"
@@ -522144,8 +518893,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21905011K",
       "address": "43640 N BEELINE HWY   SCOTTSDALE  85263",
-      "ownerName": "WHITNEY JOHN A III",
-      "ownerMailAddress": "PO BOX 17071 FOUNTAIN HILLS AZ USA 85269",
       "ownership": {
         "isOutOfStateOwner": false,
         "isAbsenteeLocal": true,
@@ -522280,8 +519027,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "21681381",
       "address": "10929 E DYNAMITE BLVD   SCOTTSDALE  85262",
-      "ownerName": "HURD TROON CENTER NO 3 LLC",
-      "ownerMailAddress": "5959 VILLAGE VIEW DR SUITE 200 WEST DES MOINES IA USA 50266",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -522364,8 +519109,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "40227003E",
       "address": "13507 N STONE VIEW TRL   FOUNTAIN HILLS  85268",
-      "ownerName": "FINLEY R TR/SELLS JAMES C TR//ETAL",
-      "ownerMailAddress": "9843 DAPPLE GRAY RD BEAVERTON OR USA 97008",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -522470,8 +519213,6 @@ window.PHX_LAND_LEADS = {
     {
       "apn": "20401924",
       "address": "2677 W CAREFREE HWY   PHOENIX  85085",
-      "ownerName": "ARIZONA STATE CREDIT UNION",
-      "ownerMailAddress": "14901 QUORUM DR 740 DALLAS TX USA 75254",
       "ownership": {
         "isOutOfStateOwner": true,
         "isAbsenteeLocal": false,
@@ -522537,7 +519278,7 @@ window.PHX_LAND_LEADS = {
         "held in a trust/estate/LLC \u2014 often more open to an offer",
         "held 11 years",
         "2 code-enforcement cases at this address (2024+)",
-        "owner unlikely to sell (government/utility/school/church/HOA/builder/institution): ARIZONA STATE CREDIT UNION (-25 pts)"
+        "owner unlikely to sell (government/utility/school/church/HOA/builder/institution): this owner (-25 pts)"
       ],
       "comps": [
         {
@@ -522574,10 +519315,10 @@ window.PHX_LAND_LEADS = {
       "compsScore": 50,
       "ownerPenalty": -25,
       "peakScore": 59,
-      "registeredAgent": null,
       "isNew": false,
       "firstSeen": "2026-10-02",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-16",
+      "ownerUnlikely": true
     }
   ],
   "history": [

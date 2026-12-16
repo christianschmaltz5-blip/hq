@@ -15,7 +15,7 @@ def slim(d):
             continue   # same filter the page applies
         v, e = l.get("verdict") or {}, l.get("esl") or {}
         rows.append({"apn": l.get("apn"), "address": l.get("address"), "score": l.get("score"), "verdict": v.get("label"),
-                     "acres": l.get("landAcres"), "zoning": l.get("currentZoning"), "owner": l.get("ownerName"),
+                     "acres": l.get("landAcres"), "zoning": l.get("currentZoning"),
                      "lat": l.get("lat"), "lng": l.get("lng"), "profit": v.get("profit"), "marginPct": v.get("marginPct"),
                      "needsCivil": v.get("needsCivil"), "inEsl": e.get("inEsl")})
     rows.sort(key=lambda r: -(r["score"] or 0))
