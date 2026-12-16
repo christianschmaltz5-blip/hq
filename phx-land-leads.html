@@ -3641,7 +3641,7 @@ function drawMaps(keepView, tries = 0){  // keepView: recolor only, don't jump t
   if(!mapData) return;
   mapKeepView = !!keepView;
   if(tries < 5 && ['vacantMap', 'teardownMap'].some(id => document.getElementById(id).offsetParent && !document.getElementById(id).offsetHeight)) setTimeout(() => drawMaps(keepView, tries + 1), 150);   // visible but not laid out yet
-  const band = document.getElementById('mapBand').value, lo = band === '' ? null : +band, inBand = l => lo === null || (l.score >= lo && (l.score < lo + 10 || lo === 90));
+  const band = document.getElementById('mapBand').value, lo = band === '' ? null : +band, inBand = l => lo === null || (!!l.verdict && l.score >= lo && (l.score < lo + 10 || lo === 90));   // a band shows scored leads only: no-verdict leads carry a neutral 50
   [[vacantMapInst, 'vacantMap', mapData.vacant], [teardownMapInst, 'teardownMap', mapData.teardown]].forEach(([m, id, all]) => {
     const l = all.filter(inBand);
     try{ if(m && document.getElementById(id).offsetHeight) renderMapInstance(m, l); }catch(e){ console.error('map draw failed', e); }  // a map failure must not stop the rest of the page
