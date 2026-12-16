@@ -296,6 +296,7 @@
           <input type="checkbox" id="showGood"> <label for="showGood" style="font-size:12.5px; color:var(--text-soft); align-self:center;">Show leads I tagged "Good house"</label>
           <input type="checkbox" id="estateOnly"> <label for="estateOnly" style="font-size:12.5px; color:var(--text-soft); align-self:center;">Estate-owned only</label>
           <input type="checkbox" id="pencilOnly"> <label for="pencilOnly" style="font-size:12.5px; color:var(--text-soft); align-self:center;" title="Land at the county comps value, sale price from nearby house sales, costs from the Custom Home Calculator">💰 Only leads that hit my profit target</label>
+          <input type="checkbox" id="showZeros"> <label for="showZeros" style="font-size:12.5px; color:var(--text-soft); align-self:center;" title="Hidden by default: Pass leads that score 0 (they lose money even at a free-land price). Good and Maybe leads are never hidden.">Show score-0 Pass leads</label>
           <input type="checkbox" id="lookalike"> <label for="lookalike" style="font-size:12.5px; color:var(--text-soft); align-self:center;" title="Like the top lead: vacant, 0.5-3 acres, single-family zoning, not floodplain, owner can sell, nearby sales at or above the $/sf cutoff">🎯 Lookalikes of the top lead, comps ≥ $</label><input class="filter-input" id="lookPsf" type="number" value="700" style="width:70px;" title="Nearby sale price per sf cutoff">
           <input type="checkbox" id="hideFlood"> <label for="hideFlood" style="font-size:12.5px; color:var(--text-soft); align-self:center;">Hide floodplain-constrained</label>
         </div>
@@ -2691,6 +2692,7 @@ function applyFilters(){
   if(hideFlood) base = base.filter(l => !l.inFloodplain);
   if(!document.getElementById('showGood').checked) base = base.filter(l => loadCondition()[l.apn] !== 'good');
   if(hotOnly) base = base.filter(l => l.score >= 60);
+  if(!document.getElementById('showZeros').checked) base = base.filter(l => l.score > 0 || (l.verdict || {}).label !== 'Pass');   // hide score-0 Pass leads; Good/Maybe stay even at 0 (owner penalty)
   if(document.getElementById('lookalike').checked){   // same traits as the top lead; the $/sf cutoff is the one that matters
     const cut = parseFloat(document.getElementById('lookPsf').value) || 700;
     base = base.filter(l => l.parcelStatus === 'vacant' && l.landAcres >= 0.5 && l.landAcres <= 3 && !l.inFloodplain && !l.ownerPenalty && l.verdict && l.verdict.salePsf >= cut && zoneRead(l)[0] === 'ok');
@@ -2720,6 +2722,7 @@ document.getElementById('estateOnly').addEventListener('change', applyFilters);
 document.getElementById('hotOnly').addEventListener('change', applyFilters);
 document.getElementById('pencilOnly').addEventListener('change', applyFilters);
 document.getElementById('lookalike').addEventListener('change', applyFilters);
+document.getElementById('showZeros').addEventListener('change', applyFilters);
 document.getElementById('lookPsf').addEventListener('input', applyFilters);
 ['hcSf','hcHard','hcSite','hcSoft','hcFin','hcSell','hcProfit'].forEach(id => document.getElementById(id).addEventListener('change', () => { if(document.getElementById('pencilOnly').checked) applyFilters(); }));
 document.getElementById('minValue').addEventListener('input', applyFilters);
