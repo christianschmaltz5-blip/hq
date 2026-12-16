@@ -1301,8 +1301,15 @@ function otLinks(l){
   return [
     lk('Open', '#', `onclick="event.preventDefault();otOpenLead(${a})"`),
     l.ownerMailAddress && !fmtEnvelope(l).warn ? lk('🖨 Print letter', '#', `onclick="event.preventDefault();mailPrint('letter',[leadFor('a:'+${a})],1)"`) : '<span style="color:var(--text-soft);font-size:11.5px;">check address</span>',
-    onePagerLink(l) ? lk('📄 One-pager', `phx-onepager.html?apn=${encodeURIComponent(l.apn)}`, 'target="_blank" rel="noopener"') : ''
+    onePagerLink(l) ? lk('📄 One-pager', `phx-onepager.html?apn=${encodeURIComponent(l.apn)}`, 'target="_blank" rel="noopener"') : '',
+    lk('✉ Copy email', '#', `onclick="event.preventDefault();copyEmail(${a},this)"`)
   ].join('');
+}
+function copyEmail(apn, el){   // same wording as the mailed letter; no owner email is on file, so paste it into a message to an address you found yourself
+  const l = leadFor('a:' + apn); if(!l) return;
+  const link = onePagerLink(l) ? `\n\nA one-page summary for your lot (map, example home, nearby sales): ${new URL('phx-onepager.html?apn=' + encodeURIComponent(l.apn), location.href).href}` : '';
+  const text = `Subject: Your property at ${titleCase(String(l.address || '').split(/\s{2,}/)[0])}\n\n${handSal(l)}\n\n${mailBody(l, 1)}${link}\n\nThank you,\nChristian Schmaltz\n605-786-5520`;
+  navigator.clipboard.writeText(text).then(() => { el.textContent = 'Copied'; });
 }
 const letterPage = (l, round, date, ret) => `<div class="mp-page"><div class="mp-from">${esc(ret)}</div><p>${date}</p><p>${esc(fmtEnvelope(l).lines)}</p><p>${esc(handSal(l))}</p><p>${esc(mailBody(l, round))}</p><div style="height:.95in"></div><p>Thank you,\n\n\n\nChristian Schmaltz\n605-786-5520</p></div>`;
 function mailPrint(kind, leads, round){
@@ -3168,7 +3175,8 @@ function fillDocs(){
     s.innerHTML = '· ' + [a(x.plat, 'recorded plat' + (x.mcr ? ' (MCR ' + esc(x.mcr) + ')' : '')), a(x.deed, 'last deed'), a(x.maps, 'parcel map')].filter(Boolean).join(' · ') + (x.plat ? '' : ' <span title="No recorded subdivision plat on file: unplatted or metes-and-bounds parcel. Order a boundary survey.">(no plat on file)</span>') + soilHtml;
   }));
 }
-new MutationObserver(fillDocs).observe(document.documentElement, { childList: true, subtree: true });
+let docsQueued = false;   // one pass per frame: map tiles and cards mutate the DOM hundreds of times a second
+new MutationObserver(() => { if(docsQueued) return; docsQueued = true; requestAnimationFrame(() => { docsQueued = false; fillDocs(); }); }).observe(document.documentElement, { childList: true, subtree: true });
 function luxuryHtml(l, m){
   const lx = (l.verdict || {}).luxury; if(!lx || !lx.length) return '';
   return ` · <span title="Luxury build-cost scenarios for one custom home at this land price. 'needs' is the sale $/sf that clears a 10% margin. Info only: the verdict stays on the $275-325/sf screen."><b>Luxury cost:</b> ${lx.map(s => `$${s.hardPsf}/sf <b style="color:${s.profit > 0 ? '#2f6b47' : '#b03a3a'};">${m(s.profit)}</b> (needs $${s.needPsf.toLocaleString()}/sf)`).join(' · ')}</span>`;
