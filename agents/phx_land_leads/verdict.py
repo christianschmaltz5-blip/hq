@@ -392,10 +392,11 @@ def comps_score(v):
     """0-100 via RATIO_CURVE from the average of the BASE and median-psf-stress residualLand / land benchmark ratios (a lead must work at median prices too). No verdict = neutral 50."""
     if not v or not v.get("label") or v.get("residualRatio") is None:
         return 50
-    r = v["residualRatio"]
+    top = RATIO_CURVE[-1][0]   # each ratio is capped at the curve's ceiling first, so one huge base ratio can't average away a failed stress case (21911145: 3.77 and -0.21 scored 96)
+    r = min(v["residualRatio"], top)
     stress = (v.get("medianStress") or {}).get("residualRatio")
     if stress is not None:
-        r = (r + stress) / 2
+        r = (r + min(stress, top)) / 2
     for (x0, y0), (x1, y1) in zip(RATIO_CURVE, RATIO_CURVE[1:]):
         if r <= x1:
             return max(0, y0 + (y1 - y0) * (r - x0) / (x1 - x0))
