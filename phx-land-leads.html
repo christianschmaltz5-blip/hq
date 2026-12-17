@@ -312,7 +312,7 @@
           </div>
           <div id="vacantMap"></div>
         </div>
-        <div class="card">
+        <div class="card" style="display:none;">   <!-- underused-lot map hidden: residential vacant land only -->
           <div class="card-head"><h2>Underused Lot Map</h2>
             <span style="font-size:12px;color:var(--text-faint);"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#b3831f;border:1px dashed #8f6418;margin-right:5px;"></span>Underused lot</span><span style="font-size:11px;color:var(--text-faint);margin-left:10px;">Fill: <b style="color:#2e9e57;">green</b> = profit, <b style="color:#d64545;">red</b> = loss on numbers you ran, white = not run</span>
           </div>
@@ -3675,13 +3675,14 @@ function renderMaps(leads){
 }
 // a minimized map has no size, and Leaflet throws drawing into it: skip it, redraw when expanded
 let mapKeepView = false;
+const MAP_TOP_N = 75;   // residential-only markers per big map (vacant / teardown), highest score first
 function drawMaps(keepView, tries = 0){  // keepView: recolor only, don't jump the map back to the full extent
   if(!mapData) return;
   mapKeepView = !!keepView;
   if(tries < 5 && ['vacantMap', 'teardownMap'].some(id => document.getElementById(id).offsetParent && !document.getElementById(id).offsetHeight)) setTimeout(() => drawMaps(keepView, tries + 1), 150);   // visible but not laid out yet
   const band = document.getElementById('mapBand').value, lo = band === '' ? null : +band, inBand = l => lo === null || (!!l.verdict && l.score >= lo && (l.score < lo + 10 || lo === 90));   // a band shows scored leads only: no-verdict leads carry a neutral 50
   [[vacantMapInst, 'vacantMap', mapData.vacant], [teardownMapInst, 'teardownMap', mapData.teardown]].forEach(([m, id, all]) => {
-    const l = all.filter(inBand);
+    const l = all.filter(x => inBand(x) && x.landUseClass !== 'commercial').sort((a, b) => b.score - a.score).slice(0, MAP_TOP_N);   // residential only, top leads (1,500+ markers made the maps slow)
     try{ if(m && document.getElementById(id).offsetHeight) renderMapInstance(m, l); }catch(e){ console.error('map draw failed', e); }  // a map failure must not stop the rest of the page
   });
 }
