@@ -1549,8 +1549,19 @@ var acresPerLot = (function(){ try{ const v = parseFloat(localStorage.getItem('a
 // One small file per lead; null when missing or malformed, so the callers fall back to the live county calls. Not re-checked against the live boundary (too slow): the plan note shows the retrieval date.
 const siteFiles = {};
 function siteFile(lead){
-  return siteFiles[lead.apn] || (siteFiles[lead.apn] = fetch('phx-land-leads/site/' + encodeURIComponent(lead.apn) + '.json').then(r => r.ok ? r.json() : null)
-    .then(j => j && j.par && Array.isArray(j.par.ring) && j.par.ring.length > 2 && j.site && Array.isArray(j.site.roads) && Array.isArray(j.site.bldgs) && j.ringHash === ringHash(j.par.ring) ? j : null).catch(() => null));
+  // 8 s timeout x 3 tries (a hung fetch used to leave "Loading…" up forever); a failure is not cached, so the next open retries
+  return siteFiles[lead.apn] || (siteFiles[lead.apn] = (async () => {
+    for(let t = 0; t < 3; t++){
+      try{
+        const r = await fetch('phx-land-leads/site/' + encodeURIComponent(lead.apn) + '.json', { signal: AbortSignal.timeout(8000) });
+        if(r.status === 404) return null;
+        if(!r.ok) continue;
+        const j = await r.json();
+        return j && j.par && Array.isArray(j.par.ring) && j.par.ring.length > 2 && j.site && Array.isArray(j.site.roads) && Array.isArray(j.site.bldgs) && j.ringHash === ringHash(j.par.ring) ? j : null;
+      }catch(e){}
+    }
+    delete siteFiles[lead.apn]; return null;
+  })());
 }
 var usablePct = (function(){ try{ const v = parseFloat(localStorage.getItem('usablePct')); return v > 0 && v <= 100 ? v : 85; }catch(e){ return 85; } })();   // shared usable-area estimate for parcel capacity and underwriting
 const parcelCache = {}, zoneCache = {};
@@ -2434,7 +2445,12 @@ function overlayLayers(){
 function toggleLead(idx){
   const el = document.getElementById(`detail-${idx}`);
   el.classList.toggle('show');
-  if(el.classList.contains('show') && currentLeads[idx]){ try{ initParcelMap(currentLeads[idx], idx); }catch(e){ console.error('parcel map failed', e); } }
+  if(el.classList.contains('show') && currentLeads[idx])initParcelMap(currentLeads[idx], idx).catch(e => {   // async: a plain try/catch never saw these, so a failure left "Loading…" on screen forever
+    console.error('parcel map failed', e);
+    const b = document.getElementById('pm-' + idx), i = document.getElementById('pminfo-' + idx);
+    if(b && b._map){ b._map.remove(); b._map = null; }
+    if(i) i.innerHTML = `<div class="pm-facts">Parcel map failed to load (${esc(e.message || e)}). <button type="button" class="mail-btn" onclick="initParcelMap(currentLeads[${idx}], ${idx}).catch(()=>{})">Retry</button></div>`;
+  });
   if(el.classList.contains('show') && currentLeads[idx]) (isCommLead(currentLeads[idx]) ? loadCommComps : loadHouseComps)(currentLeads[idx]);
 }
 // ── Mail letter generator ───────────────────────────────────────────────
