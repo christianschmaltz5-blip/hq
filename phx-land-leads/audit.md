@@ -1,10 +1,10 @@
 # Land-leads nightly audit
-2026-12-26 - 1501 leads, top 10 below
+2026-12-28 - 1502 leads, top 10 below
 
 | Score | Lot | Label | Risk | Flags |
 |---|---|---|---|---|
-| 97 | 14415 E Shadow Canyon Dr | Good | Medium | clean |
 | 97 | 14517 E Shadow Canyon Dr | Good | Medium | clean |
+| 97 | 14415 E Shadow Canyon Dr | Good | Medium | clean |
 | 96 | 8550 E Dog Leg Dr | Maybe | High | High risk |
 | 95 | 14531 E Gecko Ct | Good | Medium | clean |
 | 95 | 8708 E No More Rd | Good | Medium | clean |
