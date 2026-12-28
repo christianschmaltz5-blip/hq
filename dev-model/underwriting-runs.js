@@ -12,53 +12,8 @@
 // };
 
 window.UNDERWRITING_RUNS = {
-  "updated": "2026-12-14",
-  "runs": [
-    {
-      "name": "2242 E Taylor St",
-      "address": "2242 E Taylor St, Phoenix AZ 85006",
-      "zip": "85006",
-      "bucket": "nearMiss",
-      "units": 5,
-      "askingPrice": 639000,
-      "inPlaceNOI": 40135,
-      "currentAvgRent": 1000,
-      "currentAvgRentSource": "default",
-      "rentPremium": 85,
-      "rentPremiumSource": "default",
-      "TAC": 766993,
-      "stabilizedValue": 634869,
-      "valueAddProfit": -132124,
-      "profitMargin": -0.1723,
-      "cashOnCash": -0.0005,
-      "equityMultiple": 0.24,
-      "noiVarianceFlag": true,
-      "verdict": "INSUFFICIENT RENT DATA (zip not scanned yet)",
-      "sourceUrl": "https://www.crexi.com/properties/2357577/arizona-2242-e-taylor-st"
-    },
-    {
-      "name": "Mountain View",
-      "address": "425 E Brown Rd, Mesa AZ 85203",
-      "zip": "85203",
-      "bucket": "nearMiss",
-      "units": 30,
-      "askingPrice": 6600000,
-      "inPlaceNOI": 365987,
-      "currentAvgRent": 1000,
-      "currentAvgRentSource": "default",
-      "rentPremium": 85,
-      "rentPremiumSource": "default",
-      "TAC": 7336399,
-      "stabilizedValue": 3809214,
-      "valueAddProfit": -3527185,
-      "profitMargin": -0.4808,
-      "cashOnCash": -0.0577,
-      "equityMultiple": -0.87,
-      "noiVarianceFlag": true,
-      "verdict": "INSUFFICIENT RENT DATA (zip not scanned yet)",
-      "sourceUrl": "https://www.crexi.com/properties/2781740/arizona-mountain-view"
-    }
-  ],
+  "updated": "2026-12-28",
+  "runs": [],
   "history": [
     {
       "date": "2026-08-05",
@@ -179,6 +134,12 @@ window.UNDERWRITING_RUNS = {
       "dealsRun": 2,
       "pencilCount": 0,
       "topDeal": "2242 E Taylor St ($-132,124)"
+    },
+    {
+      "date": "2026-12-28",
+      "dealsRun": 0,
+      "pencilCount": 0,
+      "topDeal": null
     }
   ]
 };
