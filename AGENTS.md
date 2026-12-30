@@ -1,7 +1,7 @@
 # HQ — Christian's personal real-estate dashboard
 
 Static site (GitHub Pages: https://christianschmaltz5-blip.github.io/hq/) plus Python jobs that refresh its data daily.
-Owner: Christian Schmaltz, a licensed agent. Focus: finding North Phoenix land to buy and build custom homes on.
+Owner: Christian Schmaltz (not a licensed agent as of 2026-12-28; scripts and letters say "not a realtor"). Focus: finding North Phoenix land to buy and build custom homes on.
 No build step. Pages are single HTML files with inline JS; data is `window.X = {...}` in a `data.js` next to each page.
 
 ## Pages and data
