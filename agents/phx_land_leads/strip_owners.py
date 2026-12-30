@@ -15,6 +15,13 @@ PRIVATE = Path.home() / "Documents" / "phx-lead-notes" / "owners.json"
 FIELDS = ("ownerName", "ownerMailAddress", "registeredAgent")
 
 
+def compact(d):
+    """The published file: no indentation (a third smaller to load), one lead per line so daily git diffs stay readable."""
+    J = lambda v: json.dumps(v, separators=(",", ":"))
+    head = ",".join(f"{J(k)}:{J(v)}" for k, v in d.items() if k != "leads")
+    return "{" + head + (",\n" if head else "") + '"leads":[\n' + ",\n".join(J(l) for l in d["leads"]) + "\n]}"
+
+
 def main():
     text = DATA.read_text()
     m = re.search(r"window\.PHX_LAND_LEADS = (\{.*\});", text, re.S)
@@ -35,7 +42,7 @@ def main():
         n += 1
     PRIVATE.parent.mkdir(parents=True, exist_ok=True)
     PRIVATE.write_text(json.dumps(owners))
-    DATA.write_text(text[:m.start(1)] + json.dumps(d, indent=2) + text[m.end(1):])
+    DATA.write_text(text[:m.start(1)] + compact(d) + text[m.end(1):])
     print(f"stripped owner info from {n} leads; {len(owners)} owners in {PRIVATE}")
 
 
