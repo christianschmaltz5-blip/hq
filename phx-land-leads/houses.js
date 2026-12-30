@@ -1,5 +1,5 @@
-// Premium procedural Spanish houses for the 3D site viewer (phx-land-leads.html). Classic script, no assets: every texture is drawn on a small canvas.
-// Globals: buildHouseV2(T, style 'A'|'B'|'C', hd{st,w,d,h,area}) -> Group, houseMaterials(T), applyStudioLook(T, renderer, scene), tuneStudioLights(sun, hemi, sr).
+// Premium procedural houses (Spanish A/B/C, desert-modern M) for the 3D site viewer (phx-land-leads.html). Classic script, no assets: every texture is drawn on a small canvas.
+// Globals: buildHouseV2(T, style 'M'|'A'|'B'|'C', hd{st,w,d,h,area}) -> Group, houseMaterials(T), applyStudioLook(T, renderer, scene), tuneStudioLights(sun, hemi, sr).
 // House local frame (same contract as the old buildHouse / landscape.js): origin = footprint centre on the ground, +x along the front edge, garage wing on the +x side, +z toward the road.
 // Geometry is merged per material (about 14 draw calls per house). Wall openings are real holes in extruded wall slabs, so windows and doors have true reveals.
 const HV2 = { tex: new WeakMap(), mats: null, env: null };
@@ -37,10 +37,40 @@ function hvTextures(T){
   r = hvRng(19); c = hvCv(256, 256); x = c.getContext('2d'); x.fillStyle = '#8c7e66'; x.fillRect(0, 0, 256, 256); const sp = ['#d8c8a8', '#cbb894', '#dccfb4', '#c2ae8c', '#d2c19f'];
   for(let yy = 0, j = 0; yy < 256; j++){ const hh = j % 2 ? 52 : 44; for(let xx = -(r() * 40); xx < 256; ){ const ww = 40 + r() * 38; x.fillStyle = sp[r() * sp.length | 0]; x.fillRect(xx + 2, yy + 2, ww - 4, hh - 4); xx += ww; } yy += hh; if(yy > 250) break; }
   for(let i = 0; i < 2200; i++){ x.fillStyle = r() < .5 ? 'rgba(90,70,45,.08)' : 'rgba(255,255,255,.1)'; x.fillRect(r() * 256, r() * 256, 1 + r() * 2, 1); }
-  const stone = hvT(T, c); k = { sMap, sBump, tile, wood, stone }; HV2.tex.set(T, k); return k;
+  const stone = hvT(T, c); 
+  // desert-modern set. Coursed limestone blocks (2.4 m repeat): grey joints, warm cream faces, light split-face mottling; the bump copy is the same drawing
+  r = hvRng(41); c = hvCv(1024, 1024); x = c.getContext('2d'); x.fillStyle = '#b8a07c'; x.fillRect(0, 0, 1024, 1024); const lp = ['#dfcba8', '#d8c29c', '#e4d2b2', '#d2ba92', '#dcc7a2', '#cfb78f'];
+  for(let j = 0; j < 11; j++){ const y0 = j * 1024 / 11, hh = 1024 / 11, cuts = [0]; while(cuts[cuts.length - 1] < 1024 - 250) cuts.push(cuts[cuts.length - 1] + 95 + r() * 150); cuts.push(1024); const off = r() * 1024;
+    for(let i = 0; i < cuts.length - 1; i++) for(const wx of [-1024, 0]){ const X = cuts[i] + off + wx, W = cuts[i + 1] - cuts[i]; x.fillStyle = lp[(i * 5 + j * 3) % lp.length]; x.fillRect(X + 2, y0 + 2, W - 4, hh - 4); x.fillStyle = 'rgba(255,246,225,.3)'; x.fillRect(X + 2, y0 + 2, W - 4, 3); x.fillStyle = 'rgba(80,55,25,.28)'; x.fillRect(X + 2, y0 + hh - 6, W - 4, 4); x.fillRect(X + W - 5, y0 + 2, 3, hh - 4); } }
+  for(let i = 0; i < 26000; i++){ x.fillStyle = r() < .5 ? 'rgba(105,75,40,.10)' : 'rgba(255,250,235,.13)'; x.fillRect(r() * 1024, r() * 1024, 1 + r() * 9, 1 + r() * 4); }
+  for(let i = 0; i < 900; i++){ x.fillStyle = 'rgba(95,65,35,.16)'; x.beginPath(); x.ellipse(r() * 1024, r() * 1024, 2 + r() * 9, 1 + r() * 4, r() * 3, 0, 7); x.fill(); }
+  const lime = hvT(T, c);
+  // smooth sand-finish stucco: soft mottling only, no streaks (3 m repeat)
+  r = hvRng(59); c = hvCv(512, 512); x = c.getContext('2d'); x.fillStyle = '#f4eee4'; x.fillRect(0, 0, 512, 512); for(let i = 0; i < 90; i++){ const X = r() * 512, Y = r() * 512, R = 30 + r() * 90, col = r() < .5 ? '190,160,120' : '255,255,250'; for(const ox of [-512, 0, 512]) for(const oy of [-512, 0, 512]){ const g = x.createRadialGradient(X + ox, Y + oy, 0, X + ox, Y + oy, R); g.addColorStop(0, `rgba(${col},.05)`); g.addColorStop(1, `rgba(${col},0)`); x.fillStyle = g; x.fillRect(X + ox - R, Y + oy - R, 2 * R, 2 * R); } } for(let i = 0; i < 16000; i++){ x.fillStyle = r() < .5 ? 'rgba(120,95,65,.05)' : 'rgba(255,255,255,.08)'; x.fillRect(r() * 512, r() * 512, 1.5, 1.5); }
+  const plain = hvT(T, c);
+  // desert gravel (2 m repeat): tumbled stones with a lit top and a shadow under each
+  r = hvRng(61); c = hvCv(512, 512); x = c.getContext('2d'); x.fillStyle = '#a08c74'; x.fillRect(0, 0, 512, 512); const gp = ['#c9b496', '#b5a084', '#d6c4a8', '#aa957b', '#c0aa8d', '#dfd0b8', '#b09c86'];
+  for(let i = 0; i < 5200; i++){ const X = r() * 512, Y = r() * 512, a = 2 + r() * 5, b2 = a * (.55 + r() * .35), q = r() * 3; for(const ox of [-512, 0, 512]) for(const oy of [-512, 0, 512]){ if(X + ox < -9 || X + ox > 521 || Y + oy < -9 || Y + oy > 521) continue; x.fillStyle = 'rgba(45,30,18,.5)'; x.beginPath(); x.ellipse(X + ox + 1, Y + oy + 1.3, a, b2, q, 0, 7); x.fill(); x.fillStyle = gp[i % 7]; x.beginPath(); x.ellipse(X + ox, Y + oy, a, b2, q, 0, 7); x.fill(); x.fillStyle = 'rgba(255,240,215,.2)'; x.beginPath(); x.ellipse(X + ox - .6, Y + oy - .8, a * .6, b2 * .5, q, 0, 7); x.fill(); } }
+  const grav = hvT(T, c);
+  // horizontal walnut planks (1 m repeat, 6 boards)
+  r = hvRng(43); c = hvCv(512, 512); x = c.getContext('2d'); for(let j = 0; j < 6; j++){ const y0 = j * 512 / 6, v = [118, 106, 124, 111, 101, 120][j]; x.fillStyle = `rgb(${v},${v * .66 | 0},${v * .42 | 0})`; x.fillRect(0, y0, 512, 86); for(let i = 0; i < 70; i++){ const yy = y0 + r() * 84, am = 1 + r() * 3, ph = r() * 6; x.strokeStyle = `rgba(${r() < .55 ? '45,22,10' : '190,125,80'},${.05 + r() * .13})`; x.lineWidth = .6 + r() * 1.8; x.beginPath(); for(let t = 0; t <= 16; t++) x[t ? 'lineTo' : 'moveTo'](t * 32, yy + am * Math.sin(t * Math.PI / 8 + ph)); x.stroke(); } x.fillStyle = 'rgba(20,10,4,.85)'; x.fillRect(0, y0, 512, 3); }
+  const plank = hvT(T, c);
+  // room behind the glass (one 3.3 m storey tall, 6.6 m wide): ceiling wash with downlights, back wall, drapes, sofa, lamp, art, plus the pale sky and desert the glass mirrors
+  r = hvRng(47); c = hvCv(1024, 512); x = c.getContext('2d'); let ig = x.createLinearGradient(0, 0, 0, 512); [[0, '#d9a868'], [.16, '#c08a50'], [.22, '#a87c4c'], [.7, '#8a6640'], [.84, '#6b4c30'], [.85, '#4a3423'], [1, '#33251a']].forEach(([q, k]) => ig.addColorStop(q, k)); x.fillStyle = ig; x.fillRect(0, 0, 1024, 512);
+  for(let i = 0; i < 9; i++){ const X = 60 + i * 114; ig = x.createRadialGradient(X, 62, 1, X, 62, 58); ig.addColorStop(0, 'rgba(255,240,205,.95)'); ig.addColorStop(.12, 'rgba(255,225,165,.5)'); ig.addColorStop(1, 'rgba(255,205,130,0)'); x.fillStyle = ig; x.fillRect(X - 58, 4, 116, 116); }
+  x.fillStyle = '#5a3b22'; x.fillRect(430, 150, 190, 280); x.fillStyle = 'rgba(255,205,140,.35)'; for(let i = 0; i < 4; i++) x.fillRect(440, 205 + i * 56, 170, 5); [[250, 170, 120, 86, '#d8c4a2'], [262, 182, 96, 62, '#9c7b58'], [742, 180, 86, 110, '#cdb48c'], [754, 194, 62, 82, '#7f8d86']].forEach(([a, b, w, h, k]) => { x.fillStyle = k; x.fillRect(a, b, w, h); });
+  const sofa = (a, w, k) => { x.fillStyle = 'rgba(25,15,8,.45)'; x.fillRect(a - 4, 462, w + 8, 10); x.fillStyle = k; x.beginPath(); x.roundRect ? x.roundRect(a, 372, w, 92, 12) : x.rect(a, 372, w, 92); x.fill(); x.fillStyle = 'rgba(255,240,215,.35)'; x.fillRect(a + 10, 378, w - 20, 6); x.fillStyle = 'rgba(60,40,22,.3)'; x.fillRect(a, 424, w, 5); for(let i = 1; i < 3; i++) x.fillRect(a + w * i / 3, 380, 3, 80); }; sofa(180, 210, '#cdb797'); sofa(690, 230, '#bfa988');
+  [[142, 300], [648, 290], [958, 305]].forEach(([X, Y]) => { x.fillStyle = '#2b2018'; x.fillRect(X - 2, Y, 4, 165); ig = x.createRadialGradient(X, Y, 3, X, Y, 95); ig.addColorStop(0, 'rgba(255,236,190,.95)'); ig.addColorStop(.2, 'rgba(255,208,135,.45)'); ig.addColorStop(1, 'rgba(255,195,115,0)'); x.fillStyle = ig; x.fillRect(X - 95, Y - 95, 190, 190); x.fillStyle = '#ffedc6'; x.fillRect(X - 20, Y - 20, 40, 34); });
+  [[0, 74], [520, 46], [966, 58]].forEach(([X, W]) => { for(let i = 0; i < W; i += 4){ const q = .5 + .5 * Math.sin(i * .75); x.fillStyle = `rgba(${150 + q * 85 | 0},${120 + q * 80 | 0},${82 + q * 70 | 0},.9)`; x.fillRect(X + i, 34, 4.5, 450); } });
+  for(let i = 0; i < 420; i++){ x.fillStyle = `rgba(38,44,28,${.05 + r() * .09})`; const X = r() * 1024, Y = 250 + r() * 200; x.beginPath(); x.ellipse(X, Y, 5 + r() * 26, 4 + r() * 16, r() * 3, 0, 7); x.fill(); }
+  const room = hvT(T, c);
+  // large-format travertine pavers (2.4 m repeat, 2 x 4 slabs)
+  r = hvRng(53); c = hvCv(1024, 1024); x = c.getContext('2d'); x.scale(4, 4); x.fillStyle = '#9d8a72'; x.fillRect(0, 0, 256, 256); const tp = ['#d9c6ab', '#d0bb9e', '#e0cfb6', '#cbb698'];
+  for(let j = 0; j < 4; j++) for(let i = -1; i < 2; i++){ x.fillStyle = tp[(i + 2 * j + 5) % 4]; x.fillRect(i * 128 + (j % 2) * 64 + .5, j * 64 + .5, 127, 63); } for(let i = 0; i < 1500; i++){ x.fillStyle = r() < .5 ? 'rgba(150,115,80,.06)' : 'rgba(255,248,235,.14)'; x.fillRect(r() * 256, r() * 256, 6 + r() * 40, .3 + r() * 1.1); }
+  const trav = hvT(T, c); [lime, plain, grav, plank, room, trav].forEach(q => { q.anisotropy = 16; }); k = { sMap, sBump, tile, wood, stone, lime, plain, grav, plank, room, trav }; HV2.tex.set(T, k); return k;
 }
 
-function hvGlow(v){ if(HV2.mats && HV2.mats.glass) HV2.mats.glass.emissiveIntensity = v; }   // warm interior glow (0 by day, up to ~1 at dusk)
+function hvGlow(v){ if(HV2.mats && HV2.mats.glass){ HV2.mats.glass.emissiveIntensity = v; HV2.mats.mglass.emissiveIntensity = .95 + v; } }   // warm interior glow (0 by day, up to ~1 at dusk)
 function houseMaterials(T){
   if(HV2.mats && HV2.mats.T === T) return HV2.mats;
   const t = hvTextures(T), env = HV2.env, S = (o, box, ei) => { const m = new T.MeshStandardMaterial(o); if(box) m.userData.box = box; if(env){ m.envMap = env; m.envMapIntensity = ei == null ? .35 : ei; } return m; };
@@ -51,7 +81,11 @@ function houseMaterials(T){
     wood: S({ map: t.wood, color: '#b27a44', roughness: .6 }, 1), beam: S({ map: t.wood, color: '#5b3b27', roughness: .7 }, 1),
     glass: S({ color: '#1f3852', roughness: .05, metalness: .25, emissive: '#ffb866', emissiveIntensity: 0 }, 0, 2.2), bronze: S({ color: '#2a221d', roughness: .42, metalness: .8 }, 0, .9), pool: S({ color: '#2aa6c4', roughness: .06, metalness: .1, emissive: '#0b4f68', emissiveIntensity: .35 }, 0, 1.5), iron: S({ color: '#202327', roughness: .5, metalness: .7 }, 0, .6),
     stone: S({ map: t.stone, bumpMap: t.stone, bumpScale: 1.5, color: '#ffffff', roughness: .92 }, 2), paver: S({ map: t.stone, bumpMap: t.stone, bumpScale: 1.5, color: '#efe6d6', roughness: .95 }, 2),
-    leaf: S({ color: '#69875a', roughness: .8 }), lamp: new T.MeshStandardMaterial({ color: '#ffe2a0', emissive: '#ffb347', emissiveIntensity: 1.8 }) };
+    leaf: S({ color: '#69875a', roughness: .8 }),
+    mst: S({ map: t.plain, bumpMap: t.sBump, bumpScale: .25, roughness: .96, color: '#dcc6a6' }, 3, .15), mstone: S({ map: t.lime, bumpMap: t.lime, bumpScale: 3.2, roughness: .94, color: '#e9dcc6' }, 2.4, .15), mbronze: S({ color: '#33271f', roughness: .5, metalness: .35 }, 0, .6), mwood: S({ map: t.plank, color: '#f2dcc6', roughness: .55 }, 1, .3),
+    mglass: S({ map: t.room, color: '#4a5058', roughness: .02, metalness: .6, emissive: '#ffffff', emissiveMap: t.room, emissiveIntensity: .95 }, 0, 1.1), mpave: S({ map: t.trav, bumpMap: t.trav, bumpScale: .7, roughness: .8, color: '#d6c8b6' }, 2.4, .2), mgrav: S({ map: t.grav, bumpMap: t.grav, bumpScale: 2, roughness: 1, color: '#e6dccd' }, 2, .1), mroof: S({ color: '#cfc5b4', roughness: 1 }, 0, .15),
+    mrock: S({ map: t.plain, bumpMap: t.grav, bumpScale: 1.1, color: '#b59f86', roughness: 1 }, 1.6, .1), mcact: S({ color: '#a59244', roughness: .9 }, 0, .1), mleaf: S({ color: '#6d8262', roughness: .75 }, 0, .2), mfol: S({ color: '#8c9447', roughness: .85, side: T.DoubleSide }, 0, .1),
+    lamp: new T.MeshStandardMaterial({ color: '#ffe2a0', emissive: '#ffb347', emissiveIntensity: 1.8 }) };
   return HV2.mats = m;
 }
 
@@ -74,6 +108,7 @@ function hvBuilder(T, mats){
       for(const key in buckets){
         const gs = buckets[key], n = gs.reduce((t, g) => t + g.attributes.position.count, 0), pos = new Float32Array(n * 3), nor = new Float32Array(n * 3), uv = new Float32Array(n * 2); let o = 0;
         gs.forEach(g => { pos.set(g.attributes.position.array, o * 3); nor.set(g.attributes.normal.array, o * 3); if(g.attributes.uv) uv.set(g.attributes.uv.array, o * 2); o += g.attributes.position.count; g.dispose(); });
+        if(key === 'mglass') for(let i = 0; i < n; i++){ const side = Math.abs(nor[i * 3]) > .5, Y = pos[i * 3 + 1]; uv[i * 2] = ((side ? pos[i * 3 + 2] : pos[i * 3]) + 40) / 6.6; uv[i * 2 + 1] = Y / 3.3; }
         const sz = mats[key].userData.box; if(sz) for(let i = 0; i < n; i++){ const ax = Math.abs(nor[i * 3]), ay = Math.abs(nor[i * 3 + 1]), az = Math.abs(nor[i * 3 + 2]), X = pos[i * 3] / sz, Y = pos[i * 3 + 1] / sz, Z = pos[i * 3 + 2] / sz; if(ay >= ax && ay >= az){ uv[i * 2] = X; uv[i * 2 + 1] = Z; } else if(ax >= az){ uv[i * 2] = Z; uv[i * 2 + 1] = Y; } else { uv[i * 2] = X; uv[i * 2 + 1] = Y; } }
         const geo = new T.BufferGeometry(); geo.setAttribute('position', new T.BufferAttribute(pos, 3)); geo.setAttribute('normal', new T.BufferAttribute(nor, 3)); geo.setAttribute('uv', new T.BufferAttribute(uv, 2));
         const mesh = new T.Mesh(geo, mats[key]); mesh.name = 'hv-' + key; grp.add(mesh);
@@ -86,6 +121,7 @@ function hvBuilder(T, mats){
 // ---- parts (all take the builder B; wall-local frame: x along the wall, y up, z out of the wall, front face at z = 0) ----
 const hvPts = (T, cx, y0, w, h, arch, n = 10) => { const r = w / 2, P = [new T.Vector2(cx - r, y0), new T.Vector2(cx + r, y0)]; if(arch && h > r + .05){ P.push(new T.Vector2(cx + r, y0 + h - r)); for(let i = 1; i < n; i++){ const a = Math.PI * i / n; P.push(new T.Vector2(cx + r * Math.cos(a), y0 + h - r + r * Math.sin(a))); } P.push(new T.Vector2(cx - r, y0 + h - r)); } else P.push(new T.Vector2(cx + r, y0 + h), new T.Vector2(cx - r, y0 + h)); return P; };
 function hvOpening(T, B, o){   // window / door / garage door assembled inside its hole
+  if(o.mod) return hvModOpening(T, B, o);
   const { x, y, w, h } = o, arch = !o.flat, f = .07, s = o.sur == null ? .13 : o.sur, P = (ww, hh, cx, yy) => hvPts(T, cx == null ? x : cx, yy == null ? y : yy, ww, hh, arch);
   if(s > 0){ const ring = new T.Shape(hvPts(T, x, y - .02, w + 2 * s, h + s + .02, arch)); ring.holes.push(new T.Path(P(w, h))); B.shape('trim', ring, .05, 0, 0, 0); }
   if(o.garage){   // timber panel door under a beam header
@@ -271,6 +307,89 @@ function hvRear(T, B, hd, style){
   hvPot(T, B, cx - wr / 2 - 1, z0 - ld - 1.5, 0); hvPot(T, B, cx + wr / 2 + 1, z0 - ld - 1.5, 0);
 }
 
+// ---- Style M: desert modern. Flat parapets, stucco volumes, a limestone tower with a two-storey window, wood-soffit terrace, bronze canopies ----
+function hvModOpening(T, B, o){   // flush bronze frame, thin mullions; mod: 'win' | 'door' | 'garage'
+  const { x, y, w, h } = o, f = .06, zf = -.24, fr = (cx, yy, ww, hh) => { B.box('mbronze', ww, f, .1, cx, yy, zf); B.box('mbronze', ww, f, .1, cx, yy + hh - f, zf); [-1, 1].forEach(s => B.box('mbronze', f, hh, .1, cx + s * (ww - f) / 2, yy, zf)); };
+  if(o.mod === 'garage'){ B.box('mwood', w, h, .06, x, y, zf); B.box('mbronze', w, .05, .1, x, y + h - .05, zf); [-1, 1].forEach(s => B.box('mbronze', .05, h, .1, x + s * (w - .05) / 2, y, zf)); return; }
+  if(o.mod === 'door'){   // wide pivot door on the right, two full-height side lights on the left
+    const dw = Math.min(1.3, w * .5), dx = x + w / 2 - dw / 2, sw = w - dw, sx = x - w / 2 + sw / 2; fr(sx, y, sw, h); B.box('mbronze', .05, h, .1, sx, y, zf); B.box('mglass', sw, h, .02, sx, y, zf - .02);
+    B.box('mwood', dw - .04, h, .08, dx, y, zf); for(let i = 1; i < 5; i++) B.box('mbronze', .012, h, .01, dx - dw / 2 + dw * i / 5, y, zf + .045); B.box('mbronze', .05, 1.5, .07, dx - dw / 2 + .18, y + .6, zf + .08); return; }
+  fr(x, y, w, h); B.box('mglass', w, h, .02, x, y, zf - .02);
+  const nc = o.cols || 1, nr = o.rows || 1; for(let i = 1; i < nc; i++) B.box('mbronze', .05, h, .09, x - w / 2 + w * i / nc, y, zf); for(let i = 1; i < nr; i++) B.box('mbronze', w, .05, .09, x, y + h * i / nr, zf);
+  if(o.band) B.box('mbronze', w, .34, .12, x, y + o.band, zf);
+}
+function hvParapet(B, x0, x1, z0, z1, y, key, h){   // upstand ring with a thin metal coping round a flat membrane roof
+  h = h || .4; const t = .22, W = x1 - x0, D = z1 - z0, cx = (x0 + x1) / 2, cz = (z0 + z1) / 2; B.box('mroof', W - t, .04, D - t, cx, y, cz);
+  [[W, t, cx, z1 - t / 2], [W, t, cx, z0 + t / 2], [t, D - 2 * t, x0 + t / 2, cz], [t, D - 2 * t, x1 - t / 2, cz]].forEach(([bw, bd, X, Z]) => { B.box(key, bw, h, bd, X, y, Z); B.box('mbronze', bw + .05, .035, bd + .05, X, y + h, Z); });
+}
+function hvCanopy(B, x0, x1, z0, z1, y, h, lights){   // bronze-edged slab with a timber soffit and recessed downlights
+  B.box('mbronze', x1 - x0, h, z1 - z0, (x0 + x1) / 2, y, (z0 + z1) / 2); B.box('mwood', x1 - x0 - .16, .03, z1 - z0 - .16, (x0 + x1) / 2, y - .03, (z0 + z1) / 2);
+  for(let i = 0; i < (lights || 0); i++) B.cyl('lamp', .06, .06, .02, 10, x0 + (x1 - x0) * (i + .5) / lights, y - .045, (z0 + z1) / 2);
+}
+function hvBarRail(B, len, x, y, z, ry){   // horizontal-bar rail along local +x
+  B.push(x, y, z, ry); const k = Math.max(1, Math.ceil(len / 1.5)); for(let i = 0; i <= k; i++) B.box('mbronze', .05, 1, .05, len * i / k, 0, 0); for(let i = 0; i < 6; i++) B.box('mbronze', len, .022, .022, len / 2, .14 + i * .14, 0); B.box('mbronze', len, .05, .07, len / 2, .98, 0); B.pop();
+}
+function hvSconce(B, x, y, z){ B.box('mbronze', .12, .5, .08, x, y, z + .04); B.box('lamp', .07, .38, .03, x, y + .06, z + .09); }
+function hvLeaves(T, n, size, R, at){   // n small folded leaf cards; at(i) -> [x, y, z, nx, ny, nz]; normals follow the crown so foliage shades as a volume
+  const P = new Float32Array(n * 18), N = new Float32Array(n * 18), a = new T.Vector3(), b = new T.Vector3(), nn = new T.Vector3();
+  for(let i = 0; i < n; i++){ const [x, y, z, nx, ny, nz] = at(i); a.set(R() - .5, R() - .5, R() - .5).normalize(); b.set(R() - .5, R() - .5, R() - .5).cross(a).normalize(); const L = size * (.7 + R() * .7), W = L * .34; nn.set(nx + (R() - .5) * .5, ny + .25, nz + (R() - .5) * .5).normalize();
+    const q = [[-1, 0], [0, -1], [1, 0], [-1, 0], [1, 0], [0, 1]]; for(let k = 0; k < 6; k++){ const u = q[k][0] * L, v = q[k][1] * W, o = i * 18 + k * 3; P[o] = x + a.x * u + b.x * v; P[o + 1] = Math.max(.02, y + a.y * u + b.y * v); P[o + 2] = z + a.z * u + b.z * v; N[o] = nn.x; N[o + 1] = nn.y; N[o + 2] = nn.z; } }
+  const g = new T.BufferGeometry(); g.setAttribute('position', new T.BufferAttribute(P, 3)); g.setAttribute('normal', new T.BufferAttribute(N, 3)); g.setAttribute('uv', new T.BufferAttribute(new Float32Array(n * 12), 2)); return g;
+}
+function hvDesert(T, B, items){   // [kind, x, z, size]: agave, barrel, column cactus, boulder, shrub, palo verde tree
+  const put = (key, g, x, y, z) => B.add(key, g, x, y, z, 0), R = hvRng(items.length * 97 + 5), V = (x, y, z) => new T.Vector3(x, y, z);
+  const crown = (key, n, size, cx, cy, cz, rx, ry) => put(key, hvLeaves(T, n, size, R, () => { const th = R() * 6.2832, u = R() * 2 - 1, q = Math.sqrt(1 - u * u), k = Math.cbrt(.25 + .75 * R()); return [Math.cos(th) * q * rx * k, u * ry * k, Math.sin(th) * q * rx * k, Math.cos(th) * q, u, Math.sin(th) * q]; }), cx, cy, cz);
+  const ribbed = (key, rad, h, n, x, z, cap) => { const g = new T.CylinderGeometry(rad, rad, h, n * 4, 1, true), p = g.attributes.position; for(let i = 0; i < p.count; i++){ const a = Math.atan2(p.getZ(i), p.getX(i)), q = 1 + .09 * Math.cos(a * n); p.setX(i, p.getX(i) * q); p.setZ(i, p.getZ(i) * q); } g.computeVertexNormals(); put(key, g, x, h / 2, z); const s = new T.SphereGeometry(rad * 1.02, n * 2, 6, 0, Math.PI * 2, 0, Math.PI / 2); put(key, s, x, h, z); };
+  items.forEach(([k, x, z, s]) => {
+    if(k === 'agave') for(let i = 0; i < 34; i++){ const an = i * 2.39996, t = i / 34, tl = .12 + t * 1.2, L = s * (.72 + .3 * R()), g = new T.CylinderGeometry(.004, .075 * s, L * .8, 5, 3), p = g.attributes.position; g.translate(0, L * .4 + .12 * L, 0); for(let v = 0; v < p.count; v++){ const y = p.getY(v) / L, w = Math.sin(Math.min(1, y * 1.05) * Math.PI * .72 + .55); p.setX(v, p.getX(v) * (.75 + w * .5)); p.setZ(v, p.getZ(v) * .3 - y * y * .1 * s); } g.rotateX(tl); g.rotateY(an); g.computeVertexNormals(); put('mleaf', g, x, .02, z); }
+    else if(k === 'barrel'){ const n = 20, g = new T.SphereGeometry(s, n * 4, 14), p = g.attributes.position; for(let i = 0; i < p.count; i++){ const a = Math.atan2(p.getZ(i), p.getX(i)), q = 1 + .06 * Math.cos(a * n); p.setXYZ(i, p.getX(i) * q, p.getY(i) * .95, p.getZ(i) * q); } g.computeVertexNormals(); put('mcact', g, x, s * .82, z);
+      put('mcact', hvLeaves(T, 260, s * .13, R, () => { const th = Math.round(R() * n) / n * 6.2832, u = R() * 1.7 - .7, q = Math.sqrt(Math.max(0, 1 - u * u)); return [Math.cos(th) * q * s * 1.07, u * s * .97, Math.sin(th) * q * s * 1.07, Math.cos(th) * q, u, Math.sin(th) * q]; }), x, s * .82, z); }
+    else if(k === 'column') [[0, 0, 1, .15], [.34, .08, .66, .125], [-.3, .16, .5, .12], [.1, -.3, .8, .135], [-.16, -.24, .34, .11]].forEach(([dx, dz, h, r]) => ribbed('mleaf', r, h * s, 9, x + dx, z + dz));
+    else if(k === 'rock'){ const g = new T.SphereGeometry(s, 40, 26), p = g.attributes.position, o1 = x * 1.7 + 2, o2 = z * 1.3; for(let i = 0; i < p.count; i++){ const a = p.getX(i) / s, b = p.getY(i) / s, c = p.getZ(i) / s; let q = 1; for(const [m, f] of [[.2, 1.6], [.09, 3.7], [.04, 8.1], [.018, 17]]) q += m * Math.sin(a * f + o1 * f) * Math.cos(b * f * 1.2 + o2) * Math.sin(c * f + o1 + f); const fl = Math.min(1, .62 / Math.max(.001, Math.abs(a * .7 + b * .55 + c * .45))); q *= .55 + .45 * fl; p.setXYZ(i, a * s * q * 1.35, b * s * q * .85, c * s * q); } g.computeVertexNormals(); put('mrock', g, x, s * .42, z); }
+    else if(k === 'tree'){   // palo verde: forked trunk, thin limbs, airy crown of several clumps
+      const base = V(x, 0, z), tips = []; for(let i = 0; i < 4; i++){ const a = i * 1.7 + .4, m = V(x + Math.cos(a) * s * .13, s * .3, z + Math.sin(a) * s * .13), e = V(x + Math.cos(a) * s * .3, s * (.6 + .08 * i), z + Math.sin(a) * s * .28); B.bar('mfol', base, m, .055, 7); B.bar('mfol', m, e, .035, 6); tips.push(e); for(let j = 0; j < 3; j++){ const b = a + (j - 1) * .9, f = V(e.x + Math.cos(b) * s * .17, e.y + s * (.1 + .08 * R()), e.z + Math.sin(b) * s * .17); B.bar('mfol', e, f, .016, 5); tips.push(f); } }
+      tips.forEach(q => crown('mfol', 330, .062, q.x, q.y + .1, q.z, s * .19, s * .13)); }
+    else if(k === 'dry') crown('mfol', 420, .05, x, s * .55, z, s, s * .6);
+    else { crown('mleaf', 460, .06, x, s * .5, z, s * .85, s * .55); crown('mfol', 160, .05, x, s * .6, z, s * .8, s * .55); }
+  });
+}
+function hvM(T, B, hd){
+  const { st, w, d } = hd, up = st > 1, FH = up ? 3.05 : 3.3, FL = .3, fz = d / 2, x0 = -w / 2, gw = Math.min(w * .35, 65.03 / d), xg = w / 2 - gw, M = w - gw, a = x0 + M * .4, b = x0 + M * .62, ez = fz - 1.4, tz = fz + .3, gz = fz - 1.6;
+  const win = (x, y, ww, h, cols, rows, o) => Object.assign({ x, y, w: ww, h, flat: 1, mod: 'win', cols, rows }, o || {}), lw = a - x0, ew = b - a, tw = xg - b, H1 = up ? FH : FH + .1, HE = up ? 2 * FH + .2 : 4, HT = up ? 6.9 : 5.3, GH = 2.95,   // tallest coping 7.2 m = 23.7 ft, under the 24 ft cap quoted for Carefree
+    bd = 3.5, uz = fz - bd;
+  // left wing: wide picture window under a bronze eyebrow, two slot windows
+  const pw = Math.min(3, lw * .52), px = -lw / 2 + lw * .1 + pw / 2; hvBlock(T, B, x0, a, -fz, fz, 0, H1, { f: [win(px, .75, pw, 1.95, 2, 1), win(lw / 2 - 1.45, .75, .52, 1.75, 1, 1), win(lw / 2 - .55, .75, .52, 2.2, 1, 2)], l: [win(-d * .2, .9, 1.6, 1.7, 2, 1), win(d * .25, .5, .7, 2.3, 1, 2)], b: [win(0, .14, lw * .7, 2.6, 3, 1)] }, 'mst');
+  B.box('mbronze', pw + 1.1, .26, .75, x0 + lw / 2 + px, 2.76, fz + .3);
+  // entry volume: recessed glass and walnut pivot door, tall slot window above
+  hvBlock(T, B, a, b, -fz, ez, 0, HE, { f: [{ x: 0, y: FL, w: Math.min(2.7, ew - .15), h: 2.6, flat: 1, mod: 'door' }].concat(up ? [win(ew * .12, FH + .6, .95, 2.2, 1, 2)] : []), b: [win(0, .14, ew * .75, 2.6, 2, 1)].concat(up ? [win(0, FH + .9, ew * .55, 1.6, 2, 1)] : []) }, 'mst'); hvParapet(B, a, b, -fz, ez, HE, 'mst');
+  // limestone tower with the two-storey window and three small square lights
+  const ww = Math.min(3.3, tw * .62), wh = up ? 5.2 : 3.9, sq = up ? HT - .92 : 0, sx = Math.min(1.35, tw * .28);
+  hvBlock(T, B, b, xg, -fz, tz, 0, HT, { f: [win(0, .5, ww, wh, 3, up ? 4 : 3, up ? { band: 2.4 } : {})].concat(up ? [win(-sx, sq, .42, .62, 1, 1), win(0, sq, .9, .62, 1, 1), win(sx, sq, .42, .62, 1, 1)] : []), b: [win(0, .14, tw * .75, 2.6, 3, 1)].concat(up ? [win(0, FH + .9, tw * .5, 1.6, 2, 1)] : []) }, 'mstone'); hvParapet(B, b, xg, -fz, tz, HT, 'mstone', .3);
+  // garage wing, lower and set back
+  const dw = Math.min(2.45, (gw - .75) / 2), dx = dw / 2 + .16; hvBlock(T, B, xg, w / 2, -fz, gz, 0, GH, { f: [-1, 1].map(s => ({ x: s * dx, y: .04, w: dw, h: 2.35, flat: 1, mod: 'garage' })), r: [win(0, 1.5, 1.8, .6, 2, 1)], b: [win(0, 1.4, 1.6, .7, 2, 1)] }, 'mst'); hvParapet(B, xg, w / 2, -fz, gz, GH, 'mst');
+  const gx = (xg + w / 2) / 2; B.box('mbronze', gw - .1, .26, .6, gx, 2.5, gz + .3); hvSconce(B, w / 2 - .14, 1.65, gz);
+  if(up){
+    // terrace over the left wing: glazed bedroom wall, deep flat roof on a timber soffit, bar rail
+    hvBlock(T, B, x0 + .25, a, -fz, uz, FH, 2 * FH - .1, { f: [win(.1, .1, lw * .66, 2.35, 3, 1)], l: [win(0, .9, 1.5, 1.6, 2, 1)], b: [win(0, .9, lw * .5, 1.6, 2, 1)] }, 'mst'); B.box('mwood', lw * .13, 2.75, .05, x0 + .25 + lw * .07, FH + .06, uz + .02);
+    B.box('mpave', lw - .3, .05, bd - .2, (x0 + a) / 2, FH, fz - bd / 2); [[lw, .22, (x0 + a) / 2, fz - .11], [.22, bd, x0 + .11, fz - bd / 2]].forEach(([bw, bz, X, Z]) => { B.box('mst', bw, .18, bz, X, FH, Z); B.box('mbronze', bw + .05, .035, bz + .05, X, FH + .18, Z); });
+    hvBarRail(B, lw - .2, x0 + .1, FH + .2, fz - .11, 0); hvBarRail(B, bd - .1, x0 + .11, FH + .2, fz - .11, Math.PI / 2);
+    const cz = fz - .55, cy = 2 * FH - .1; B.box('mst', lw + .1, .5, cz + fz, (x0 + a) / 2, cy, (cz - fz) / 2); B.box('mbronze', lw + .16, .04, cz + fz + .06, (x0 + a) / 2, cy + .5, (cz - fz) / 2); B.box('mwood', lw - .1, .03, cz - uz - .08, (x0 + a) / 2, cy - .03, (cz + uz) / 2); for(let i = 0; i < 6; i++) B.cyl('lamp', .06, .06, .02, 10, x0 + lw * (i % 3 + .5) / 3, cy - .045, uz + (cz - uz) * (i < 3 ? .3 : .72)); B.box('mbronze', .12, cy - FH - .2, .12, x0 + .22, FH + .2, cz - .16);
+    B.cyl('mroof', .26, .2, .55, 14, x0 + .85, FH + .05, fz - .75); B.push(x0 + .85, FH + .55, fz - .75, 0); hvDesert(T, B, [['shrub', 0, 0, .55]]); B.pop(); B.box('mroof', 1.9, .34, .75, x0 + lw * .55, FH + .1, fz - 1.5); B.box('mroof', 1.9, .4, .18, x0 + lw * .55, FH + .4, fz - 1.8);
+    // upper right volume over the garage
+    const ur = xg + gw * .66; hvBlock(T, B, xg, ur, -fz, fz - 3.4, GH, 2 * FH + .3, { f: [win(0, 1, gw * .4, 2, 2, 1)], r: [win(0, 1.1, 1.8, 1.5, 2, 1)], b: [win(0, 1.1, gw * .36, 1.5, 2, 1)] }, 'mst'); hvParapet(B, xg, ur, -fz, fz - 3.4, 2 * FH + .3, 'mst', .3);
+  } else hvParapet(B, x0, a, -fz, fz, H1, 'mst');
+  // entry canopy wrapping onto the tower, stone landing and two broad steps
+  hvCanopy(B, a - .25, b + (tw - ww) / 2 - .12, ez - .02, fz + 1.35, 2.93, .32, 3); B.box('mpave', ew, FL, 1.4, (a + b) / 2, 0, ez + .7); [[.6, FL], [1.05, FL / 2]].forEach(([k, h]) => B.box('mpave', ew + .5 * k, h, k, (a + b) / 2, 0, fz + k / 2));
+  // motor court, planting beds and desert planting framing it
+  B.box('mpave', w / 2 - a + .2, .05, 6.2, (a - .2 + w / 2) / 2, 0, fz + 3.1); B.box('mpave', gw, .05, 6.2 + fz - gz, gx, .005, (gz + fz + 6.2) / 2);
+  B.box('mgrav', a - x0 + .8, .06, 6.2, (x0 - .8 + a - .2) / 2, 0, fz + 3.1); B.box('mgrav', xg - b, .07, .75, (b + xg) / 2, 0, tz + .37);
+  const L = lw - .9; hvDesert(T, B, [['tree', x0 - .7, fz + 3.4, 4.8], ['agave', x0 + L * .22, fz + 2.5, .95], ['agave', x0 + L * .05, fz + 1.1, .7], ['agave', x0 + L * .1, fz + 5.3, .75], ['rock', x0 + L * .42, fz + 4.1, .52], ['rock', x0 + L * .15, fz + 3.5, .24], ['rock', x0 + L * .93, fz + 1.5, .3], ['rock', b + tw * .87, tz + .42, .22], ['rock', x0 + L * .78, fz + 5.2, .24], ['barrel', x0 + L * .74, fz + 4.3, .33], ['barrel', x0 + L * .95, fz + 3.6, .22], ['barrel', x0 + L * .84, fz + 1.6, .25], ['barrel', x0 + L * 1.02, fz + 2.5, .17], ['column', x0 + L * 1.0, fz + .75, 2.2], ['dry', x0 + L * .5, fz + 2.3, .65], ['dry', x0 + L * .3, fz + 1.2, .5], ['shrub', x0 + L * .66, fz + 1, .45], ['shrub', x0 + L * .78, fz + 2.7, .4], ['dry', x0 + L * .98, fz + 4.6, .3], ['shrub', x0 + L * .62, fz + 5.5, .36], ['agave', b + tw * .5, tz + .42, .4], ['shrub', b + tw * .28, tz + .42, .3], ['shrub', b + tw * .68, tz + .42, .28], ['dry', b + tw * .12, tz + .45, .26]]);
+  // rear: flat covered patio on slim posts, plunge pool
+  const rw = M * .8, rx = x0 + M / 2, z0 = -fz, ld = 3.2; hvCanopy(B, rx - rw / 2, rx + rw / 2, z0 - ld, z0 + .02, 3, .28, 5); for(let i = 0; i < 4; i++) B.box('mbronze', .16, 3, .16, rx - rw / 2 + .2 + (rw - .4) * i / 3, 0, z0 - ld + .2);
+  B.box('mpave', rw + 1.5, .05, ld + 5.2, rx, 0, z0 - (ld + 5.2) / 2); if(!hd.noPool){ const pz = z0 - ld - 2.75, pl = Math.min(8, rw * .8); B.box('mstone', pl + .5, .1, 3.5, rx, .05, pz); B.box('pool', pl, .02, 3, rx, .156, pz); [-1, 1].forEach(s => B.box('mpave', pl + .5, .06, .25, rx, .15, pz + s * 1.62)); }
+  return Math.max(HT, 6.4) + .5;
+}
+
 // contact-shadow decal (blurred dark rect, drawn once, shared), placed on the pad
 function hvDecal(T, w, d){
   let t = HV2.tex.get(HV2); if(!t){ const c = hvCv(128, 128), x = c.getContext('2d'); x.shadowColor = 'rgba(0,0,0,.85)'; x.shadowBlur = 16; x.shadowOffsetX = 1000; x.fillStyle = '#000'; x.fillRect(24 - 1000, 24, 80, 80); t = new T.CanvasTexture(c); HV2.tex.set(HV2, t); }
@@ -278,7 +397,7 @@ function hvDecal(T, w, d){
   m.rotation.x = -Math.PI / 2; m.position.y = .03; m.renderOrder = 1; Object.defineProperty(m, 'castShadow', { get: () => false, set(){} }); Object.defineProperty(m, 'receiveShadow', { get: () => false, set(){} }); return m;
 }
 function buildHouseV2(T, style, hd){
-  const B = hvBuilder(T, houseMaterials(T)), top = (style === 'C' ? hvC : style === 'B' ? hvB : hvA)(T, B, hd); hvRear(T, B, hd, style); const g = B.finish();
+  const B = hvBuilder(T, houseMaterials(T)), top = (style === 'M' ? hvM : style === 'C' ? hvC : style === 'B' ? hvB : hvA)(T, B, hd); if(style !== 'M') hvRear(T, B, hd, style); const g = B.finish();
   g.add(hvDecal(T, hd.w, hd.d)); g.userData.top = top; return g;
 }
 
@@ -302,4 +421,39 @@ function tuneStudioLights(sun, hemi, sr){   // shadow quality for the house regi
   const coarse = typeof matchMedia === 'function' && matchMedia('(pointer:coarse)').matches; sun.shadow.mapSize.set(coarse ? 2048 : 4096, coarse ? 2048 : 4096); sun.shadow.normalBias = .04; sun.shadow.bias = -.0003; sun.shadow.radius = 3;
   hemi.color.set('#e4ecff'); hemi.groundColor.set('#c9b594');
   const sc = hemi.parent; if(sc && sc.fog){ sc.fog.near = sr * 1.2; sc.fog.far = sr * 9; }
+}
+
+// ---- photo render for Style M: when the camera rests, average many frames with the sun moved across its disc, a shadow-casting sky light from a new direction each frame and sub-pixel camera shifts.
+// Result: soft sun shadows, true contact shading from the sky and clean edges, with core three.js only. lights = { sun, hemi, sky, center, dist }.
+function hvPhoto(T, renderer, scene, cam, L){
+  const vs = 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0., 1.); }', tri = new T.PlaneGeometry(2, 2), oc = new T.OrthographicCamera(-1, 1, 1, -1, 0, 1), mk = (fs, u, o) => new T.ShaderMaterial(Object.assign({ vertexShader: vs, fragmentShader: 'varying vec2 vUv;' + fs, uniforms: u, depthTest: false, depthWrite: false }, o || {}));
+  const addM = mk('uniform sampler2D a, s; void main(){ vec3 c = texture2D(s, vUv).rgb; c = (c.r >= 0. && c.r < 1e4) ? min(c, vec3(6.)) : vec3(0.); gl_FragColor = vec4(texture2D(a, vUv).rgb + c, 1.); }', { a: { value: null }, s: { value: null } }, { toneMapped: false });
+  const outM = mk('uniform sampler2D a; uniform float n; float h(vec2 p){ return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); } void main(){ gl_FragColor = vec4(texture2D(a, vUv).rgb / n, 1.);\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\ngl_FragColor.rgb += (h(gl_FragCoord.xy) - .5) / 255.; }', { a: { value: null }, n: { value: 1 } });
+  const q = new T.Mesh(tri, addM), qs = new T.Scene(); q.frustumCulled = false; qs.add(q); let rt = null, i = 0, W = 0, H = 0; const v = new T.Vector3(), t1 = new T.Vector3(), t2 = new T.Vector3();
+  const pass = (m, target) => { q.material = m; renderer.setRenderTarget(target); renderer.render(qs, oc); };
+  const free = () => { if(rt) rt.forEach(r => r.dispose()); rt = null; };
+  const size = (w, h) => { if(rt && w === W && h === H) return; free(); W = w; H = h; const o = { type: T.HalfFloatType, minFilter: T.NearestFilter, magFilter: T.NearestFilter, depthBuffer: false }; rt = [new T.WebGLRenderTarget(w, h, Object.assign({}, o, { depthBuffer: true })), new T.WebGLRenderTarget(w, h, o), new T.WebGLRenderTarget(w, h, o)]; };
+  return {
+    get n(){ return i; }, free,
+    begin(w, h){ size(w, h); i = 0; const c = renderer.getClearColor(new T.Color()), al = renderer.getClearAlpha(); renderer.setClearColor(0, 1); [1, 2].forEach(k => { renderer.setRenderTarget(rt[k]); renderer.clear(); }); renderer.setClearColor(c, al); renderer.setRenderTarget(null); },
+    step(){   // one more frame into the average
+      const { sun, hemi, sky } = L, p0 = sun.position.clone(), hi = hemi.intensity, D = sun.position.distanceTo(sun.target.position), f = k => (.5 + (i + 1) * k) % 1, a1 = f(.7548776662) * 6.2832, r1 = Math.sqrt(f(.5698402910)) * .011;
+      v.copy(sun.position).sub(sun.target.position).normalize(); t1.set(-v.z, 0, v.x).normalize(); t2.crossVectors(v, t1); sun.position.addScaledVector(t1, Math.cos(a1) * r1 * D).addScaledVector(t2, Math.sin(a1) * r1 * D);
+      const cy = .06 + .94 * f(.8191725134), th = f(.6710436067) * 6.2832, sr = Math.sqrt(1 - cy * cy); sky.position.copy(sky.target.position).add(v.set(Math.cos(th) * sr, cy, Math.sin(th) * sr).multiplyScalar(L.dist)); sky.shadow.needsUpdate = true;
+      const day = hi / L.hemi0; sky.intensity = L.sky0 * day; hemi.intensity = hi * .42; cam.setViewOffset(W, H, f(.4142135624) - .5, f(.7320508076) - .5, W, H);
+      renderer.setRenderTarget(rt[0]); renderer.render(scene, cam); cam.clearViewOffset(); sun.position.copy(p0); hemi.intensity = hi; sky.intensity = 0;
+      addM.uniforms.a.value = rt[1].texture; addM.uniforms.s.value = rt[0].texture; pass(addM, rt[2]); [rt[1], rt[2]] = [rt[2], rt[1]]; i++; renderer.setRenderTarget(null);
+    },
+    show(){ outM.uniforms.a.value = rt[1].texture; outM.uniforms.n.value = i; pass(outM, null); },
+    dispose(){ free(); tri.dispose(); addM.dispose(); outM.dispose(); } };
+}
+// golden-hour set for Style M: warm low sun from the front left of the house, cool sky fill, blue-to-peach sky, desert floor to a hazy mountain line (shown only for near-level views, so the lot slab stays visible from above)
+function hvGoldenSet(T, scene, o){   // o = { center, front, right, ground, span }
+  const g = new T.Group(), st = scene.userData.studio, dome = st && st.dome; if(dome){ const p = dome.geometry.attributes.position, c = new T.Color(), ca = [], hor = new T.Color('#ffe6c4'), low = new T.Color('#d3e4f2'), zen = new T.Color('#4a8fe0'); for(let i = 0; i < p.count; i++){ const y = Math.max(0, p.getY(i) / 4000); c.copy(hor).lerp(low, Math.min(1, y / .16)); if(y > .1) c.lerp(zen, Math.min(1, (y - .1) / .5)); ca.push(c.r, c.g, c.b); } dome.geometry.setAttribute('color', new T.Float32BufferAttribute(ca, 3)); dome.material.toneMapped = true; dome.material.needsUpdate = true; }
+  const t = hvTextures(T), gt = t.grav.clone(); gt.needsUpdate = true; gt.repeat.set(1000, 1000); const fl = new T.Mesh(new T.CircleGeometry(2000, 72), new T.MeshStandardMaterial({ color: '#ded2c0', map: gt, roughness: 1 })); fl.geometry.attributes.uv.needsUpdate = true; fl.rotation.x = -Math.PI / 2; fl.position.set(o.center.x, o.ground, o.center.z); fl.receiveShadow = true; g.add(fl);
+  const ps = [], cs = [], c1 = new T.Color('#9d97a6'), c2 = new T.Color('#ece2d6'); for(let k = 0; k < 2; k++){ const Rr = 1700 - k * 250, hh = k ? 60 : 130, f = a => hh * (.45 + .3 * Math.sin(a * 5 + k * 2) + .2 * Math.sin(a * 13 + 1 + k) + .1 * Math.sin(a * 37 + k)); for(let i = 0; i < 240; i++){ const a = i / 240 * 6.28318, b = (i + 1) / 240 * 6.28318, P = (q, y) => [o.center.x + Math.cos(q) * Rr, o.ground + y, o.center.z + Math.sin(q) * Rr], A = P(a, 0), B2 = P(b, 0), C = P(b, Math.max(4, f(b))), D = P(a, Math.max(4, f(a))); [[A, 0], [B2, 0], [C, 1], [A, 0], [C, 1], [D, 1]].forEach(([q, w]) => { ps.push(...q); const m = (w ? c1 : c2).clone().lerp(c2, k * .25); cs.push(m.r, m.g, m.b); }); } }
+  const mg = new T.BufferGeometry(); mg.setAttribute('position', new T.Float32BufferAttribute(ps, 3)); mg.setAttribute('color', new T.Float32BufferAttribute(cs, 3)); g.add(new T.Mesh(mg, new T.MeshBasicMaterial({ vertexColors: true, side: T.DoubleSide, fog: false })));
+  // low desert scrub scattered over the floor
+  const R = hvRng(77), sg = hvLeaves(T, 260, .09, R, () => { const th = R() * 6.2832, u = R() * 2 - 1, q = Math.sqrt(1 - u * u), k = Math.cbrt(R()); return [Math.cos(th) * q * k * .8, .45 + u * k * .45, Math.sin(th) * q * k * .8, Math.cos(th) * q, u, Math.sin(th) * q]; }), n = 900, im = new T.InstancedMesh(sg, new T.MeshStandardMaterial({ color: '#7f8650', roughness: .9, side: T.DoubleSide }), n), d = new T.Object3D(), r0 = o.span * .75 + 6; for(let i = 0; i < n; i++){ const a = R() * 6.2832, q = r0 + Math.pow(R(), 1.7) * 330; d.position.set(o.center.x + Math.cos(a) * q, o.ground, o.center.z + Math.sin(a) * q); d.rotation.y = R() * 6; d.scale.setScalar(.7 + R() * 1.5); d.updateMatrix(); im.setMatrixAt(i, d.matrix); } im.frustumCulled = false; g.add(im);
+  scene.add(g); return g;
 }
