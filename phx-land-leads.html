@@ -2170,7 +2170,8 @@ function buildView(T, box, a){
   const place = () => { st.ph = Math.min(1.75, Math.max(.05, st.ph)); st.r = Math.min(maxR, Math.max(4, st.r)); cam.position.set(st.tx + st.r * Math.sin(st.ph) * Math.sin(st.th), st.ty + st.r * Math.cos(st.ph), st.tz + st.r * Math.sin(st.ph) * Math.cos(st.th)); cam.lookAt(st.tx, st.ty, st.tz); if(golden) golden.visible = st.ph > 1.2; };
   const v = { setSun, setTex, gh, pads, bld: bg, box, apn, renderer, scene, st, views, maxR, q: 0, name: p3dCam[apn] ? null : PH ? 'photo' : 'house', photo };
   const PN = matchMedia('(pointer:coarse)').matches ? 40 : 128;
-  const refine = () => { v.q = 0; if(v.dead || !photo || v.busy) return; try{ if(photo.n === 0) photo.begin(renderer.domElement.width, renderer.domElement.height); const t0 = performance.now(); do photo.step(); while(photo.n < PN && performance.now() - t0 < 12); if(photo.n >= 6) photo.show(); if(photo.n < PN) v.q = requestAnimationFrame(refine); }catch(e){ console.warn('photo render', e); photo = null; v.req(); } };
+  const refine = () => { v.q = 0; if(v.dead || !photo || v.busy) return; try{ if(photo.n === 0) photo.begin(renderer.domElement.width, renderer.domElement.height); const t0 = performance.now(); do photo.step(); while(photo.n < PN && performance.now() - t0 < 12); if(photo.n >= 6) photo.show(); if(photo.n < PN) v.q = requestAnimationFrame(refine); else photo.free();   // picture is on the canvas: give the GPU memory back, several lots can be open at once
+ }catch(e){ console.warn('photo render', e); photo = null; v.req(); } };
   v.draw = () => { v.q = 0; if(v.busy) return; place(); renderer.render(scene, cam); if(photo){ clearTimeout(v.idle); v.idle = setTimeout(() => { if(v.dead || v.q || v.busy) return; photo.begin(renderer.domElement.width, renderer.domElement.height); v.q = requestAnimationFrame(refine); }, 180); } };
   v.req = () => { if(!v.q || photo){ cancelAnimationFrame(v.q); v.q = requestAnimationFrame(v.draw); } };
   v.shoot = async (W, H, n, tick) => {   // offline picture at any size, same view: Promise<Blob>
@@ -3558,21 +3559,34 @@ async function exportEncrypted(pass){
   a.href=URL.createObjectURL(new Blob([JSON.stringify({salt:b64(salt),iv:b64(iv),ct:b64(ct)})]));
   a.click();
 }
+// Never open a prompt() by itself: it freezes the whole page (3D view included) until answered. Without a saved passphrase a button is shown; one click unlocks contacts and owners.
+let typedPass = '';
+const savedPass = () => { try{ return localStorage.getItem('contactsPass') || typedPass; }catch(e){ return typedPass; } };
+function lockButton(msg){
+  let b = document.getElementById('unlock-btn');
+  if(!b){ const row = document.querySelector('.meta-row'); if(!row) return; b = document.createElement('button'); b.id = 'unlock-btn'; b.type = 'button'; b.className = 'mail-btn'; b.onclick = unlockAll; row.appendChild(b); }
+  b.textContent = msg || '🔒 Unlock contacts and owner names';
+}
+async function unlockAll(){
+  const pass = prompt('Passphrase for contacts and owner names:'); if(!pass) return;
+  typedPass = pass; const b = document.getElementById('unlock-btn'); if(b) b.remove();
+  await syncContacts(); await syncOwners();
+}
 async function syncContacts(){
   try{
     const r=await fetch(ENC_URL, {cache:'no-cache'}); if(!r.ok) return;
     const j=await r.json();
     if(Object.keys(loadContacts()).length && localStorage.getItem('contactsSig')===j.ct.slice(0,40)) return;   // already have this version
-    for(let tries=0;tries<3;tries++){
-      let pass=localStorage.getItem('contactsPass')||prompt('Passphrase to unlock synced skip-trace contacts (Cancel to skip):');
-      if(!pass) return;
+    {
+      const pass=savedPass();
+      if(!pass){ lockButton(); return; }
       try{
         const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:unb64(j.iv)},await encKey(pass,unb64(j.salt)),unb64(j.ct));
         localStorage.setItem('leadContacts',JSON.stringify({...loadContacts(),...JSON.parse(new TextDecoder().decode(pt))}));
         localStorage.setItem('contactsSig',j.ct.slice(0,40));
         localStorage.setItem('contactsPass',pass);
         refreshAll(); return;
-      }catch(e){ localStorage.removeItem('contactsPass'); }
+      }catch(e){ typedPass=''; localStorage.removeItem('contactsPass'); lockButton('🔒 Wrong passphrase, try again'); }
     }
   }catch(e){}
 }
@@ -3582,16 +3596,16 @@ async function syncOwners(){
   try{
     const r = await fetch('phx-land-leads/owners.enc.json', { cache: 'no-cache' }); if(!r.ok) return;
     const j = await r.json();
-    for(let tries = 0; tries < 3; tries++){
-      const pass = localStorage.getItem('contactsPass') || prompt('Passphrase to unlock owner names and addresses (Cancel to skip):');
-      if(!pass) return;
+    {
+      const pass = savedPass();
+      if(!pass){ if(!document.getElementById('unlock-btn')) lockButton(); return; }
       try{
         const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: unb64(j.iv) }, await encKey(pass, unb64(j.salt)), unb64(j.ct)), owners = JSON.parse(new TextDecoder().decode(pt));
         localStorage.setItem('contactsPass', pass);
         D.leads.forEach(l => { const o = owners[l.apn]; if(o) Object.assign(l, o); });
         D.leads = D.leads.filter(l => !/\b(PHOENIX CITY OF|CITY OF PHOENIX)\b/i.test(l.ownerName || ''));   // same city-owned filter as at load
         refreshAll(); return;   // refreshAll re-runs applyFilters
-      }catch(e){ localStorage.removeItem('contactsPass'); }
+      }catch(e){ typedPass = ''; localStorage.removeItem('contactsPass'); lockButton('🔒 Wrong passphrase, try again'); }
     }
   }catch(e){}
 }
