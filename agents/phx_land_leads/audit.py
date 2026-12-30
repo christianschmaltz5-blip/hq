@@ -5,6 +5,8 @@ import json, re, statistics
 from datetime import date, datetime
 from pathlib import Path
 
+from verdict import A   # cost assumptions only; the formula below stays independent
+
 HQ = Path(__file__).resolve().parents[2]
 d = json.loads(re.search(r"window.PHX_LAND_LEADS = (\{.*\});", (HQ / "phx-land-leads/data.js").read_text(), re.S).group(1))
 leads = [l for l in d["leads"] if l.get("verdict") and not l.get("stale")]
@@ -16,8 +18,8 @@ def yrs(s):
     except Exception: return None
 
 def residual(v):  # independent recompute of residual land from the documented formula
-    C = (325 * 3800 * 1.20 + 65000 + (v.get("hillsideSitePerLot") or 0)) * 1.15
-    return (v["salePsf"] * 3800 * (1 - .03 - .10) / 1.07 - C - 20000) / 1.01
+    C = (A["hard"][1] * 3800 * 1.20 + 65000 + (v.get("hillsideSitePerLot") or 0)) * 1.15
+    return (v["salePsf"] * 3800 * (1 - A["sell"] - .10) / 1.07 - C - 20000) / 1.01
 
 rows, problems = [], 0
 owners = {}

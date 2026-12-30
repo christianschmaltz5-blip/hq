@@ -17,6 +17,9 @@ FIXTURES = json.loads((Path(__file__).with_name("underwriting-fixtures.json")).r
 CLOUD_OVERRIDE = verdict.OVERRIDES["20338004C"]
 
 
+OLD_COSTS = dict(hard=(275, 325), sell=0.03)   # the hand-checked cases below were worked out at these; the live defaults are pinned in test_default_build_and_selling_costs
+
+
 def lead():
     return dict(apn="20338004C", landUseClass="residential", currentZoning="R1-10", landSf=145627,
                 parcelStatus="improved", defaultDemoCost=45000, floodKnown=True,
@@ -57,7 +60,7 @@ class EconomicsTests(unittest.TestCase):
 
     def test_underwrite_matches_split_fixture_and_signed_offer(self):
         parcel = lead()
-        with patch.object(verdict, "_esri_query") as network, patch.dict(verdict.A, soft=0.08, close=0, cont=0, hold=0, site=10_000, splits=True):   # the fixture predates the screen costs
+        with patch.object(verdict, "_esri_query") as network, patch.dict(verdict.A, **OLD_COSTS, soft=0.08, close=0, cont=0, hold=0, site=10_000, splits=True):   # the fixture predates the screen costs
             result = verdict.underwrite(parcel, fetch_comps=False)
         network.assert_not_called()
         self.assertEqual(result["strategy"], "4 homes")
@@ -72,20 +75,30 @@ class EconomicsTests(unittest.TestCase):
 
     def test_screen_costs_flip_the_thin_deal(self):
         # Same parcel with closing, 10% contingency, $20k hold and $65k site work: -$34,362 build/land loss plus 45k demo x 1.07.
-        with patch.object(verdict, "_esri_query"), patch.dict(verdict.A, soft=0.08, cont=0.10):   # fixture hand-checked at the old 8% soft / 10% contingency
+        with patch.object(verdict, "_esri_query"), patch.dict(verdict.A, **OLD_COSTS, soft=0.08, cont=0.10):   # fixture hand-checked at the old 8% soft / 10% contingency
             result = verdict.underwrite(lead(), fetch_comps=False)
         self.assertEqual((result["strategy"], result["label"], result["profit"]), ("1 custom home", "Pass", -82512))
 
     def test_luxury_scenarios_hand_checked(self):
-        # $600/sf: (600*3800*1.2 + 65000)*1.15 + 20000 = 3,238,500 before land; needPsf clears a 10% margin after 3% selling and 7% financing.
+        # $650/sf: (650*3800*1.2 + 65000)*1.15 + 20000 = 3,503,350 before land; needPsf clears a 10% margin after 5.5% selling and 7% financing.
         with patch.object(verdict, "_esri_query"):
             l = verdict.underwrite(lead(), fetch_comps=False)
         s = {x["hardPsf"]: x for x in l["luxury"]}
-        self.assertEqual(list(s), [450, 600, 750])
-        self.assertGreater(s[450]["profit"], s[600]["profit"])
-        self.assertGreater(s[600]["profit"], s[750]["profit"])
-        cost = ((600 * 3800 * 1.2 + 65_000 + l["hillsideSitePerLot"]) * 1.15 + l["land"] * 1.01 + 20_000 + 45_000) * 1.07   # + the fixture parcel's 45k demolition
-        self.assertAlmostEqual(s[600]["needPsf"], cost / (3800 * (1 - .03 - .10)), delta=2)
+        self.assertEqual(list(s), [400, 650, 800])
+        self.assertGreater(s[400]["profit"], s[650]["profit"])
+        self.assertGreater(s[650]["profit"], s[800]["profit"])
+        cost = ((650 * 3800 * 1.2 + 65_000 + l["hillsideSitePerLot"]) * 1.15 + l["land"] * 1.01 + 20_000 + 45_000) * 1.07   # + the fixture parcel's 45k demolition
+        self.assertAlmostEqual(s[650]["needPsf"], cost / (3800 * (1 - .055 - .10)), delta=2)
+
+    def test_default_build_and_selling_costs(self):
+        self.assertEqual((verdict.A["hard"], verdict.A["sell"]), ((400, 500), 0.055))
+        page = (Path(__file__).resolve().parents[1] / "phx-land-leads.html").read_text()   # the page must use the same numbers
+        self.assertIn("SCREEN_BUILD = 500, SCREEN_BUILD_LOW = 400, SCREEN_SELL = 0.055", page)
+        self.assertIn('id="hcHard" type="number" value="500"', page)
+        self.assertIn('id="hcSell" type="number" value="5.5"', page)
+        # 8540 E Double Eagle at its $804/sf median: 3,055,200 x .945 - ((500 x 3,800 x 1.2 + 90,000) x 1.15 + 399,863 x 1.01 + 20,000) x 1.07
+        e = verdict.home_econ(dict(sf=3800, hard=500, soft=.2, site=90000, cont=.15, close=.01, hold=20000, fin=.07, sell=.055, land=399863, n=1, psf=804, haircut=.8, splitCost=0))
+        self.assertAlmostEqual(e["profit"], 2887164 - 3369804, delta=100)
 
     def test_default_soft_and_contingency_are_luxury(self):
         self.assertEqual((verdict.A["soft"], verdict.A["cont"]), (0.20, 0.15))
@@ -157,6 +170,7 @@ class ReviewRegressionTests(unittest.TestCase):
                 parcel["houseComps"].update(psf=case["psf"],n=case["n"])
                 self.assertEqual(verdict.underwrite(parcel,fetch_comps=False)["risk"],case["risk"])
 
+    @patch.dict(verdict.A, **OLD_COSTS)
     def test_median_stress_does_not_change_primary_verdict(self):
         parcel=lead(); parcel["houseComps"].update(psf=700,medPsf=300)
         result=verdict.underwrite(parcel,fetch_comps=False)
@@ -291,6 +305,7 @@ class AreaAverageLandTests(unittest.TestCase):
 
 
 class ResidualLandTests(unittest.TestCase):
+    @patch.dict(verdict.A, **OLD_COSTS)
     def test_larry_hughes_scored_on_residual_not_guessed_land(self):
         """APN 21911390: 5.18 ac R1-190 hillside, comps $726 psf, land comps unreliable (median $725K), assessed $411,200, area avg $455,169/ac."""
         l = dict(lead(), apn="21911390", currentZoning="R1-190 (HD/HC)", landSf=225768, landAcres=5.183, parcelStatus="vacant", defaultDemoCost=None,
@@ -480,7 +495,7 @@ class LotSplitSwitchTests(unittest.TestCase):
                 parcel = {**lead(), "landSf": case["lead"]["landSf"], "currentZoning": case["lead"]["currentZoning"]}
                 parcel["houseComps"] = {**parcel["houseComps"], "psf": case["lead"]["psf"]}
                 parcel["valuation"] = {"mostLikelyValue": case["lead"]["land"]}
-                with patch.dict(verdict.A, soft=0.08, close=0, cont=0, hold=0, site=10_000, hard=(275, 325), splits=mode == "on"), \
+                with patch.dict(verdict.A, soft=0.08, close=0, cont=0, hold=0, site=10_000, **OLD_COSTS, splits=mode == "on"), \
                         patch.dict(verdict.OVERRIDES, clear=True):
                     result = verdict.underwrite(parcel, fetch_comps=False)
                 want = case["expected"][mode]

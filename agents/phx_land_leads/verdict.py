@@ -3,7 +3,7 @@
 
 home_econ and supportable_land mirror the page's homeEcon/supportableLand.
 Call underwrite(lead, fetch_comps=False) to recalculate stored data offline.
-Build cost and site work remain placeholders until real bids are available.
+Build cost (published 2026 builder ranges, not bids) and site work remain placeholders until real bids are available.
 """
 import argparse
 import hashlib
@@ -24,7 +24,7 @@ def _parse_num(value):
     except (ValueError, TypeError):
         return 0
 
-A = dict(sf=HOUSE_COMP_POLICY["planSf"], hard=(275, 325), luxury_hard=(450, 600, 750), soft=0.20, site=65_000, fin=0.07, sell=0.03, close=0.01, cont=0.15, hold=20_000,
+A = dict(sf=HOUSE_COMP_POLICY["planSf"], hard=(400, 500), luxury_hard=(400, 650, 800), soft=0.20, site=65_000, fin=0.07, sell=0.055, close=0.01, cont=0.15, hold=20_000,
          adu=dict(n=0, sf=800, hard=350, site=15_000, value=0),
          split_cost=25_000, haircut=0.8, min_lot=14_375, usable=0.85, good=0.10, maybe=0.05,
          splits=False)   # ONE house per lot by default; --splits opts in to pricing lot splits (also changes assumptionsVersion)
@@ -359,7 +359,7 @@ def underwrite(l, *, fetch_comps=True, overrides=None, area_per_acre=None):
             label = verdict_label(best["profit"], best["margin"], cheap["margin"], risk)
             if (not l.get("currentZoning") or not land_ok) and label == "Good":
                 label = "Maybe"
-    # Luxury cost scenarios (info only: label and score stay on the spec screen). One custom home; needPsf = sale $/sf that clears the target margin at this land price.
+    # Other build-cost scenarios (info only: label and score stay on the A['hard'] screen). One custom home; needPsf = sale $/sf that clears the target margin at this land price.
     luxury = []
     for h in A["luxury_hard"]:
         e = home_econ(inputs(1, h))
@@ -377,8 +377,8 @@ def underwrite(l, *, fetch_comps=True, overrides=None, area_per_acre=None):
                 hillsideSitePerLot=hill, slopePct=slope_pct(l) or None,
                 usableAcres=round(acres * share, 2) if acres else None,
                 strategy=f"{best['n']} homes" if best["n"] > 1 else "1 custom home", land=round(land),
-                finished=round(best["finished"]), profit=round(best["profit"]), marginPct=round(m * 100), marginPctAt275=round(cheap["margin"] * 100),
-                profitAt275=round(cheap["profit"]), usableShare=round(usable_share(l), 3), needsCivil=needs_civil(l),
+                finished=round(best["finished"]), profit=round(best["profit"]), marginPct=round(m * 100), marginPctAtLow=round(cheap["margin"] * 100),
+                profitAtLow=round(cheap["profit"]), usableShare=round(usable_share(l), 3), needsCivil=needs_civil(l),
                 landPerBuildableAcre=round(land / (l["landAcres"] * usable_share(l))) if l.get("landAcres") and usable_share(l) < 1 else None, salePsf=hc["psf"], risk=risk, medianStress=stress, luxury=luxury, capacityConfirmed=False,
                 supportableOffer=round(offer), offerHomes=offer_n, offerTargetMargin=A["good"], offerHardPsf=A["hard"][1],
                 compSource=hc["source"], compSourceUrl=hc["sourceUrl"], compRetrievedAt=hc["retrievedAt"],
@@ -466,7 +466,7 @@ def recalculate_data(data, *, cached=False):
     for lead in data["leads"]:
         lead["verdict"] = underwrite(lead, fetch_comps=not cached, area_per_acre=areas)
         rescore(lead)
-    data["leads"].sort(key=lambda l: (not l.get("verdict"), -l["score"]))   # no-verdict leads (neutral score) after every scored lead
+    data["leads"].sort(key=lambda l: (not l.get("verdict"), -l["score"], -((l.get("verdict") or {}).get("profit") or 0)))   # no-verdict leads after every scored lead; equal scores (e.g. all 0) rank by smallest loss
     stamp_owner_clusters(data["leads"])
     data["lotSplits"] = A["splits"]   # the page refuses stored verdicts whose mode differs from its switch
     data["assumptionsVersion"] = hashlib.sha1(json.dumps(A, sort_keys=True).encode()).hexdigest()[:8]   # changes whenever the cost assumptions do

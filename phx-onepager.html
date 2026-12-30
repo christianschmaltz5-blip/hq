@@ -45,9 +45,9 @@ const l = ((window.PHX_LAND_LEADS || {}).leads || []).find(x => x.apn === apn);
 const out = document.getElementById('out');
 const eligible = l => {
   const comps = l && l.houseComps && l.houseComps.comps || [], v = l && l.verdict;   // same gate as the dashboard link: a real (not area-average) land basis and a trusted valuation
-  // Keep in sync with onePagerLink() in phx-land-leads.html: positive supportable offer, land credit >= 50% of land value at a $400/sf build, no loss under combined stress (median price, +$75/sf build, 50% land credit).
-  const resid = v && v.supportableOffer - (400 - 325) * 3800 * 1.08 * 1.1 * (v.offerHomes || 1);
-  return !(!l || comps.length < 3 || !v || v.preliminary || !(v.land > 0) || !Number.isFinite(v.land) || !Number.isFinite(v.supportableOffer) || !(v.supportableOffer > 0) || !(resid >= .5 * v.land) || !v.medianStress || !Number.isFinite(v.medianStress.profit) || !((v.medianStress.profit - 75 * 3800 * 1.08 * 1.1 * (v.medianStress.homes || v.offerHomes || 1) * 1.07 + .5 * v.land * 1.07) >= 0) || l.stale || l.inFloodplain || (l.valuation || {}).unreliable);
+  // Keep in sync with onePagerLink() in phx-land-leads.html: positive supportable offer, land credit >= 50% of land value at the $500/sf screen build, no loss under combined stress (median price, 50% land credit).
+  const resid = v && v.supportableOffer;
+  return !(!l || comps.length < 3 || !v || v.preliminary || !(v.land > 0) || !Number.isFinite(v.land) || !Number.isFinite(v.supportableOffer) || !(v.supportableOffer > 0) || !(resid >= .5 * v.land) || !v.medianStress || !Number.isFinite(v.medianStress.profit) || !((v.medianStress.profit + .5 * v.land * 1.07) >= 0) || l.stale || l.inFloodplain || (l.valuation || {}).unreliable);
 };
 function pagesFor(l, k) {
   const comps = l.houseComps.comps;

@@ -52,7 +52,7 @@ function approximately(actual, expected, label) {
 }
 
 function pureContext() {
-  const context = vm.createContext({ slopeStore: {}, renderClosest() {}, luxuryHtml: () => '',});
+  const context = vm.createContext({ slopeStore: {}, SCREEN_BUILD: 325, SCREEN_BUILD_LOW: 275, SCREEN_SELL: 0.03, renderClosest() {}, luxuryHtml: () => '',});
   vm.runInContext(declaration('homeEcon') + '\n' + declaration('supportableLand'), context);
   return context;
 }
@@ -107,7 +107,7 @@ function calculatorContext(fixture, leads = [], splits = true) {
   };
   const stored = new Map();
   let refreshCount = 0;
-  const context = vm.createContext({ slopeStore: {}, renderClosest() {}, luxuryHtml: () => '',
+  const context = vm.createContext({ slopeStore: {}, SCREEN_BUILD: 325, SCREEN_BUILD_LOW: 275, SCREEN_SELL: 0.03, renderClosest() {}, luxuryHtml: () => '',
     document: { getElementById },
     window: {},
     localStorage: {
@@ -183,7 +183,7 @@ test('screen costs (closing, contingency, hold) are hand-checked and keep the of
 });
 
 test('lots mode: site work and NAOS add to lot dev cost and carry soft cost and contingency', () => {
-  const context = vm.createContext({ slopeStore: {}, renderClosest() {}, luxuryHtml: () => '',});
+  const context = vm.createContext({ slopeStore: {}, SCREEN_BUILD: 325, SCREEN_BUILD_LOW: 275, SCREEN_SELL: 0.03, renderClosest() {}, luxuryHtml: () => '',});
   vm.runInContext(declaration('calcSubdivision'), context);
   const r = context.calcSubdivision({ askingPrice: 1000000, lots: 4, costPerLot: 65000, siteDrive: 60000, naosCost: 0, softPct: 0.08, contPct: 0.10, lotSalePrice: 300000, sellingCostPct: 0.07 });
   approximately(r.lotDevCost, 320000, 'lot dev cost');          // 4 x 65,000 + 60,000
@@ -192,7 +192,7 @@ test('lots mode: site work and NAOS add to lot dev cost and carry soft cost and 
 });
 
 test('sale loan is the lower of LTC and LTV', () => {
-  const context = vm.createContext({ slopeStore: {}, renderClosest() {}, luxuryHtml: () => '',});
+  const context = vm.createContext({ slopeStore: {}, SCREEN_BUILD: 325, SCREEN_BUILD_LOW: 275, SCREEN_SELL: 0.03, renderClosest() {}, luxuryHtml: () => '',});
   vm.runInContext(declaration('calcSale'), context);
   const s = { askingPrice: 500000, hard1: 1000000, contPct: 0, ltcPct: 0.65, ltvPct: 0.70, salePrice: 1000000 };
   const lo = context.calcSale(s);   // LTC 650,000 vs LTV 700,000: LTC binds
@@ -476,7 +476,7 @@ test('saved run target cannot override the current badge target', () => {
 
 function gisContext(response) {
   let calls = 0;
-  const context = vm.createContext({ slopeStore: {}, renderClosest() {}, luxuryHtml: () => '',
+  const context = vm.createContext({ slopeStore: {}, SCREEN_BUILD: 325, SCREEN_BUILD_LOW: 275, SCREEN_SELL: 0.03, renderClosest() {}, luxuryHtml: () => '',
     URLSearchParams, AbortSignal,
     fetch: async (url, options) => { calls++; return typeof response === 'function' ? response(calls, url, options) : response; },
     esc: value => String(value ?? ''),
@@ -797,7 +797,7 @@ test('unusable cached comps show refresh notes and escaped stored and lookup GIS
 });
 
 test('one-pager combined stress rejects lead 21668446 and missing medians', () => {
-  const context = vm.createContext({ slopeStore: {}, renderClosest() {}, luxuryHtml: () => '', ONEPAGER_BUILD_PSF: 400, ONEPAGER_MIN_LAND_SHARE: 0.5 });
+  const context = vm.createContext({ slopeStore: {}, SCREEN_BUILD: 325, SCREEN_BUILD_LOW: 275, SCREEN_SELL: 0.03, renderClosest() {}, luxuryHtml: () => '', ONEPAGER_BUILD_PSF: 400, ONEPAGER_MIN_LAND_SHARE: 0.5 });
   vm.runInContext(declaration('onePagerStress'), context);
   const v = { land: 232168, offerHomes: 1, medianStress: { profit: 42448, homes: 1 } };
   assert.equal(Math.round(context.onePagerStress(v)), -254173)   // 42,448 - 75x3,800x1.20x1.15x1.07 + 0.5x232,168x1.07;

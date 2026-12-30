@@ -3,15 +3,15 @@
 
 | Score | Lot | Label | Risk | Flags |
 |---|---|---|---|---|
-| 100 | 8550 E Dog Leg Dr | Maybe | High | High risk |
-| 98 |  | Good | Medium | clean |
-| 97 | 14415 E Shadow Canyon Dr | Good | Medium | clean |
-| 97 | 14517 E Shadow Canyon Dr | Good | Medium | clean |
-| 95 | 14531 E Gecko Ct | Good | Medium | clean |
-| 95 | 8708 E No More Rd | Good | Medium | clean |
-| 95 | 8540 E Double Eagle Dr | Good | Medium | clean |
-| 94 |  | Maybe | High | High risk |
-| 91 | 14207 E White Wing Ct | Good | Medium | clean |
-| 91 | 14626 N Deer Trail Ct | Good | Medium | clean |
+| 0 |  | Pass | Medium | same owner as another top-10 lot |
+| 0 | 8550 E Dog Leg Dr | Pass | High | High risk, same owner as another top-10 lot |
+| 0 |  | Pass | Medium | same owner as another top-10 lot |
+| 0 | 8540 E Double Eagle Dr | Pass | Medium | same owner as another top-10 lot |
+| 0 | 8708 E No More Rd | Pass | Medium | same owner as another top-10 lot |
+| 0 | 8416 E Serene St | Pass | Medium | bought 04/01/2026, same owner as another top-10 lot |
+| 0 | 14626 N Deer Trail Ct | Pass | Medium | same owner as another top-10 lot |
+| 0 |  | Pass | High | High risk, same owner as another top-10 lot |
+| 0 | 8434 | Pass | Medium | same owner as another top-10 lot |
+| 0 |  | Pass | Medium | same owner as another top-10 lot |
 
 Assessed-to-market factor: using 1.4; recent vacant sales imply 2.05 (n=351) - DRIFT, revisit ASSESSED_TO_MARKET
