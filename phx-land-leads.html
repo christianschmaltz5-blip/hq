@@ -27,7 +27,9 @@
     const s = document.createElement('script'); s.textContent = document.getElementById('mainJs').textContent; document.body.appendChild(s);
     performance.mark('main-ran'); window.__phxBootMs = Math.round(performance.now() - t0);
   }
-  Promise.all([Promise.all([add('phx-land-leads/slim.js'), ready]).then(preview), add('phx-land-leads/data.js'), add('phx-land-leads/landscape.js'), add('phx-land-leads/houses.js'), add('https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js'), ready
+  // slim.js is tiny and always fresh; its stamp names the data version, so a saved copy of data.js is only reused when it is the current one
+  const slim = add('phx-land-leads/slim.js'), data = slim.then(() => add('phx-land-leads/data.js?v=' + encodeURIComponent((window.PHX_SLIM || {}).underwrittenAt || '')));
+  Promise.all([Promise.all([slim, ready]).then(preview), data, add('phx-land-leads/landscape.js'), add('phx-land-leads/houses.js'), add('https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js'), ready
   ]).then(boot);
 })();
 </script>
