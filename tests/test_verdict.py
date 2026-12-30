@@ -90,6 +90,17 @@ class EconomicsTests(unittest.TestCase):
         cost = ((650 * 3800 * 1.2 + 65_000 + l["hillsideSitePerLot"]) * 1.15 + l["land"] * 1.01 + 20_000 + 45_000) * 1.07   # + the fixture parcel's 45k demolition
         self.assertAlmostEqual(s[650]["needPsf"], cost / (3800 * (1 - .055 - .10)), delta=2)
 
+    def test_max_build_is_the_exact_cost_limit(self):
+        with patch.object(verdict, "_esri_query"):
+            l = lead(); l.update(parcelStatus="vacant"); v = verdict.underwrite(l, fetch_comps=False)
+        x = dict(sf=3800, soft=.2, site=65000 + v["hillsideSitePerLot"], cont=.15, close=.01, hold=20000, fin=.07, sell=.055, land=v["land"], n=1, psf=v["maxBuildSalePsf"], haircut=.8, splitCost=0)
+        self.assertAlmostEqual(verdict.home_econ({**x, "hard": verdict.max_build(x, .10)})["margin"], .10, places=9)
+        self.assertAlmostEqual(verdict.home_econ({**x, "hard": verdict.max_build(x, 0)})["profit"], 0, places=4)
+        self.assertEqual(v["maxBuildPsf"], round(verdict.max_build(x, .10)))
+        self.assertEqual(verdict.comps_score({**v, "maxBuildPsf": 350}), 70)   # 350 / 500
+        self.assertEqual(verdict.comps_score({**v, "maxBuildPsf": -20}), 0)
+        self.assertEqual(verdict.comps_score({**v, "maxBuildPsf": 700}), 100)
+
     def test_default_build_and_selling_costs(self):
         self.assertEqual((verdict.A["hard"], verdict.A["sell"]), ((400, 500), 0.055))
         page = (Path(__file__).resolve().parents[1] / "phx-land-leads.html").read_text()   # the page must use the same numbers
@@ -323,7 +334,7 @@ class ResidualLandTests(unittest.TestCase):
         self.assertEqual(v["medianStress"]["residualLand"], -32090)   # (609*3800*.87/1.07 - 1,894,050 - 20,000)/1.01
         verdict.rescore(l := {"signalScore": 61, "verdict": v})
         self.assertTrue(v["stressFlips"])                         # median-psf stress flips Pass: risk flag only, base ratio vs capped area average sets the score
-        self.assertEqual((l["compsScore"], l["score"]), (6, 6))  # avg ratio 0.215 = (325,828/682,754 + -32,090/682,754)/2 on the curve; owner signals add nothing
+        self.assertEqual((l["compsScore"], l["score"]), (64, 64))  # affordable build at the $609 median = 64% of the $325/sf these old costs screen at; owner signals add nothing
 
     def test_hillside_cost_from_stored_slope(self):
         self.assertEqual([verdict.hillside_site({"esl": dict(slopePct=s)}) for s in (5, 12, 17, 22, 30)], [0, 25_000, 60_000, 100_000, 150_000])

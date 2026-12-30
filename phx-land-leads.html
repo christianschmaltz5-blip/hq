@@ -296,7 +296,7 @@
           <input type="checkbox" id="showGood"> <label for="showGood" style="font-size:12.5px; color:var(--text-soft); align-self:center;">Show leads I tagged "Good house"</label>
           <input type="checkbox" id="estateOnly"> <label for="estateOnly" style="font-size:12.5px; color:var(--text-soft); align-self:center;">Estate-owned only</label>
           <input type="checkbox" id="pencilOnly"> <label for="pencilOnly" style="font-size:12.5px; color:var(--text-soft); align-self:center;" title="Land at the county comps value, sale price from nearby house sales, costs from the Custom Home Calculator">💰 Only leads that hit my profit target</label>
-          <input type="checkbox" id="showZeros"> <label for="showZeros" style="font-size:12.5px; color:var(--text-soft); align-self:center;" title="Hidden by default: Pass leads that score 0 (they lose money even at a free-land price). Good and Maybe leads are never hidden.">Show score-0 Pass leads</label>
+          <input type="checkbox" id="showZeros"> <label for="showZeros" style="font-size:12.5px; color:var(--text-soft); align-self:center;" title="Hidden by default: Pass leads that score 0 (no build cost works there). Good and Maybe leads are never hidden.">Show score-0 Pass leads</label>
           <input type="checkbox" id="lookalike"> <label for="lookalike" style="font-size:12.5px; color:var(--text-soft); align-self:center;" title="Like the top lead: vacant, 0.5-3 acres, single-family zoning, not floodplain, owner can sell, nearby sales at or above the $/sf cutoff">🎯 Lookalikes of the top lead, comps ≥ $</label><input class="filter-input" id="lookPsf" type="number" value="700" style="width:70px;" title="Nearby sale price per sf cutoff">
           <input type="checkbox" id="hideFlood"> <label for="hideFlood" style="font-size:12.5px; color:var(--text-soft); align-self:center;">Hide floodplain-constrained</label>
         </div>
@@ -363,6 +363,16 @@
         </div>
       </div>
 
+      <div class="card" id="closest-card" style="border:2px solid #8f6418; background:#fffdf5;">
+        <div class="card-head">
+          <h2>🏗 Max build cost</h2>
+          <span class="card-sub">The most you can pay a builder per sq ft on each lot and still make 10%, at the <b>median</b> nearby sale. Get a bid under that number and the lot works on paper. Only vacant lots with real land comps, no mapped floodplain and no High risk rating. Builder bids and asking prices still need checking.</span>
+        </div>
+        <div class="filter-row" id="opt-costs" style="align-items:flex-end;"></div>
+        <div class="card-sub" id="closest-summary" style="margin:6px 0;"></div>
+        <div style="overflow-x:auto;"><table class="comps-table" id="closest-table"></table></div>
+      </div>
+
       <div class="card" id="top-profit" style="border:2px solid #b8860b; background:#fffaf0;">
         <div class="card-head">
           <h2>📈 Top Profit Opportunities</h2>
@@ -370,14 +380,6 @@
         </div>
         <div class="card-sub" id="tp-summary" style="margin:6px 0;"></div>
         <div style="overflow-x:auto;"><table class="comps-table" id="tp-table"></table></div>
-      </div>
-
-      <div class="card" id="closest-card" style="border:2px solid #8f6418; background:#fffdf5;">
-        <div class="card-head">
-          <h2>🎯 Closest to working</h2>
-          <span class="card-sub">Leads the screen marks <b>Pass</b>, ranked by how near they are to penciling. <b>Land must cost</b> = the most the numbers support, as a share of the market land price (100% = works at asking). A lead at 62% would work if you could buy it for about 38% less. Uses the screen defaults ($500/sf build, 5.5% selling, 20% soft, 15% contingency), not the calculator. Not an appraisal.</span>
-        </div>
-        <div style="overflow-x:auto;"><table class="comps-table" id="closest-table"></table></div>
       </div>
 
       <div class="card" id="max-offer" style="border:2px solid #3f7a57; background:#f6fbf8;">
@@ -679,6 +681,10 @@ const slopeStore = {}, slopeReq = {};   // apn -> stored record or null (no file
 const SCREEN = { close: 0.01, cont: 0.15, hold: 20000 };
 // Mirror A['hard'] and A['sell'] in verdict.py: base and low build $/sf (from published 2026 builder ranges, not bids) and selling cost.
 const SCREEN_BUILD = 500, SCREEN_BUILD_LOW = 400, SCREEN_SELL = 0.055;
+// Three house types tested on every lot. Build $/sf are planning figures from published 2026 builder ranges (Jematell Homes: semi-custom $200-350, custom $250-500, luxury $600-900+), NOT bids; editable on the page.
+// A simple home is priced at the median nearby sale; custom and luxury at the 2nd-highest (the site's usual price). Stored sales only cover 2,850-4,750 sf homes, so no option is smaller than 3,000 sf.
+const HOUSE_OPTIONS = [{ k: 'simple', name: 'Simple', sf: 3000, cost: 350, top: false }, { k: 'custom', name: 'Custom', sf: 3800, cost: SCREEN_BUILD, top: true }, { k: 'luxury', name: 'Luxury', sf: 4500, cost: 750, top: true }];
+const money0 = n => (n < 0 ? '−$' : '$') + Math.abs(Math.round(n)).toLocaleString(), psf0 = n => n > 0 ? '$' + Math.round(n).toLocaleString() + '/sf' : 'none';
 const SUBDIVISION_DEFAULTS = {
   costPerLot: 65000, lotSalePrice: 130000, sellingCostPct: 0.07, holdYears: 2,
   softPct: 0.08, contPct: 0.10, ltcPct: 0.65, constrRate: 0.075, landClosePct: 0.01, taxPct: 0.007,   // placeholders, not bids
@@ -1458,7 +1464,7 @@ function leadCard(lead, idx){
         <div class="lead-sub">${onePagerLink(lead)}APN ${esc(lead.apn)} · ${esc(lead.landAcres)} ac · Zoned ${esc(lead.currentZoning)||'—'}${lead.landUseClass ? ` (county use: ${lead.landUseClass === 'commercial' ? '🏢 commercial' : lead.landUseClass === 'industrial' ? '🏭 industrial' : '🏠 residential'}${lead.landUseClass === 'residential' && /^(C-?\d|CP|CMX|PCD|NC|A-[12]|IND)/i.test((lead.currentZoning || '').trim()) ? ' ⚠ zoning is commercial' : ''})` : ''} · Owner: ${esc(lead.ownerName)||'—'} · ${esc(dealTypeLabel)}</div>
       </div>
       <div style="display:flex;flex-direction:column;align-items:flex-end;gap:8px;" onclick="event.stopPropagation()">
-        <div class="lead-score">${isHot?'<span class="hot-flag">🔥</span>':''}<span class="score-badge ${scoreClass(lead.score)}">${lead.score}</span> ${xBtn(lead.apn)}</div>
+        <div class="lead-score">${isHot?'<span class="hot-flag">🔥</span>':''}<span class="score-badge ${scoreClass(lead.score)}" title="Share of a $${SCREEN_BUILD}/sf build this lot can afford at 10% profit. 100 = works at that cost.">${lead.score}</span> ${xBtn(lead.apn)}</div>
         ${otChips(lead)}
         <textarea data-note-apn="${esc(lead.apn)}" placeholder="Notes…" style="width:230px;height:62px;padding:6px 8px;border:1px solid var(--card-border);border-radius:8px;font:inherit;font-size:12.5px;resize:vertical;background:#fff;" oninput="saveNote('${esc(lead.apn)}', ${idx}, this.value)">${esc(loadNotes()[lead.apn] || '')}</textarea>
       </div>
@@ -2229,7 +2235,7 @@ function plan3d(lead, ring, ctx, lots, redraw){
 }
 async function reelHero(){
   const el = document.getElementById('reel-hero');
-  const lead = (D.leads || []).filter(l => !isDiscarded(l.apn) && !l.stale && l.verdict && l.parcelStatus === 'vacant').sort((a, b) => ({ Good: 0, Maybe: 1, Pass: 2 }[a.verdict.label] - { Good: 0, Maybe: 1, Pass: 2 }[b.verdict.label]) || b.score - a.score || b.verdict.profit - a.verdict.profit)[0];   // best Good lead; with none, the lot closest to working
+  const lead = (D.leads || []).filter(l => !isDiscarded(l.apn) && !l.stale && l.verdict && l.parcelStatus === 'vacant').sort((a, b) => ({ Good: 0, Maybe: 1, Pass: 2 }[a.verdict.label] - { Good: 0, Maybe: 1, Pass: 2 }[b.verdict.label]) || (b.verdict.maxBuildPsf || 0) - (a.verdict.maxBuildPsf || 0) || b.score - a.score)[0];   // best Good lead; with none, the lot closest to working
   if(!lead) return;
   const title = `<h2>3D Site Plans + Costs</h2><div style="font-weight:700;margin-bottom:4px;">${esc(String(lead.address || lead.apn).split(/\s{2,}/)[0])} <span class="pill3d">${lead.verdict.label === 'Good' ? 'GOOD screen' : 'Closest to working'}</span></div>`;
   el.style.display = '';
@@ -2434,7 +2440,7 @@ function whyHtml(lead, zn, estA, estZ){
   else if(lead.ownership && lead.ownership.yearsHeld != null && lead.ownership.yearsHeld < 2 && lead.salePrice){ concern = `Bought recently (${lead.ownership.yearsHeld.toFixed(1)} years ago for ${money(lead.salePrice)}): the owner may expect a profit`; next = 'Open with the partnership pitch and ask what they plan to do with it.'; }
   else if(estA != null && estZ != null && estA > estZ){ concern = `The acreage-based lot count (${estA}) is higher than the zoning-minimum estimate (${estZ}); the difference is not confirmed`; next = 'Ask Planning &amp; Development how many lots this parcel could be divided into.'; }
   else { concern = 'Access, utilities and terrain have not been checked'; next = 'Check street access and utilities, then call the owner.'; }
-  const mix = lead.compsScore != null ? `<div>Comps ${lead.compsScore}/100 (80%) · signals ${Math.max(0, Math.min(100, lead.signalScore))}/100 (20%)</div>` : '';
+  const mix = lead.compsScore != null ? `<div>Score = how much of a $${SCREEN_BUILD}/sf build this lot can afford at 10% profit (100 = all of it)${lead.ownerPenalty ? `, ${lead.ownerPenalty} for the owner` : ''}.</div>` : '';
   return `<div><b>Why this lead:</b> ${bits.join(' · ')}${why ? ' — ' + why : ''}</div>${mix}<div><b>Biggest concern:</b> ${concern}</div><div><b>Next step:</b> ${next}</div><div class="pm-why">Automated read of the data above. Not verified.</div>`;
 }
 // ── Print / save one lead as a PDF: hide everything else on the page, print, restore ──
@@ -2715,7 +2721,7 @@ function openLeadScenario(apn){
   if(calc) calc.scrollIntoView({behavior:'smooth', block:'start'});
 }
 
-const byRank = (a, b) => !!b.verdict - !!a.verdict || b.score - a.score;   // leads with no verdict (no nearby sales) carry a neutral score: they go after every scored lead
+const byRank = (a, b) => !!b.verdict - !!a.verdict || b.score - a.score || ((b.verdict || {}).maxBuildPsf || 0) - ((a.verdict || {}).maxBuildPsf || 0);   // leads with no verdict (no nearby sales) carry a neutral score: they go after every scored lead
 function applyFilters(){
   const type = document.getElementById('typeFilter').value;
   const landUse = document.getElementById('landUseFilter').value;
@@ -3241,7 +3247,7 @@ function profitLine(l){
   }
   const alt = p.n > 1 && Math.abs((parseFloat(document.getElementById('moSplitHaircut').value) || 0) - 80) > 0.5 ? profitFor(l, 0, 0, { haircut: 0.8 }) : null;   // display only: split homes at 80% (the AGENTS.md figure)
   const altNote = alt ? ` · <span title="Display only: split homes valued at 80% instead of the page's split factor.">at 80% split value: ${m(alt.profit)} (${(alt.margin * 100).toFixed(0)}%)</span>` : '';
-  return `<div class="lead-sub" data-profit-apn="${esc(l.apn)}" style="padding:0 16px 8px;" onclick="event.stopPropagation()">${badge}📈 <b>${p.strategy}</b> · land ~${m(p.land)} · finished ~${m(p.finished)} · profit <b style="color:${p.profit > 0 ? '#2f6b47' : '#b03a3a'};">${m(p.profit)}</b> (${(p.margin * 100).toFixed(0)}%)${altNote}${luxuryHtml(l, m)}${typeof slopeProfitHtml === 'function' ? slopeProfitHtml(l, m) : ''}${needsCivil(l) ? ` · <b style="color:#b03a3a;" title="Estimate${isHD(l) ? ' (indicative: HD-era approvals may govern)' : ''}: ESL slope ${num1((l.esl||{}).slopePct)}%, NAOS-usable ${Math.round(usableShare(l)*100)}% of the parcel. Flagged at slope >= 15% or usable < 50%. Not modeled: surveyed topo, Sec. 6.1060 reductions.">steep / limited usable area: needs geotech/civil before offer (est.)</b>${usableShare(l) < 1 ? ` · land ${m(p.land / (l.landAcres * usableShare(l)))}/buildable ac (est.)` : ''}` : ''} · risk ${p.risk}${selectedComps(l).fellBack ? ' · ⚠ FALLBACK comps' : ''}${runNote}${[l.landCompLookup,l.newBuildLookup].filter(x => x && x.error).map(x => `<div>Lookup error: ${esc(x.error)} · attempted ${esc(x.retrievedAt || 'unknown')}</div>`).join('')}${compSensitivityHtml(l)}${landBasis(l).areaAvg ? '<div><b>' + esc(landBasis(l).areaAvg.landBasisNote) + '</b> (guess, not a land comp; risk forced High)</div>' : ''}${landBasis(l).override ? '<div style="margin-top:6px;">' + priceBasisHtml(l) + '</div>' : ''}</div>`;
+  return `<div class="lead-sub" data-profit-apn="${esc(l.apn)}" style="padding:0 16px 8px;" onclick="event.stopPropagation()">${typeof buildLimitHtml === 'function' ? buildLimitHtml(l) : ''}${badge}📈 <b>${p.strategy}</b> · land ~${m(p.land)} · finished ~${m(p.finished)} · profit <b style="color:${p.profit > 0 ? '#2f6b47' : '#b03a3a'};">${m(p.profit)}</b> (${(p.margin * 100).toFixed(0)}%)${altNote}${luxuryHtml(l, m)}${typeof slopeProfitHtml === 'function' ? slopeProfitHtml(l, m) : ''}${needsCivil(l) ? ` · <b style="color:#b03a3a;" title="Estimate${isHD(l) ? ' (indicative: HD-era approvals may govern)' : ''}: ESL slope ${num1((l.esl||{}).slopePct)}%, NAOS-usable ${Math.round(usableShare(l)*100)}% of the parcel. Flagged at slope >= 15% or usable < 50%. Not modeled: surveyed topo, Sec. 6.1060 reductions.">steep / limited usable area: needs geotech/civil before offer (est.)</b>${usableShare(l) < 1 ? ` · land ${m(p.land / (l.landAcres * usableShare(l)))}/buildable ac (est.)` : ''}` : ''} · risk ${p.risk}${selectedComps(l).fellBack ? ' · ⚠ FALLBACK comps' : ''}${runNote}${[l.landCompLookup,l.newBuildLookup].filter(x => x && x.error).map(x => `<div>Lookup error: ${esc(x.error)} · attempted ${esc(x.retrievedAt || 'unknown')}</div>`).join('')}${compSensitivityHtml(l)}${landBasis(l).areaAvg ? '<div><b>' + esc(landBasis(l).areaAvg.landBasisNote) + '</b> (guess, not a land comp; risk forced High)</div>' : ''}${landBasis(l).override ? '<div style="margin-top:6px;">' + priceBasisHtml(l) + '</div>' : ''}</div>`;
 }
 // Owner one-pager link: non-preliminary leads where the deal still works at ONEPAGER_BUILD_PSF if the owner credits their land
 // at no less than ONEPAGER_MIN_LAND_SHARE of the estimated land value (the sheet shows no land price; it is agreed later).
@@ -3303,11 +3309,36 @@ function renderTopProfit(){
       <td><b style="color:${r.p.profit > 0 ? '#2f6b47' : '#b03a3a'};">${m(r.p.profit)}</b>${r.mid ? `<div style="font-size:10.5px;color:var(--text-faint);">at median $${r.mp}/sf: ${m(r.mid.profit)}</div>` : ''}</td><td>${(r.p.margin * 100).toFixed(0)}%</td><td>${r.p.risk}</td><td style="color:${r.hi.profit > 0 ? '#2f6b47' : '#b03a3a'};">${m(r.hi.profit)}</td><td style="color:${r.lo.profit > 0 ? '#2f6b47' : '#b03a3a'};">${m(r.lo.profit)}</td><td>${salesCell(r.l)}</td><td>${r.sig.join(', ') || '—'}</td><td><b>${m(r.p.adj)}</b></td></tr>`).join('')}</tbody>`;
 }
 
+function optCosts(){ let s = {}; try{ s = JSON.parse(localStorage.getItem('optCosts') || '{}'); }catch(e){} return Object.fromEntries(HOUSE_OPTIONS.map(o => [o.k, s[o.k] > 0 ? +s[o.k] : o.cost])); }
+function setOptCost(k, v){ const c = optCosts(); c[k] = parseFloat(v) || 0; try{ localStorage.setItem('optCosts', JSON.stringify(c)); }catch(e){} renderClosest(); refreshProfitLines(); }
+function maxBuild(x, target){ const e = homeEcon({ ...x, hard: 0 }); return (e.profit - target * e.finished) / (x.n * x.sf * (1 + x.soft) * (1 + (x.cont || 0)) * (1 + x.fin)); }   // mirrors max_build() in verdict.py
+function houseOptions(l, costs){
+  const v = l.verdict; if(!v || !(v.land > 0) || !(v.salePsf > 0)) return [];
+  const med = v.maxBuildSalePsf || (v.medianStress || {}).salePsf || v.salePsf, c = costs || optCosts();
+  return HOUSE_OPTIONS.map(o => {
+    const x = { ...SCREEN, sf: o.sf, hard: c[o.k], soft: 0.20, site: 65000 + (v.hillsideSitePerLot || 0), fin: 0.07, sell: SCREEN_SELL, land: v.land, demo: l.parcelStatus === 'improved' ? (l.defaultDemoCost || 0) : 0, n: 1, psf: o.top ? v.salePsf : med, haircut: 0.8, splitCost: 0 }, e = homeEcon(x);
+    return { ...o, hard: c[o.k], psf: x.psf, profit: e.profit, margin: e.margin, max: maxBuild(x, 0.10) };
+  });
+}
+function bestOption(l, costs){ return houseOptions(l, costs).sort((a, b) => b.profit - a.profit)[0]; }
+function buildLimitHtml(l){   // headline + house options on a lead card
+  const v = l.verdict; if(!v || v.maxBuildPsf == null) return '';
+  const rows = houseOptions(l), good = v.maxBuildPsf > 0;
+  return `<div style="margin:4px 0 6px;"><b style="font-size:14px;">${good ? `Works if you can build for $${v.maxBuildPsf}/sf or less` : 'No build cost works at this land price'}</b>${good ? ` <span class="pm-why">10% profit, median sale $${v.maxBuildSalePsf}/sf; break-even at ${psf0(v.breakEvenBuildPsf)}</span>` : ''}
+    <details style="margin-top:4px;"><summary style="cursor:pointer;">Compare house options</summary><div style="overflow-x:auto;"><table class="comps-table"><thead><tr><th>House</th><th>Sells at</th><th>Your build cost</th><th>Profit</th><th>Most you can spend</th></tr></thead><tbody>${rows.map(o => `<tr><td><b>${o.name}</b> ${o.sf.toLocaleString()} sf</td><td>$${o.psf}/sf</td><td>$${o.hard}/sf</td><td style="color:${o.profit > 0 ? '#2f6b47' : '#b03a3a'};">${money0(o.profit)}</td><td>${psf0(o.max)}</td></tr>`).join('')}</tbody></table></div><div class="pm-why">Build costs are planning figures, not bids. Change them under Profit &amp; Offers.</div></details></div>`;
+}
+function gotoLead(apn){ showTab('leads'); const q = document.getElementById('addrSearch'); q.value = apn; applyFilters(); q.scrollIntoView({ block: 'center' }); }
 function renderClosest(){
-  const rows = (D.leads || []).filter(l => !l.stale && l.parcelStatus === 'vacant' && l.verdict && l.verdict.label === 'Pass' && l.verdict.residualRatio != null && !isDiscarded(l.apn) && !isContacted(l.apn))
-    .sort((a, b) => Math.max(0, b.verdict.residualRatio) - Math.max(0, a.verdict.residualRatio) || b.verdict.profit - a.verdict.profit).slice(0, 25);   // lots where even free land fails rank by smallest loss
-  document.getElementById('closest-table').innerHTML = '<thead><tr><th>#</th><th>Address</th><th>Land must cost</th><th>Market land price</th><th>Most the numbers support</th><th>Profit at market land</th><th>Margin</th></tr></thead><tbody>'
-    + rows.map((l, i) => { const v = l.verdict; return `<tr><td>${i + 1}</td><td>${esc(l.address.split('  ')[0])}${v.landVerified ? '' : ' <span class="reason-chip">preliminary land</span>'}${l.inFloodplain ? ' <span class="reason-chip">⚠ mapped floodplain</span>' : ''}</td><td>${v.residualRatio > 0 ? `<b>${Math.round(v.residualRatio * 100)}%</b> of market` : '<b>Misses target even with free land</b>'}<div class="pm-why">Breaks even at about $${Math.round(v.salePsf - v.profit / (3800 * (1 - SCREEN_SELL))).toLocaleString()}/sf sale; comps $${v.salePsf}/sf</div></td><td>${money(v.land)}</td><td>${money(v.residualLand)}</td><td style="color:#b03a3a;">${money(v.profit)}</td><td>${v.marginPct}%</td></tr>`; }).join('') + '</tbody>';
+  const c = optCosts(), sig = l => ((l.houseComps || {}).comps || []).map(x => x.apn || x.address).sort().join('|');
+  const box = document.getElementById('opt-costs');
+  if(!box.childElementCount) box.innerHTML = HOUSE_OPTIONS.map(o => `<label style="font-size:12.5px;color:var(--text-soft);">${o.name}, ${o.sf.toLocaleString()} sf: build $/sf<input class="filter-input" id="opt-${o.k}" type="number" min="0" value="${c[o.k]}" style="width:90px;" onchange="setOptCost('${o.k}', this.value)"></label>`).join('') + '<span class="card-sub">Got a builder bid? Type it here and every lot updates.</span>';
+  const all = (D.leads || []).filter(l => !l.stale && l.parcelStatus === 'vacant' && l.verdict && l.verdict.maxBuildPsf != null && l.verdict.landVerified && l.verdict.risk !== 'High' && !l.inFloodplain && !isDiscarded(l.apn) && !isContacted(l.apn))
+    .sort((a, b) => b.verdict.maxBuildPsf - a.verdict.maxBuildPsf), rows = all.slice(0, 40), seen = {};
+  all.forEach(l => { const s = sig(l); if(s) seen[s] = (seen[s] || 0) + 1; });
+  const works = HOUSE_OPTIONS.map(o => { let n = 0; all.forEach(l => { const r = houseOptions(l, c).find(q => q.k === o.k); if(r && r.margin >= 0.10) n++; }); return `${o.name}: <b>${n}</b>`; }).join(' · ');
+  document.getElementById('closest-summary').innerHTML = `<b>${all.filter(l => l.verdict.maxBuildPsf >= 300).length}</b> of ${all.length} lots can take $300/sf or more. Lots that clear 10% at your build costs: ${works}.`;
+  document.getElementById('closest-table').innerHTML = '<thead><tr><th>#</th><th>Lot</th><th>Max build cost</th><th>Break-even</th><th>Median sale</th><th>Est. land</th><th>Best house at your costs</th></tr></thead><tbody>'
+    + rows.map((l, i) => { const v = l.verdict, o = bestOption(l, c), n = seen[sig(l)] || 1; return `<tr><td>${i + 1}</td><td><button class="mail-btn" type="button" onclick="gotoLead('${esc(l.apn)}')">${esc((l.address || '').split(/\s{2,}/)[0] || 'APN ' + l.apn)}</button><div class="pm-why">${esc(l.jurisdiction || '')} · ${esc(l.landAcres)} ac</div></td><td><b>${psf0(v.maxBuildPsf)}</b></td><td>${psf0(v.breakEvenBuildPsf)}</td><td>$${v.maxBuildSalePsf}/sf${n > 1 ? `<div class="pm-why">same sales as ${n - 1} other lot${n > 2 ? 's' : ''}</div>` : ''}</td><td>${money0(v.land)}</td><td>${o.name} <span style="color:${o.profit > 0 ? '#2f6b47' : '#b03a3a'};">${money0(o.profit)}</span></td></tr>`; }).join('') + '</tbody>';
 }
 
 // ── Intake, value engineering, builder quotes ────────────────────────────
@@ -3732,7 +3763,7 @@ applyFilters();  // draws the maps with the same filters as the list (discarded 
 renderOutreachTracker();
 (function tabsInit(){
   const TABS = [['leads','📋 Leads'],['maps','🗺 Maps'],['calc','🏠 Calculator'],['money','💰 Profit & Offers'],['outreach','✉ Outreach'],['tracking','📞 Tracking']];
-  const BY_ID = { 'outreach-tracker':'outreach', ranked:'leads', 'reel-hero':'leads', maps:'maps', 'home-calc':'calc', 'saved-runs':'calc', bids:'calc', 'top-profit':'money', 'max-offer':'money', 'call-scripts':'outreach', traced:'tracking', contacted:'tracking', discarded:'tracking' };
+  const BY_ID = { 'outreach-tracker':'outreach', ranked:'leads', 'reel-hero':'leads', maps:'maps', 'home-calc':'calc', 'saved-runs':'calc', bids:'calc', 'top-profit':'money', 'closest-card':'money', 'max-offer':'money', 'call-scripts':'outreach', traced:'tracking', contacted:'tracking', discarded:'tracking' };
   const BY_H2 = { 'Mail Letter Template':'outreach', 'Skip-Trace Priority':'tracking', 'Scan History':'tracking' };
   const secs = [...document.querySelectorAll('main.page > .card, main.page > .map-pair')];
   secs.forEach(el => { el.classList.remove('collapsed'); el.dataset.tab = BY_ID[el.id] || BY_H2[(el.querySelector('h2') || {}).textContent] || 'tracking'; });

@@ -202,6 +202,12 @@ def supportable_land(x, target):
     return (e["finished"] * (1 - x["sell"] - target) / (1 + x["fin"]) - x["n"] * e["C"] - x["n"] * (x.get("hold") or 0) - (x.get("demo") or 0) - (max(0, x["n"] - 1) * x["splitCost"]) - e["aduCost"]) / (1 + (x.get("close") or 0))
 
 
+def max_build(x, target):
+    """Highest build $/sf (hard cost) that still leaves `target` margin; home_econ is linear in `hard`. Can be negative: no build cost works."""
+    e = home_econ({**x, "hard": 0})
+    return (e["profit"] - target * e["finished"]) / (x["n"] * x["sf"] * (1 + x["soft"]) * (1 + (x.get("cont") or 0)) * (1 + x["fin"]))
+
+
 def usable_share(l):
     """Share of the parcel left after the Scottsdale ESL NAOS estimate (estimate only); 1 when no ESL data. Keep in sync with usableShare() in phx-land-leads.html."""
     e = l.get("esl") or {}
@@ -366,12 +372,16 @@ def underwrite(l, *, fetch_comps=True, overrides=None, area_per_acre=None):
         need = -home_econ(inputs(1, h, 0))["profit"] / (A["sf"] * (1 - A["sell"] - A["good"]))
         luxury.append(dict(hardPsf=h, profit=round(e["profit"]), marginPct=round(e["margin"] * 100, 1), needPsf=round(need), maxLand=round(supportable_land(inputs(1, h), A["good"]))))
     m = best["margin"]
+    # What the lot can afford: one custom home at the MEDIAN nearby sale (not the 2nd-highest), so it holds up when a bid comes in.
+    build_psf = median_psf or hc["psf"]
+    afford = inputs(1, A["hard"][1], build_psf)
     offer, offer_n = max(((supportable_land(inputs(n, A["hard"][1]), A["good"]), n)
                          for n in sorted({1, n_split})), key=lambda item: item[0])
     acres, share = l.get("landAcres"), usable_share(l)
     return dict(label=label,
                 residualLand=round(offer), residualPerAcre=round(offer / acres) if acres else None,
                 residualPerBuildableAcre=round(offer / (acres * share)) if acres and share else None,
+                maxBuildPsf=round(max_build(afford, A["good"])), breakEvenBuildPsf=round(max_build(afford, 0)), maxBuildSalePsf=build_psf,
                 residualRatio=round(offer / bench, 3), stressFlips=stress_flips, landBenchmark=round(bench), landBenchmarkSource=bench_src, recentBuyer=recent_buyer, landVerified=land_ok,
                 landCompMedian=v.get("mostLikelyValue"), assessedRef=l.get("assessedValue"), areaLandRef=area_ref,
                 hillsideSitePerLot=hill, slopePct=slope_pct(l) or None,
@@ -392,6 +402,8 @@ def comps_score(v):
     """0-100 via RATIO_CURVE from the average of the BASE and median-psf-stress residualLand / land benchmark ratios (a lead must work at median prices too). No verdict = neutral 50."""
     if not v or not v.get("label") or v.get("residualRatio") is None:
         return 50
+    if v.get("maxBuildPsf") is not None:   # score = share of the screen build cost this lot can afford at the target margin: 100 = works at A["hard"][1], 70 = needs a build 30% cheaper
+        return max(0, min(100, 100 * v["maxBuildPsf"] / A["hard"][1]))
     top = RATIO_CURVE[-1][0]   # each ratio is capped at the curve's ceiling first, so one huge base ratio can't average away a failed stress case (21911145: 3.77 and -0.21 scored 96)
     r = min(v["residualRatio"], top)
     stress = (v.get("medianStress") or {}).get("residualRatio")
@@ -466,7 +478,7 @@ def recalculate_data(data, *, cached=False):
     for lead in data["leads"]:
         lead["verdict"] = underwrite(lead, fetch_comps=not cached, area_per_acre=areas)
         rescore(lead)
-    data["leads"].sort(key=lambda l: (not l.get("verdict"), -l["score"], -((l.get("verdict") or {}).get("profit") or 0)))   # no-verdict leads after every scored lead; equal scores (e.g. all 0) rank by smallest loss
+    data["leads"].sort(key=lambda l: (not l.get("verdict"), -l["score"], -((l.get("verdict") or {}).get("maxBuildPsf") or 0)))   # no-verdict leads after every scored lead; equal scores (e.g. all 0) rank by affordable build cost
     stamp_owner_clusters(data["leads"])
     data["lotSplits"] = A["splits"]   # the page refuses stored verdicts whose mode differs from its switch
     data["assumptionsVersion"] = hashlib.sha1(json.dumps(A, sort_keys=True).encode()).hexdigest()[:8]   # changes whenever the cost assumptions do
