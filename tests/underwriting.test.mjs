@@ -840,3 +840,25 @@ for (const c of splitCases) for (const mode of ['off', 'on']) {
     if (mode === 'off') assert.equal(r.strategy, 'Custom home');
   });
 }
+
+test('slow-market test: 7% price cut plus 6 months of interest, and the land price that breaks even', () => {
+  const consts = ['const SCREEN = {', 'const SCREEN_BUILD =', 'const SLOW =', 'const HOUSE_OPTIONS ='].map(s => { const i = html.indexOf(s); assert.ok(i > 0, s); return html.slice(i, html.indexOf('\n', i)); }).join('\n');
+  const ctx = vm.createContext({ localStorage: { getItem: () => null }, D: { leads: [] } });
+  vm.runInContext(consts + '\n' + ['homeEcon', 'optCosts', 'maxBuild', 'houseOptions'].map(declaration).join('\n'), ctx);
+  const run = land => vm.runInContext(`houseOptions({ parcelStatus: 'vacant', verdict: { land: ${land}, salePsf: 840, maxBuildSalePsf: 804, hillsideSitePerLot: 0 } })`, ctx);
+  const o = run(400000)[0], cost = 804 * 3000 * 0.945 - o.profit;
+  assert.ok(Math.abs(o.slow - (804 * 3000 * 0.93 * 0.945 - cost * (1 + 0.75 * 0.1183 / 2))) < 1);
+  assert.ok(o.slow < o.profit);
+  assert.ok(Math.abs(run(o.slowLand)[0].slow) < 1);
+});
+
+test('price warnings: repeat sales at one address, and prices far above the town median', () => {
+  const c = (a, n, price, sf = 1000) => ({ address: a, apn: n, price, sf, distanceMi: 1 });
+  const lead = { jurisdiction: 'X', verdict: { maxBuildSalePsf: 800 }, houseComps: { comps: [c('1 A RD   UNIT 2', 'a', 800000), c('1 A RD', 'b', 801000), c('5 C ST', 'd', 500000)] } };
+  const filler = { jurisdiction: 'X', houseComps: { comps: Array.from({ length: 30 }, (_, k) => c(`${k} B ST`, 'f' + k, 500000 + k)) } };
+  const ctx = vm.createContext({ D: { leads: [lead, filler] }, lead, filler });
+  vm.runInContext('var _town = null;\n' + declaration('saleSite') + '\n' + declaration('townMedians') + '\n' + declaration('priceWarnings'), ctx);
+  const w = vm.runInContext('priceWarnings(lead)', ctx);
+  assert.equal(w.length, 2); assert.match(w[0], /2 of 3 sales are at one address/); assert.match(w[1], /60% above/);
+  assert.equal(vm.runInContext('priceWarnings({ ...filler, verdict: { maxBuildSalePsf: 510 } }).length', ctx), 0);
+});

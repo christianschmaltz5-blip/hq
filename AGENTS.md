@@ -36,6 +36,16 @@ Page layout: a tab bar (Leads, Maps, Calculator, Profit & Offers, Outreach, Trac
 - The calculator's saved numbers live in the user's browser localStorage and override these defaults.
 - Comp results carry `source`, `sourceUrl`, `retrievedAt`, `fellBack`, `error`, and `fallbackReason`. County HTTP errors and ArcGIS error bodies stay visible. `newBuild` fallback is explicit and used in verdict metadata/risk; an unknown stored retrieval date stays null. `python3 agents/phx_land_leads/verdict.py --cached` recalculates stored data without a network request or invented retrieval time. Shared numeric fixtures live in `tests/underwriting-fixtures.json`; run Python tests with `python3 -m unittest discover -s tests` and the JS runner with `node --test tests/underwriting.test.mjs`.
 
+- Slow-market test (page only, not in verdict.py): `SLOW` in `phx-land-leads.html` (7% price cut, 6 months of interest at 11.83% on 75% of cost). `slowLand` is the land price where it breaks even; `priceWarnings()` flags sales at one address and prices over 125% of the town median. `market.html` is a hand-written snapshot dated on the page (its lot counts and sample lots included): refresh the numbers, links and date together.
+
+- Slow-market test (page only, not in verdict.py): `SLOW` in `phx-land-leads.html` (7% price cut, 6 months of interest at 11.83% on 75% of cost). `slowLand` is the land price where it breaks even; `priceWarnings()` flags sales at one address and prices over 125% of the town median. `market.html` is a hand-written snapshot dated on the page (its lot counts and sample lots included): refresh the numbers, links and date together.
+
+- Slow-market test (page only, not in verdict.py): `SLOW` in `phx-land-leads.html` (7% price cut, 6 months of interest at 11.83% on 75% of cost). `slowLand` is the land price where it breaks even; `priceWarnings()` flags sales at one address and prices over 125% of the town median. `market.html` is a hand-written snapshot dated on the page (its lot counts and sample lots included): refresh the numbers, links and date together.
+
+- Slow-market test (page only, not in verdict.py): `SLOW` in `phx-land-leads.html` (7% price cut, 6 months of interest at 11.83% on 75% of cost). `slowLand` is the land price where it breaks even; `priceWarnings()` flags sales at one address and prices over 125% of the town median. `market.html` is a hand-written snapshot dated on the page (its lot counts and sample lots included): refresh the numbers, links and date together.
+
+- Slow-market test (page only, not in verdict.py): `SLOW` in `phx-land-leads.html` (7% price cut, 6 months of interest at 11.83% on 75% of cost). `slowLand` is the land price where it breaks even; `priceWarnings()` flags sales at one address and prices over 125% of the town median. `market.html` is a hand-written snapshot dated on the page (its lot counts and sample lots included): refresh the numbers, links and date together.
+
 ## Known facts and gotchas
 - `landUseClass` comes from the county PUC code, not zoning. `currentZoning` is often null for unincorporated parcels.
 - Maricopa GIS servers are slow; the page fails fast and offers a retry.

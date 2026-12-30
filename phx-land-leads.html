@@ -197,6 +197,10 @@
         <svg class="icon" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
         <span class="label">Dashboard</span>
       </a>
+      <a class="nav-item" href="market.html">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg>
+        <span class="label">Market Check</span>
+      </a>
       <a class="nav-item" href="phx-permits.html">
         <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
         <span class="label">Phoenix Permit Tracker</span>
@@ -685,6 +689,8 @@ const SCREEN = { close: 0.01, cont: 0.15, hold: 20000 };
 const SCREEN_BUILD = 500, SCREEN_BUILD_LOW = 400, SCREEN_SELL = 0.055;
 // Three house types tested on every lot. Build $/sf are planning figures from published 2026 builder ranges (Jematell Homes: semi-custom $200-350, custom $250-500, luxury $600-900+), NOT bids; editable on the page.
 // A simple home is priced at the median nearby sale; custom and luxury at the 2nd-highest (the site's usual price). Stored sales only cover 2,850-4,750 sf homes, so no option is smaller than 3,000 sf.
+// Slow-market test: sells for 7% less (average builder price cut, NAHB Dec 2026) and takes 6 extra months, with a loan on 75% of cost at 11.83% (NAHB Q3 2026 spec-loan effective rate). See market.html.
+const SLOW = { cut: 0.07, months: 6, carry: 0.75 * 0.1183 * 6 / 12 };
 const HOUSE_OPTIONS = [{ k: 'simple', name: 'Simple', sf: 3000, cost: 350, top: false }, { k: 'custom', name: 'Custom', sf: 3800, cost: SCREEN_BUILD, top: true }, { k: 'luxury', name: 'Luxury', sf: 4500, cost: 750, top: true }];
 const money0 = n => (n < 0 ? '−$' : '$') + Math.abs(Math.round(n)).toLocaleString(), psf0 = n => n > 0 ? '$' + Math.round(n).toLocaleString() + '/sf' : 'none';
 const SUBDIVISION_DEFAULTS = {
@@ -3319,15 +3325,36 @@ function houseOptions(l, costs){
   const med = v.maxBuildSalePsf || (v.medianStress || {}).salePsf || v.salePsf, c = costs || optCosts();
   return HOUSE_OPTIONS.map(o => {
     const x = { ...SCREEN, sf: o.sf, hard: c[o.k], soft: 0.20, site: 65000 + (v.hillsideSitePerLot || 0), fin: 0.07, sell: SCREEN_SELL, land: v.land, demo: l.parcelStatus === 'improved' ? (l.defaultDemoCost || 0) : 0, n: 1, psf: o.top ? v.salePsf : med, haircut: 0.8, splitCost: 0 }, e = homeEcon(x);
-    return { ...o, hard: c[o.k], psf: x.psf, profit: e.profit, margin: e.margin, max: maxBuild(x, 0.10) };
+    const net = x.psf * x.sf * (1 - SLOW.cut) * (1 - x.sell), k = (1 + x.close) * (1 + x.fin) * (1 + SLOW.carry), slow = net - e.cost * (1 + SLOW.carry);
+    return { ...o, hard: c[o.k], psf: x.psf, profit: e.profit, margin: e.margin, max: maxBuild(x, 0.10), slow, slowLand: x.land + slow / k };   // slowLand: land price at which the slow case breaks even
   });
+}
+function slowOption(l, costs){ return houseOptions(l, costs).sort((a, b) => b.slow - a.slow)[0]; }
+// How solid is the sale price behind a lot? Sales at one street address are one project, and a price far above the town's usual sale is a stretch.
+function saleSite(c){ return String(c.address || c.apn || '').toUpperCase().replace(/\s+(UNIT|STE|#).*/, '').replace(/\s+/g, ' ').trim(); }
+var _town = null;   // var: the first render runs before this line
+function townMedians(){   // median $/sf per town, each recorded sale counted once and given to its closest lead's town
+  if(_town) return _town;
+  const near = new Map(), by = {};
+  (D.leads || []).forEach(l => ((l.houseComps || {}).comps || []).forEach(c => { if(!(c.sf > 0) || !(c.price > 0)) return; const k = (c.apn || c.address) + '|' + c.price, d = c.distanceMi == null ? 9 : c.distanceMi, o = near.get(k); if(!o || d < o.d) near.set(k, { d, t: l.jurisdiction || '', p: c.price / c.sf }); }));
+  near.forEach(o => (by[o.t] = by[o.t] || []).push(o.p));
+  const out = {}; Object.keys(by).forEach(t => { const a = by[t].sort((x, y) => x - y), i = a.length >> 1; if(a.length >= 20) out[t] = Math.round(a.length % 2 ? a[i] : (a[i - 1] + a[i]) / 2); });
+  return (D.leads || []).length ? (_town = out) : out;
+}
+function priceWarnings(l){
+  const cs = (l.houseComps || {}).comps || [], v = l.verdict || {}, w = [], n = {};
+  cs.forEach(c => { const k = saleSite(c); n[k] = (n[k] || 0) + 1; });
+  const top = Math.max(0, ...Object.values(n)), t = townMedians()[l.jurisdiction || ''];
+  if(top >= 2) w.push(`${top} of ${cs.length} sales are at one address`);
+  if(t && v.maxBuildSalePsf > t * 1.25) w.push(`priced ${Math.round((v.maxBuildSalePsf / t - 1) * 100)}% above the town's middle sale ($${t}/sf)`);
+  return w;
 }
 function bestOption(l, costs){ return houseOptions(l, costs).sort((a, b) => b.profit - a.profit)[0]; }
 function buildLimitHtml(l){   // headline + house options on a lead card
   const v = l.verdict; if(!v || v.maxBuildPsf == null) return '';
-  const rows = houseOptions(l), good = v.maxBuildPsf > 0;
-  return `<div style="margin:4px 0 6px;"><b style="font-size:14px;">${good ? `Works if you can build for $${v.maxBuildPsf}/sf or less` : 'No build cost works at this land price'}</b>${good ? ` <span class="pm-why">10% profit, median sale $${v.maxBuildSalePsf}/sf; break-even at ${psf0(v.breakEvenBuildPsf)}</span>` : ''}
-    <details style="margin-top:4px;"><summary style="cursor:pointer;">Compare house options</summary><div style="overflow-x:auto;"><table class="comps-table"><thead><tr><th>House</th><th>Sells at</th><th>Your build cost</th><th>Profit</th><th>Most you can spend</th></tr></thead><tbody>${rows.map(o => `<tr><td><b>${o.name}</b> ${o.sf.toLocaleString()} sf</td><td>$${o.psf}/sf</td><td>$${o.hard}/sf</td><td style="color:${o.profit > 0 ? '#2f6b47' : '#b03a3a'};">${money0(o.profit)}</td><td>${psf0(o.max)}</td></tr>`).join('')}</tbody></table></div><div class="pm-why">Build costs are planning figures, not bids. Change them under Profit &amp; Offers.</div></details></div>`;
+  const rows = houseOptions(l), good = v.maxBuildPsf > 0, so = slowOption(l), warn = priceWarnings(l);
+  return `<div style="margin:4px 0 6px;"><b style="font-size:14px;">${good ? `Works if you can build for $${v.maxBuildPsf}/sf or less` : 'No build cost works at this land price'}</b>${good ? ` <span class="pm-why">10% profit, median sale $${v.maxBuildSalePsf}/sf; break-even at ${psf0(v.breakEvenBuildPsf)}</span>` : ''}${good && so && so.slowLand > 0 ? `<div class="pm-why">Slow market: ${so.slow >= 0 ? 'still makes ' + money0(so.slow) : 'loses ' + money0(-so.slow)} (${so.name}). Breaks even if the land costs ${money0(so.slowLand)} or less.</div>` : ''}${good && warn.length ? `<div class="pm-why" style="color:#8f6418;">⚠ Sale price is shaky: ${warn.join('; ')}.</div>` : ''}
+    <details style="margin-top:4px;"><summary style="cursor:pointer;">Compare house options</summary><div style="overflow-x:auto;"><table class="comps-table"><thead><tr><th>House</th><th>Sells at</th><th>Your build cost</th><th>Profit</th><th>Profit in a slow market</th><th>Most you can spend</th></tr></thead><tbody>${rows.map(o => `<tr><td><b>${o.name}</b> ${o.sf.toLocaleString()} sf</td><td>$${o.psf}/sf</td><td>$${o.hard}/sf</td><td style="color:${o.profit > 0 ? '#2f6b47' : '#b03a3a'};">${money0(o.profit)}</td><td style="color:${o.slow > 0 ? '#2f6b47' : '#b03a3a'};">${money0(o.slow)}</td><td>${psf0(o.max)}</td></tr>`).join('')}</tbody></table></div><div class="pm-why">Slow market = sells for 7% less and takes 6 months longer. Build costs are planning figures, not bids. Change them under Profit &amp; Offers.</div></details></div>`;
 }
 function gotoLead(apn){ showTab('leads'); const q = document.getElementById('addrSearch'); q.value = apn; applyFilters(); q.scrollIntoView({ block: 'center' }); }
 function renderClosest(){
@@ -3338,9 +3365,9 @@ function renderClosest(){
     .sort((a, b) => b.verdict.maxBuildPsf - a.verdict.maxBuildPsf), rows = all.slice(0, 40), seen = {};
   all.forEach(l => { const s = sig(l); if(s) seen[s] = (seen[s] || 0) + 1; });
   const works = HOUSE_OPTIONS.map(o => { let n = 0; all.forEach(l => { const r = houseOptions(l, c).find(q => q.k === o.k); if(r && r.margin >= 0.10) n++; }); return `${o.name}: <b>${n}</b>`; }).join(' · ');
-  document.getElementById('closest-summary').innerHTML = `<b>${all.filter(l => l.verdict.maxBuildPsf >= 300).length}</b> of ${all.length} lots can take $300/sf or more. Lots that clear 10% at your build costs: ${works}.`;
-  document.getElementById('closest-table').innerHTML = '<thead><tr><th>#</th><th>Lot</th><th>Max build cost</th><th>Break-even</th><th>Median sale</th><th>Est. land</th><th>Best house at your costs</th></tr></thead><tbody>'
-    + rows.map((l, i) => { const v = l.verdict, o = bestOption(l, c), n = seen[sig(l)] || 1; return `<tr><td>${i + 1}</td><td><button class="mail-btn" type="button" onclick="gotoLead('${esc(l.apn)}')">${esc((l.address || '').split(/\s{2,}/)[0] || 'APN ' + l.apn)}</button><div class="pm-why">${esc(l.jurisdiction || '')} · ${esc(l.landAcres)} ac</div></td><td><b>${psf0(v.maxBuildPsf)}</b></td><td>${psf0(v.breakEvenBuildPsf)}</td><td>$${v.maxBuildSalePsf}/sf${n > 1 ? `<div class="pm-why">same sales as ${n - 1} other lot${n > 2 ? 's' : ''}</div>` : ''}</td><td>${money0(v.land)}</td><td>${o.name} <span style="color:${o.profit > 0 ? '#2f6b47' : '#b03a3a'};">${money0(o.profit)}</span></td></tr>`; }).join('') + '</tbody>';
+  document.getElementById('closest-summary').innerHTML = `<b>${all.filter(l => l.verdict.maxBuildPsf >= 300).length}</b> of ${all.length} lots can take $300/sf or more. Lots that clear 10% at your build costs: ${works}.<br><b>${all.filter(l => bestOption(l, c).profit > 0).length}</b> show any profit today; <b>${all.filter(l => slowOption(l, c).slow > 0).length}</b> still do in a slow market (sells for 7% less, 6 months later). <a href="market.html">Why that test</a>`;
+  document.getElementById('closest-table').innerHTML = '<thead><tr><th>#</th><th>Lot</th><th>Max build cost</th><th>Break-even</th><th>Median sale</th><th>Est. land</th><th>Best house at your costs</th><th>Slow market</th><th>Land price that survives it</th></tr></thead><tbody>'
+    + rows.map((l, i) => { const v = l.verdict, o = bestOption(l, c), so = slowOption(l, c), w = priceWarnings(l), n = seen[sig(l)] || 1; return `<tr><td>${i + 1}</td><td><button class="mail-btn" type="button" onclick="gotoLead('${esc(l.apn)}')">${esc((l.address || '').split(/\s{2,}/)[0] || 'APN ' + l.apn)}</button><div class="pm-why">${esc(l.jurisdiction || '')} · ${esc(l.landAcres)} ac</div></td><td><b>${psf0(v.maxBuildPsf)}</b></td><td>${psf0(v.breakEvenBuildPsf)}</td><td>$${v.maxBuildSalePsf}/sf${n > 1 ? `<div class="pm-why">same sales as ${n - 1} other lot${n > 2 ? 's' : ''}</div>` : ''}${w.length ? `<div class="pm-why" style="color:#8f6418;">⚠ ${w.join('; ')}</div>` : ''}</td><td>${money0(v.land)}</td><td>${o.name} <span style="color:${o.profit > 0 ? '#2f6b47' : '#b03a3a'};">${money0(o.profit)}</span></td><td style="color:${so.slow > 0 ? '#2f6b47' : '#b03a3a'};">${money0(so.slow)}</td><td>${so.slowLand > 0 ? '<b>' + money0(so.slowLand) + '</b>' : 'None'}</td></tr>`; }).join('') + '</tbody>';
 }
 
 // ── Intake, value engineering, builder quotes ────────────────────────────
